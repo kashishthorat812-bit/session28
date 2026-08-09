@@ -1,0 +1,2001 @@
+text,emotions,encoded_emotion,cleaned_text
+I feel happy and excited today,joy,2,feel happy excited today
+This wonderful news made me smile,joy,2,wonderful news made smile
+I am feeling cheerful and positive,joy,2,feeling cheerful positive
+I had a great time with my friends,joy,2,great time friends
+Today has been a beautiful day,joy,2,today beautiful day
+I am so pleased with the result,joy,2,pleased result
+I feel very sad today,sadness,4,feel sad today
+I miss my old friends,sadness,4,miss old friends
+I am feeling lonely right now,sadness,4,feeling lonely right
+This situation makes me unhappy,sadness,4,situation makes unhappy
+I am really angry with him,anger,0,really angry
+This behavior makes me furious,anger,0,behavior makes furious
+I am upset about what happened,anger,0,upset happened
+That comment made me angry,anger,0,comment made angry
+I am scared about the future,fear,1,scared future
+I feel nervous about the exam,fear,1,feel nervous exam
+I am afraid of what might happen,fear,1,afraid might happen
+This situation makes me anxious,fear,1,situation makes anxious
+I love spending time with my family,love,3,love spending time family
+I care deeply about my friends,love,3,care deeply friends
+I love this beautiful place,love,3,love beautiful place
+My family means everything to me,love,3,family means everything
+"Wow, I did not expect that",surprise,5,wow expect
+I am shocked by the result,surprise,5,shocked result
+That was an unexpected moment,surprise,5,unexpected moment
+I cannot believe what I just saw,surprise,5,cannot believe saw
+I feel happy and excited today today,joy,2,feel happy excited today today
+This wonderful news made me smile today,joy,2,wonderful news made smile today
+I am feeling cheerful and positive today,joy,2,feeling cheerful positive today
+I had a great time with my friends today,joy,2,great time friends today
+Today has been a beautiful day today,joy,2,today beautiful day today
+I am so pleased with the result today,joy,2,pleased result today
+I feel very sad today today,sadness,4,feel sad today today
+I miss my old friends today,sadness,4,miss old friends today
+I am feeling lonely right now today,sadness,4,feeling lonely right today
+This situation makes me unhappy today,sadness,4,situation makes unhappy today
+I am really angry with him today,anger,0,really angry today
+This behavior makes me furious today,anger,0,behavior makes furious today
+I am upset about what happened today,anger,0,upset happened today
+That comment made me angry today,anger,0,comment made angry today
+I am scared about the future today,fear,1,scared future today
+I feel nervous about the exam today,fear,1,feel nervous exam today
+I am afraid of what might happen today,fear,1,afraid might happen today
+This situation makes me anxious today,fear,1,situation makes anxious today
+I love spending time with my family today,love,3,love spending time family today
+I care deeply about my friends today,love,3,care deeply friends today
+I love this beautiful place today,love,3,love beautiful place today
+My family means everything to me today,love,3,family means everything today
+"Wow, I did not expect that today",surprise,5,wow expect today
+I am shocked by the result today,surprise,5,shocked result today
+That was an unexpected moment today,surprise,5,unexpected moment today
+I cannot believe what I just saw today,surprise,5,cannot believe saw today
+I feel happy and excited today right now,joy,2,feel happy excited today right
+This wonderful news made me smile right now,joy,2,wonderful news made smile right
+I am feeling cheerful and positive right now,joy,2,feeling cheerful positive right
+I had a great time with my friends right now,joy,2,great time friends right
+Today has been a beautiful day right now,joy,2,today beautiful day right
+I am so pleased with the result right now,joy,2,pleased result right
+I feel very sad today right now,sadness,4,feel sad today right
+I miss my old friends right now,sadness,4,miss old friends right
+I am feeling lonely right now right now,sadness,4,feeling lonely right right
+This situation makes me unhappy right now,sadness,4,situation makes unhappy right
+I am really angry with him right now,anger,0,really angry right
+This behavior makes me furious right now,anger,0,behavior makes furious right
+I am upset about what happened right now,anger,0,upset happened right
+That comment made me angry right now,anger,0,comment made angry right
+I am scared about the future right now,fear,1,scared future right
+I feel nervous about the exam right now,fear,1,feel nervous exam right
+I am afraid of what might happen right now,fear,1,afraid might happen right
+This situation makes me anxious right now,fear,1,situation makes anxious right
+I love spending time with my family right now,love,3,love spending time family right
+I care deeply about my friends right now,love,3,care deeply friends right
+I love this beautiful place right now,love,3,love beautiful place right
+My family means everything to me right now,love,3,family means everything right
+"Wow, I did not expect that right now",surprise,5,wow expect right
+I am shocked by the result right now,surprise,5,shocked result right
+That was an unexpected moment right now,surprise,5,unexpected moment right
+I cannot believe what I just saw right now,surprise,5,cannot believe saw right
+I feel happy and excited today this morning,joy,2,feel happy excited today morning
+This wonderful news made me smile this morning,joy,2,wonderful news made smile morning
+I am feeling cheerful and positive this morning,joy,2,feeling cheerful positive morning
+I had a great time with my friends this morning,joy,2,great time friends morning
+Today has been a beautiful day this morning,joy,2,today beautiful day morning
+I am so pleased with the result this morning,joy,2,pleased result morning
+I feel very sad today this morning,sadness,4,feel sad today morning
+I miss my old friends this morning,sadness,4,miss old friends morning
+I am feeling lonely right now this morning,sadness,4,feeling lonely right morning
+This situation makes me unhappy this morning,sadness,4,situation makes unhappy morning
+I am really angry with him this morning,anger,0,really angry morning
+This behavior makes me furious this morning,anger,0,behavior makes furious morning
+I am upset about what happened this morning,anger,0,upset happened morning
+That comment made me angry this morning,anger,0,comment made angry morning
+I am scared about the future this morning,fear,1,scared future morning
+I feel nervous about the exam this morning,fear,1,feel nervous exam morning
+I am afraid of what might happen this morning,fear,1,afraid might happen morning
+This situation makes me anxious this morning,fear,1,situation makes anxious morning
+I love spending time with my family this morning,love,3,love spending time family morning
+I care deeply about my friends this morning,love,3,care deeply friends morning
+I love this beautiful place this morning,love,3,love beautiful place morning
+My family means everything to me this morning,love,3,family means everything morning
+"Wow, I did not expect that this morning",surprise,5,wow expect morning
+I am shocked by the result this morning,surprise,5,shocked result morning
+That was an unexpected moment this morning,surprise,5,unexpected moment morning
+I cannot believe what I just saw this morning,surprise,5,cannot believe saw morning
+I feel happy and excited today this evening,joy,2,feel happy excited today evening
+This wonderful news made me smile this evening,joy,2,wonderful news made smile evening
+I am feeling cheerful and positive this evening,joy,2,feeling cheerful positive evening
+I had a great time with my friends this evening,joy,2,great time friends evening
+Today has been a beautiful day this evening,joy,2,today beautiful day evening
+I am so pleased with the result this evening,joy,2,pleased result evening
+I feel very sad today this evening,sadness,4,feel sad today evening
+I miss my old friends this evening,sadness,4,miss old friends evening
+I am feeling lonely right now this evening,sadness,4,feeling lonely right evening
+This situation makes me unhappy this evening,sadness,4,situation makes unhappy evening
+I am really angry with him this evening,anger,0,really angry evening
+This behavior makes me furious this evening,anger,0,behavior makes furious evening
+I am upset about what happened this evening,anger,0,upset happened evening
+That comment made me angry this evening,anger,0,comment made angry evening
+I am scared about the future this evening,fear,1,scared future evening
+I feel nervous about the exam this evening,fear,1,feel nervous exam evening
+I am afraid of what might happen this evening,fear,1,afraid might happen evening
+This situation makes me anxious this evening,fear,1,situation makes anxious evening
+I love spending time with my family this evening,love,3,love spending time family evening
+I care deeply about my friends this evening,love,3,care deeply friends evening
+I love this beautiful place this evening,love,3,love beautiful place evening
+My family means everything to me this evening,love,3,family means everything evening
+"Wow, I did not expect that this evening",surprise,5,wow expect evening
+I am shocked by the result this evening,surprise,5,shocked result evening
+That was an unexpected moment this evening,surprise,5,unexpected moment evening
+I cannot believe what I just saw this evening,surprise,5,cannot believe saw evening
+I feel happy and excited today after the news,joy,2,feel happy excited today news
+This wonderful news made me smile after the news,joy,2,wonderful news made smile news
+I am feeling cheerful and positive after the news,joy,2,feeling cheerful positive news
+I had a great time with my friends after the news,joy,2,great time friends news
+Today has been a beautiful day after the news,joy,2,today beautiful day news
+I am so pleased with the result after the news,joy,2,pleased result news
+I feel very sad today after the news,sadness,4,feel sad today news
+I miss my old friends after the news,sadness,4,miss old friends news
+I am feeling lonely right now after the news,sadness,4,feeling lonely right news
+This situation makes me unhappy after the news,sadness,4,situation makes unhappy news
+I am really angry with him after the news,anger,0,really angry news
+This behavior makes me furious after the news,anger,0,behavior makes furious news
+I am upset about what happened after the news,anger,0,upset happened news
+That comment made me angry after the news,anger,0,comment made angry news
+I am scared about the future after the news,fear,1,scared future news
+I feel nervous about the exam after the news,fear,1,feel nervous exam news
+I am afraid of what might happen after the news,fear,1,afraid might happen news
+This situation makes me anxious after the news,fear,1,situation makes anxious news
+I love spending time with my family after the news,love,3,love spending time family news
+I care deeply about my friends after the news,love,3,care deeply friends news
+I love this beautiful place after the news,love,3,love beautiful place news
+My family means everything to me after the news,love,3,family means everything news
+"Wow, I did not expect that after the news",surprise,5,wow expect news
+I am shocked by the result after the news,surprise,5,shocked result news
+That was an unexpected moment after the news,surprise,5,unexpected moment news
+I cannot believe what I just saw after the news,surprise,5,cannot believe saw news
+I feel happy and excited today because of this,joy,2,feel happy excited today
+This wonderful news made me smile because of this,joy,2,wonderful news made smile
+I am feeling cheerful and positive because of this,joy,2,feeling cheerful positive
+I had a great time with my friends because of this,joy,2,great time friends
+Today has been a beautiful day because of this,joy,2,today beautiful day
+I am so pleased with the result because of this,joy,2,pleased result
+I feel very sad today because of this,sadness,4,feel sad today
+I miss my old friends because of this,sadness,4,miss old friends
+I am feeling lonely right now because of this,sadness,4,feeling lonely right
+This situation makes me unhappy because of this,sadness,4,situation makes unhappy
+I am really angry with him because of this,anger,0,really angry
+This behavior makes me furious because of this,anger,0,behavior makes furious
+I am upset about what happened because of this,anger,0,upset happened
+That comment made me angry because of this,anger,0,comment made angry
+I am scared about the future because of this,fear,1,scared future
+I feel nervous about the exam because of this,fear,1,feel nervous exam
+I am afraid of what might happen because of this,fear,1,afraid might happen
+This situation makes me anxious because of this,fear,1,situation makes anxious
+I love spending time with my family because of this,love,3,love spending time family
+I care deeply about my friends because of this,love,3,care deeply friends
+I love this beautiful place because of this,love,3,love beautiful place
+My family means everything to me because of this,love,3,family means everything
+"Wow, I did not expect that because of this",surprise,5,wow expect
+I am shocked by the result because of this,surprise,5,shocked result
+That was an unexpected moment because of this,surprise,5,unexpected moment
+I cannot believe what I just saw because of this,surprise,5,cannot believe saw
+I feel happy and excited today at the moment,joy,2,feel happy excited today moment
+This wonderful news made me smile at the moment,joy,2,wonderful news made smile moment
+I am feeling cheerful and positive at the moment,joy,2,feeling cheerful positive moment
+I had a great time with my friends at the moment,joy,2,great time friends moment
+Today has been a beautiful day at the moment,joy,2,today beautiful day moment
+I am so pleased with the result at the moment,joy,2,pleased result moment
+I feel very sad today at the moment,sadness,4,feel sad today moment
+I miss my old friends at the moment,sadness,4,miss old friends moment
+I am feeling lonely right now at the moment,sadness,4,feeling lonely right moment
+This situation makes me unhappy at the moment,sadness,4,situation makes unhappy moment
+I am really angry with him at the moment,anger,0,really angry moment
+This behavior makes me furious at the moment,anger,0,behavior makes furious moment
+I am upset about what happened at the moment,anger,0,upset happened moment
+That comment made me angry at the moment,anger,0,comment made angry moment
+I am scared about the future at the moment,fear,1,scared future moment
+I feel nervous about the exam at the moment,fear,1,feel nervous exam moment
+I am afraid of what might happen at the moment,fear,1,afraid might happen moment
+This situation makes me anxious at the moment,fear,1,situation makes anxious moment
+I love spending time with my family at the moment,love,3,love spending time family moment
+I care deeply about my friends at the moment,love,3,care deeply friends moment
+I love this beautiful place at the moment,love,3,love beautiful place moment
+My family means everything to me at the moment,love,3,family means everything moment
+"Wow, I did not expect that at the moment",surprise,5,wow expect moment
+I am shocked by the result at the moment,surprise,5,shocked result moment
+That was an unexpected moment at the moment,surprise,5,unexpected moment moment
+I cannot believe what I just saw at the moment,surprise,5,cannot believe saw moment
+I feel happy and excited today during the day,joy,2,feel happy excited today day
+This wonderful news made me smile during the day,joy,2,wonderful news made smile day
+I am feeling cheerful and positive during the day,joy,2,feeling cheerful positive day
+I had a great time with my friends during the day,joy,2,great time friends day
+Today has been a beautiful day during the day,joy,2,today beautiful day day
+I am so pleased with the result during the day,joy,2,pleased result day
+I feel very sad today during the day,sadness,4,feel sad today day
+I miss my old friends during the day,sadness,4,miss old friends day
+I am feeling lonely right now during the day,sadness,4,feeling lonely right day
+This situation makes me unhappy during the day,sadness,4,situation makes unhappy day
+I am really angry with him during the day,anger,0,really angry day
+This behavior makes me furious during the day,anger,0,behavior makes furious day
+I am upset about what happened during the day,anger,0,upset happened day
+That comment made me angry during the day,anger,0,comment made angry day
+I am scared about the future during the day,fear,1,scared future day
+I feel nervous about the exam during the day,fear,1,feel nervous exam day
+I am afraid of what might happen during the day,fear,1,afraid might happen day
+This situation makes me anxious during the day,fear,1,situation makes anxious day
+I love spending time with my family during the day,love,3,love spending time family day
+I care deeply about my friends during the day,love,3,care deeply friends day
+I love this beautiful place during the day,love,3,love beautiful place day
+My family means everything to me during the day,love,3,family means everything day
+"Wow, I did not expect that during the day",surprise,5,wow expect day
+I am shocked by the result during the day,surprise,5,shocked result day
+That was an unexpected moment during the day,surprise,5,unexpected moment day
+I cannot believe what I just saw during the day,surprise,5,cannot believe saw day
+I feel happy and excited today after hearing that,joy,2,feel happy excited today hearing
+This wonderful news made me smile after hearing that,joy,2,wonderful news made smile hearing
+I am feeling cheerful and positive after hearing that,joy,2,feeling cheerful positive hearing
+I had a great time with my friends after hearing that,joy,2,great time friends hearing
+Today has been a beautiful day after hearing that,joy,2,today beautiful day hearing
+I am so pleased with the result after hearing that,joy,2,pleased result hearing
+I feel very sad today after hearing that,sadness,4,feel sad today hearing
+I miss my old friends after hearing that,sadness,4,miss old friends hearing
+I am feeling lonely right now after hearing that,sadness,4,feeling lonely right hearing
+This situation makes me unhappy after hearing that,sadness,4,situation makes unhappy hearing
+I am really angry with him after hearing that,anger,0,really angry hearing
+This behavior makes me furious after hearing that,anger,0,behavior makes furious hearing
+I am upset about what happened after hearing that,anger,0,upset happened hearing
+That comment made me angry after hearing that,anger,0,comment made angry hearing
+I am scared about the future after hearing that,fear,1,scared future hearing
+I feel nervous about the exam after hearing that,fear,1,feel nervous exam hearing
+I am afraid of what might happen after hearing that,fear,1,afraid might happen hearing
+This situation makes me anxious after hearing that,fear,1,situation makes anxious hearing
+I love spending time with my family after hearing that,love,3,love spending time family hearing
+I care deeply about my friends after hearing that,love,3,care deeply friends hearing
+I love this beautiful place after hearing that,love,3,love beautiful place hearing
+My family means everything to me after hearing that,love,3,family means everything hearing
+"Wow, I did not expect that after hearing that",surprise,5,wow expect hearing
+I am shocked by the result after hearing that,surprise,5,shocked result hearing
+That was an unexpected moment after hearing that,surprise,5,unexpected moment hearing
+I cannot believe what I just saw after hearing that,surprise,5,cannot believe saw hearing
+I feel happy and excited today,joy,2,feel happy excited today
+This wonderful news made me smile,joy,2,wonderful news made smile
+I am feeling cheerful and positive,joy,2,feeling cheerful positive
+I had a great time with my friends,joy,2,great time friends
+Today has been a beautiful day,joy,2,today beautiful day
+I am so pleased with the result,joy,2,pleased result
+I feel very sad today,sadness,4,feel sad today
+I miss my old friends,sadness,4,miss old friends
+I am feeling lonely right now,sadness,4,feeling lonely right
+This situation makes me unhappy,sadness,4,situation makes unhappy
+I am really angry with him,anger,0,really angry
+This behavior makes me furious,anger,0,behavior makes furious
+I am upset about what happened,anger,0,upset happened
+That comment made me angry,anger,0,comment made angry
+I am scared about the future,fear,1,scared future
+I feel nervous about the exam,fear,1,feel nervous exam
+I am afraid of what might happen,fear,1,afraid might happen
+This situation makes me anxious,fear,1,situation makes anxious
+I love spending time with my family,love,3,love spending time family
+I care deeply about my friends,love,3,care deeply friends
+I love this beautiful place,love,3,love beautiful place
+My family means everything to me,love,3,family means everything
+"Wow, I did not expect that",surprise,5,wow expect
+I am shocked by the result,surprise,5,shocked result
+That was an unexpected moment,surprise,5,unexpected moment
+I cannot believe what I just saw,surprise,5,cannot believe saw
+I feel happy and excited today today,joy,2,feel happy excited today today
+This wonderful news made me smile today,joy,2,wonderful news made smile today
+I am feeling cheerful and positive today,joy,2,feeling cheerful positive today
+I had a great time with my friends today,joy,2,great time friends today
+Today has been a beautiful day today,joy,2,today beautiful day today
+I am so pleased with the result today,joy,2,pleased result today
+I feel very sad today today,sadness,4,feel sad today today
+I miss my old friends today,sadness,4,miss old friends today
+I am feeling lonely right now today,sadness,4,feeling lonely right today
+This situation makes me unhappy today,sadness,4,situation makes unhappy today
+I am really angry with him today,anger,0,really angry today
+This behavior makes me furious today,anger,0,behavior makes furious today
+I am upset about what happened today,anger,0,upset happened today
+That comment made me angry today,anger,0,comment made angry today
+I am scared about the future today,fear,1,scared future today
+I feel nervous about the exam today,fear,1,feel nervous exam today
+I am afraid of what might happen today,fear,1,afraid might happen today
+This situation makes me anxious today,fear,1,situation makes anxious today
+I love spending time with my family today,love,3,love spending time family today
+I care deeply about my friends today,love,3,care deeply friends today
+I love this beautiful place today,love,3,love beautiful place today
+My family means everything to me today,love,3,family means everything today
+"Wow, I did not expect that today",surprise,5,wow expect today
+I am shocked by the result today,surprise,5,shocked result today
+That was an unexpected moment today,surprise,5,unexpected moment today
+I cannot believe what I just saw today,surprise,5,cannot believe saw today
+I feel happy and excited today right now,joy,2,feel happy excited today right
+This wonderful news made me smile right now,joy,2,wonderful news made smile right
+I am feeling cheerful and positive right now,joy,2,feeling cheerful positive right
+I had a great time with my friends right now,joy,2,great time friends right
+Today has been a beautiful day right now,joy,2,today beautiful day right
+I am so pleased with the result right now,joy,2,pleased result right
+I feel very sad today right now,sadness,4,feel sad today right
+I miss my old friends right now,sadness,4,miss old friends right
+I am feeling lonely right now right now,sadness,4,feeling lonely right right
+This situation makes me unhappy right now,sadness,4,situation makes unhappy right
+I am really angry with him right now,anger,0,really angry right
+This behavior makes me furious right now,anger,0,behavior makes furious right
+I am upset about what happened right now,anger,0,upset happened right
+That comment made me angry right now,anger,0,comment made angry right
+I am scared about the future right now,fear,1,scared future right
+I feel nervous about the exam right now,fear,1,feel nervous exam right
+I am afraid of what might happen right now,fear,1,afraid might happen right
+This situation makes me anxious right now,fear,1,situation makes anxious right
+I love spending time with my family right now,love,3,love spending time family right
+I care deeply about my friends right now,love,3,care deeply friends right
+I love this beautiful place right now,love,3,love beautiful place right
+My family means everything to me right now,love,3,family means everything right
+"Wow, I did not expect that right now",surprise,5,wow expect right
+I am shocked by the result right now,surprise,5,shocked result right
+That was an unexpected moment right now,surprise,5,unexpected moment right
+I cannot believe what I just saw right now,surprise,5,cannot believe saw right
+I feel happy and excited today this morning,joy,2,feel happy excited today morning
+This wonderful news made me smile this morning,joy,2,wonderful news made smile morning
+I am feeling cheerful and positive this morning,joy,2,feeling cheerful positive morning
+I had a great time with my friends this morning,joy,2,great time friends morning
+Today has been a beautiful day this morning,joy,2,today beautiful day morning
+I am so pleased with the result this morning,joy,2,pleased result morning
+I feel very sad today this morning,sadness,4,feel sad today morning
+I miss my old friends this morning,sadness,4,miss old friends morning
+I am feeling lonely right now this morning,sadness,4,feeling lonely right morning
+This situation makes me unhappy this morning,sadness,4,situation makes unhappy morning
+I am really angry with him this morning,anger,0,really angry morning
+This behavior makes me furious this morning,anger,0,behavior makes furious morning
+I am upset about what happened this morning,anger,0,upset happened morning
+That comment made me angry this morning,anger,0,comment made angry morning
+I am scared about the future this morning,fear,1,scared future morning
+I feel nervous about the exam this morning,fear,1,feel nervous exam morning
+I am afraid of what might happen this morning,fear,1,afraid might happen morning
+This situation makes me anxious this morning,fear,1,situation makes anxious morning
+I love spending time with my family this morning,love,3,love spending time family morning
+I care deeply about my friends this morning,love,3,care deeply friends morning
+I love this beautiful place this morning,love,3,love beautiful place morning
+My family means everything to me this morning,love,3,family means everything morning
+"Wow, I did not expect that this morning",surprise,5,wow expect morning
+I am shocked by the result this morning,surprise,5,shocked result morning
+That was an unexpected moment this morning,surprise,5,unexpected moment morning
+I cannot believe what I just saw this morning,surprise,5,cannot believe saw morning
+I feel happy and excited today this evening,joy,2,feel happy excited today evening
+This wonderful news made me smile this evening,joy,2,wonderful news made smile evening
+I am feeling cheerful and positive this evening,joy,2,feeling cheerful positive evening
+I had a great time with my friends this evening,joy,2,great time friends evening
+Today has been a beautiful day this evening,joy,2,today beautiful day evening
+I am so pleased with the result this evening,joy,2,pleased result evening
+I feel very sad today this evening,sadness,4,feel sad today evening
+I miss my old friends this evening,sadness,4,miss old friends evening
+I am feeling lonely right now this evening,sadness,4,feeling lonely right evening
+This situation makes me unhappy this evening,sadness,4,situation makes unhappy evening
+I am really angry with him this evening,anger,0,really angry evening
+This behavior makes me furious this evening,anger,0,behavior makes furious evening
+I am upset about what happened this evening,anger,0,upset happened evening
+That comment made me angry this evening,anger,0,comment made angry evening
+I am scared about the future this evening,fear,1,scared future evening
+I feel nervous about the exam this evening,fear,1,feel nervous exam evening
+I am afraid of what might happen this evening,fear,1,afraid might happen evening
+This situation makes me anxious this evening,fear,1,situation makes anxious evening
+I love spending time with my family this evening,love,3,love spending time family evening
+I care deeply about my friends this evening,love,3,care deeply friends evening
+I love this beautiful place this evening,love,3,love beautiful place evening
+My family means everything to me this evening,love,3,family means everything evening
+"Wow, I did not expect that this evening",surprise,5,wow expect evening
+I am shocked by the result this evening,surprise,5,shocked result evening
+That was an unexpected moment this evening,surprise,5,unexpected moment evening
+I cannot believe what I just saw this evening,surprise,5,cannot believe saw evening
+I feel happy and excited today after the news,joy,2,feel happy excited today news
+This wonderful news made me smile after the news,joy,2,wonderful news made smile news
+I am feeling cheerful and positive after the news,joy,2,feeling cheerful positive news
+I had a great time with my friends after the news,joy,2,great time friends news
+Today has been a beautiful day after the news,joy,2,today beautiful day news
+I am so pleased with the result after the news,joy,2,pleased result news
+I feel very sad today after the news,sadness,4,feel sad today news
+I miss my old friends after the news,sadness,4,miss old friends news
+I am feeling lonely right now after the news,sadness,4,feeling lonely right news
+This situation makes me unhappy after the news,sadness,4,situation makes unhappy news
+I am really angry with him after the news,anger,0,really angry news
+This behavior makes me furious after the news,anger,0,behavior makes furious news
+I am upset about what happened after the news,anger,0,upset happened news
+That comment made me angry after the news,anger,0,comment made angry news
+I am scared about the future after the news,fear,1,scared future news
+I feel nervous about the exam after the news,fear,1,feel nervous exam news
+I am afraid of what might happen after the news,fear,1,afraid might happen news
+This situation makes me anxious after the news,fear,1,situation makes anxious news
+I love spending time with my family after the news,love,3,love spending time family news
+I care deeply about my friends after the news,love,3,care deeply friends news
+I love this beautiful place after the news,love,3,love beautiful place news
+My family means everything to me after the news,love,3,family means everything news
+"Wow, I did not expect that after the news",surprise,5,wow expect news
+I am shocked by the result after the news,surprise,5,shocked result news
+That was an unexpected moment after the news,surprise,5,unexpected moment news
+I cannot believe what I just saw after the news,surprise,5,cannot believe saw news
+I feel happy and excited today because of this,joy,2,feel happy excited today
+This wonderful news made me smile because of this,joy,2,wonderful news made smile
+I am feeling cheerful and positive because of this,joy,2,feeling cheerful positive
+I had a great time with my friends because of this,joy,2,great time friends
+Today has been a beautiful day because of this,joy,2,today beautiful day
+I am so pleased with the result because of this,joy,2,pleased result
+I feel very sad today because of this,sadness,4,feel sad today
+I miss my old friends because of this,sadness,4,miss old friends
+I am feeling lonely right now because of this,sadness,4,feeling lonely right
+This situation makes me unhappy because of this,sadness,4,situation makes unhappy
+I am really angry with him because of this,anger,0,really angry
+This behavior makes me furious because of this,anger,0,behavior makes furious
+I am upset about what happened because of this,anger,0,upset happened
+That comment made me angry because of this,anger,0,comment made angry
+I am scared about the future because of this,fear,1,scared future
+I feel nervous about the exam because of this,fear,1,feel nervous exam
+I am afraid of what might happen because of this,fear,1,afraid might happen
+This situation makes me anxious because of this,fear,1,situation makes anxious
+I love spending time with my family because of this,love,3,love spending time family
+I care deeply about my friends because of this,love,3,care deeply friends
+I love this beautiful place because of this,love,3,love beautiful place
+My family means everything to me because of this,love,3,family means everything
+"Wow, I did not expect that because of this",surprise,5,wow expect
+I am shocked by the result because of this,surprise,5,shocked result
+That was an unexpected moment because of this,surprise,5,unexpected moment
+I cannot believe what I just saw because of this,surprise,5,cannot believe saw
+I feel happy and excited today at the moment,joy,2,feel happy excited today moment
+This wonderful news made me smile at the moment,joy,2,wonderful news made smile moment
+I am feeling cheerful and positive at the moment,joy,2,feeling cheerful positive moment
+I had a great time with my friends at the moment,joy,2,great time friends moment
+Today has been a beautiful day at the moment,joy,2,today beautiful day moment
+I am so pleased with the result at the moment,joy,2,pleased result moment
+I feel very sad today at the moment,sadness,4,feel sad today moment
+I miss my old friends at the moment,sadness,4,miss old friends moment
+I am feeling lonely right now at the moment,sadness,4,feeling lonely right moment
+This situation makes me unhappy at the moment,sadness,4,situation makes unhappy moment
+I am really angry with him at the moment,anger,0,really angry moment
+This behavior makes me furious at the moment,anger,0,behavior makes furious moment
+I am upset about what happened at the moment,anger,0,upset happened moment
+That comment made me angry at the moment,anger,0,comment made angry moment
+I am scared about the future at the moment,fear,1,scared future moment
+I feel nervous about the exam at the moment,fear,1,feel nervous exam moment
+I am afraid of what might happen at the moment,fear,1,afraid might happen moment
+This situation makes me anxious at the moment,fear,1,situation makes anxious moment
+I love spending time with my family at the moment,love,3,love spending time family moment
+I care deeply about my friends at the moment,love,3,care deeply friends moment
+I love this beautiful place at the moment,love,3,love beautiful place moment
+My family means everything to me at the moment,love,3,family means everything moment
+"Wow, I did not expect that at the moment",surprise,5,wow expect moment
+I am shocked by the result at the moment,surprise,5,shocked result moment
+That was an unexpected moment at the moment,surprise,5,unexpected moment moment
+I cannot believe what I just saw at the moment,surprise,5,cannot believe saw moment
+I feel happy and excited today during the day,joy,2,feel happy excited today day
+This wonderful news made me smile during the day,joy,2,wonderful news made smile day
+I am feeling cheerful and positive during the day,joy,2,feeling cheerful positive day
+I had a great time with my friends during the day,joy,2,great time friends day
+Today has been a beautiful day during the day,joy,2,today beautiful day day
+I am so pleased with the result during the day,joy,2,pleased result day
+I feel very sad today during the day,sadness,4,feel sad today day
+I miss my old friends during the day,sadness,4,miss old friends day
+I am feeling lonely right now during the day,sadness,4,feeling lonely right day
+This situation makes me unhappy during the day,sadness,4,situation makes unhappy day
+I am really angry with him during the day,anger,0,really angry day
+This behavior makes me furious during the day,anger,0,behavior makes furious day
+I am upset about what happened during the day,anger,0,upset happened day
+That comment made me angry during the day,anger,0,comment made angry day
+I am scared about the future during the day,fear,1,scared future day
+I feel nervous about the exam during the day,fear,1,feel nervous exam day
+I am afraid of what might happen during the day,fear,1,afraid might happen day
+This situation makes me anxious during the day,fear,1,situation makes anxious day
+I love spending time with my family during the day,love,3,love spending time family day
+I care deeply about my friends during the day,love,3,care deeply friends day
+I love this beautiful place during the day,love,3,love beautiful place day
+My family means everything to me during the day,love,3,family means everything day
+"Wow, I did not expect that during the day",surprise,5,wow expect day
+I am shocked by the result during the day,surprise,5,shocked result day
+That was an unexpected moment during the day,surprise,5,unexpected moment day
+I cannot believe what I just saw during the day,surprise,5,cannot believe saw day
+I feel happy and excited today after hearing that,joy,2,feel happy excited today hearing
+This wonderful news made me smile after hearing that,joy,2,wonderful news made smile hearing
+I am feeling cheerful and positive after hearing that,joy,2,feeling cheerful positive hearing
+I had a great time with my friends after hearing that,joy,2,great time friends hearing
+Today has been a beautiful day after hearing that,joy,2,today beautiful day hearing
+I am so pleased with the result after hearing that,joy,2,pleased result hearing
+I feel very sad today after hearing that,sadness,4,feel sad today hearing
+I miss my old friends after hearing that,sadness,4,miss old friends hearing
+I am feeling lonely right now after hearing that,sadness,4,feeling lonely right hearing
+This situation makes me unhappy after hearing that,sadness,4,situation makes unhappy hearing
+I am really angry with him after hearing that,anger,0,really angry hearing
+This behavior makes me furious after hearing that,anger,0,behavior makes furious hearing
+I am upset about what happened after hearing that,anger,0,upset happened hearing
+That comment made me angry after hearing that,anger,0,comment made angry hearing
+I am scared about the future after hearing that,fear,1,scared future hearing
+I feel nervous about the exam after hearing that,fear,1,feel nervous exam hearing
+I am afraid of what might happen after hearing that,fear,1,afraid might happen hearing
+This situation makes me anxious after hearing that,fear,1,situation makes anxious hearing
+I love spending time with my family after hearing that,love,3,love spending time family hearing
+I care deeply about my friends after hearing that,love,3,care deeply friends hearing
+I love this beautiful place after hearing that,love,3,love beautiful place hearing
+My family means everything to me after hearing that,love,3,family means everything hearing
+"Wow, I did not expect that after hearing that",surprise,5,wow expect hearing
+I am shocked by the result after hearing that,surprise,5,shocked result hearing
+That was an unexpected moment after hearing that,surprise,5,unexpected moment hearing
+I cannot believe what I just saw after hearing that,surprise,5,cannot believe saw hearing
+I feel happy and excited today,joy,2,feel happy excited today
+This wonderful news made me smile,joy,2,wonderful news made smile
+I am feeling cheerful and positive,joy,2,feeling cheerful positive
+I had a great time with my friends,joy,2,great time friends
+Today has been a beautiful day,joy,2,today beautiful day
+I am so pleased with the result,joy,2,pleased result
+I feel very sad today,sadness,4,feel sad today
+I miss my old friends,sadness,4,miss old friends
+I am feeling lonely right now,sadness,4,feeling lonely right
+This situation makes me unhappy,sadness,4,situation makes unhappy
+I am really angry with him,anger,0,really angry
+This behavior makes me furious,anger,0,behavior makes furious
+I am upset about what happened,anger,0,upset happened
+That comment made me angry,anger,0,comment made angry
+I am scared about the future,fear,1,scared future
+I feel nervous about the exam,fear,1,feel nervous exam
+I am afraid of what might happen,fear,1,afraid might happen
+This situation makes me anxious,fear,1,situation makes anxious
+I love spending time with my family,love,3,love spending time family
+I care deeply about my friends,love,3,care deeply friends
+I love this beautiful place,love,3,love beautiful place
+My family means everything to me,love,3,family means everything
+"Wow, I did not expect that",surprise,5,wow expect
+I am shocked by the result,surprise,5,shocked result
+That was an unexpected moment,surprise,5,unexpected moment
+I cannot believe what I just saw,surprise,5,cannot believe saw
+I feel happy and excited today today,joy,2,feel happy excited today today
+This wonderful news made me smile today,joy,2,wonderful news made smile today
+I am feeling cheerful and positive today,joy,2,feeling cheerful positive today
+I had a great time with my friends today,joy,2,great time friends today
+Today has been a beautiful day today,joy,2,today beautiful day today
+I am so pleased with the result today,joy,2,pleased result today
+I feel very sad today today,sadness,4,feel sad today today
+I miss my old friends today,sadness,4,miss old friends today
+I am feeling lonely right now today,sadness,4,feeling lonely right today
+This situation makes me unhappy today,sadness,4,situation makes unhappy today
+I am really angry with him today,anger,0,really angry today
+This behavior makes me furious today,anger,0,behavior makes furious today
+I am upset about what happened today,anger,0,upset happened today
+That comment made me angry today,anger,0,comment made angry today
+I am scared about the future today,fear,1,scared future today
+I feel nervous about the exam today,fear,1,feel nervous exam today
+I am afraid of what might happen today,fear,1,afraid might happen today
+This situation makes me anxious today,fear,1,situation makes anxious today
+I love spending time with my family today,love,3,love spending time family today
+I care deeply about my friends today,love,3,care deeply friends today
+I love this beautiful place today,love,3,love beautiful place today
+My family means everything to me today,love,3,family means everything today
+"Wow, I did not expect that today",surprise,5,wow expect today
+I am shocked by the result today,surprise,5,shocked result today
+That was an unexpected moment today,surprise,5,unexpected moment today
+I cannot believe what I just saw today,surprise,5,cannot believe saw today
+I feel happy and excited today right now,joy,2,feel happy excited today right
+This wonderful news made me smile right now,joy,2,wonderful news made smile right
+I am feeling cheerful and positive right now,joy,2,feeling cheerful positive right
+I had a great time with my friends right now,joy,2,great time friends right
+Today has been a beautiful day right now,joy,2,today beautiful day right
+I am so pleased with the result right now,joy,2,pleased result right
+I feel very sad today right now,sadness,4,feel sad today right
+I miss my old friends right now,sadness,4,miss old friends right
+I am feeling lonely right now right now,sadness,4,feeling lonely right right
+This situation makes me unhappy right now,sadness,4,situation makes unhappy right
+I am really angry with him right now,anger,0,really angry right
+This behavior makes me furious right now,anger,0,behavior makes furious right
+I am upset about what happened right now,anger,0,upset happened right
+That comment made me angry right now,anger,0,comment made angry right
+I am scared about the future right now,fear,1,scared future right
+I feel nervous about the exam right now,fear,1,feel nervous exam right
+I am afraid of what might happen right now,fear,1,afraid might happen right
+This situation makes me anxious right now,fear,1,situation makes anxious right
+I love spending time with my family right now,love,3,love spending time family right
+I care deeply about my friends right now,love,3,care deeply friends right
+I love this beautiful place right now,love,3,love beautiful place right
+My family means everything to me right now,love,3,family means everything right
+"Wow, I did not expect that right now",surprise,5,wow expect right
+I am shocked by the result right now,surprise,5,shocked result right
+That was an unexpected moment right now,surprise,5,unexpected moment right
+I cannot believe what I just saw right now,surprise,5,cannot believe saw right
+I feel happy and excited today this morning,joy,2,feel happy excited today morning
+This wonderful news made me smile this morning,joy,2,wonderful news made smile morning
+I am feeling cheerful and positive this morning,joy,2,feeling cheerful positive morning
+I had a great time with my friends this morning,joy,2,great time friends morning
+Today has been a beautiful day this morning,joy,2,today beautiful day morning
+I am so pleased with the result this morning,joy,2,pleased result morning
+I feel very sad today this morning,sadness,4,feel sad today morning
+I miss my old friends this morning,sadness,4,miss old friends morning
+I am feeling lonely right now this morning,sadness,4,feeling lonely right morning
+This situation makes me unhappy this morning,sadness,4,situation makes unhappy morning
+I am really angry with him this morning,anger,0,really angry morning
+This behavior makes me furious this morning,anger,0,behavior makes furious morning
+I am upset about what happened this morning,anger,0,upset happened morning
+That comment made me angry this morning,anger,0,comment made angry morning
+I am scared about the future this morning,fear,1,scared future morning
+I feel nervous about the exam this morning,fear,1,feel nervous exam morning
+I am afraid of what might happen this morning,fear,1,afraid might happen morning
+This situation makes me anxious this morning,fear,1,situation makes anxious morning
+I love spending time with my family this morning,love,3,love spending time family morning
+I care deeply about my friends this morning,love,3,care deeply friends morning
+I love this beautiful place this morning,love,3,love beautiful place morning
+My family means everything to me this morning,love,3,family means everything morning
+"Wow, I did not expect that this morning",surprise,5,wow expect morning
+I am shocked by the result this morning,surprise,5,shocked result morning
+That was an unexpected moment this morning,surprise,5,unexpected moment morning
+I cannot believe what I just saw this morning,surprise,5,cannot believe saw morning
+I feel happy and excited today this evening,joy,2,feel happy excited today evening
+This wonderful news made me smile this evening,joy,2,wonderful news made smile evening
+I am feeling cheerful and positive this evening,joy,2,feeling cheerful positive evening
+I had a great time with my friends this evening,joy,2,great time friends evening
+Today has been a beautiful day this evening,joy,2,today beautiful day evening
+I am so pleased with the result this evening,joy,2,pleased result evening
+I feel very sad today this evening,sadness,4,feel sad today evening
+I miss my old friends this evening,sadness,4,miss old friends evening
+I am feeling lonely right now this evening,sadness,4,feeling lonely right evening
+This situation makes me unhappy this evening,sadness,4,situation makes unhappy evening
+I am really angry with him this evening,anger,0,really angry evening
+This behavior makes me furious this evening,anger,0,behavior makes furious evening
+I am upset about what happened this evening,anger,0,upset happened evening
+That comment made me angry this evening,anger,0,comment made angry evening
+I am scared about the future this evening,fear,1,scared future evening
+I feel nervous about the exam this evening,fear,1,feel nervous exam evening
+I am afraid of what might happen this evening,fear,1,afraid might happen evening
+This situation makes me anxious this evening,fear,1,situation makes anxious evening
+I love spending time with my family this evening,love,3,love spending time family evening
+I care deeply about my friends this evening,love,3,care deeply friends evening
+I love this beautiful place this evening,love,3,love beautiful place evening
+My family means everything to me this evening,love,3,family means everything evening
+"Wow, I did not expect that this evening",surprise,5,wow expect evening
+I am shocked by the result this evening,surprise,5,shocked result evening
+That was an unexpected moment this evening,surprise,5,unexpected moment evening
+I cannot believe what I just saw this evening,surprise,5,cannot believe saw evening
+I feel happy and excited today after the news,joy,2,feel happy excited today news
+This wonderful news made me smile after the news,joy,2,wonderful news made smile news
+I am feeling cheerful and positive after the news,joy,2,feeling cheerful positive news
+I had a great time with my friends after the news,joy,2,great time friends news
+Today has been a beautiful day after the news,joy,2,today beautiful day news
+I am so pleased with the result after the news,joy,2,pleased result news
+I feel very sad today after the news,sadness,4,feel sad today news
+I miss my old friends after the news,sadness,4,miss old friends news
+I am feeling lonely right now after the news,sadness,4,feeling lonely right news
+This situation makes me unhappy after the news,sadness,4,situation makes unhappy news
+I am really angry with him after the news,anger,0,really angry news
+This behavior makes me furious after the news,anger,0,behavior makes furious news
+I am upset about what happened after the news,anger,0,upset happened news
+That comment made me angry after the news,anger,0,comment made angry news
+I am scared about the future after the news,fear,1,scared future news
+I feel nervous about the exam after the news,fear,1,feel nervous exam news
+I am afraid of what might happen after the news,fear,1,afraid might happen news
+This situation makes me anxious after the news,fear,1,situation makes anxious news
+I love spending time with my family after the news,love,3,love spending time family news
+I care deeply about my friends after the news,love,3,care deeply friends news
+I love this beautiful place after the news,love,3,love beautiful place news
+My family means everything to me after the news,love,3,family means everything news
+"Wow, I did not expect that after the news",surprise,5,wow expect news
+I am shocked by the result after the news,surprise,5,shocked result news
+That was an unexpected moment after the news,surprise,5,unexpected moment news
+I cannot believe what I just saw after the news,surprise,5,cannot believe saw news
+I feel happy and excited today because of this,joy,2,feel happy excited today
+This wonderful news made me smile because of this,joy,2,wonderful news made smile
+I am feeling cheerful and positive because of this,joy,2,feeling cheerful positive
+I had a great time with my friends because of this,joy,2,great time friends
+Today has been a beautiful day because of this,joy,2,today beautiful day
+I am so pleased with the result because of this,joy,2,pleased result
+I feel very sad today because of this,sadness,4,feel sad today
+I miss my old friends because of this,sadness,4,miss old friends
+I am feeling lonely right now because of this,sadness,4,feeling lonely right
+This situation makes me unhappy because of this,sadness,4,situation makes unhappy
+I am really angry with him because of this,anger,0,really angry
+This behavior makes me furious because of this,anger,0,behavior makes furious
+I am upset about what happened because of this,anger,0,upset happened
+That comment made me angry because of this,anger,0,comment made angry
+I am scared about the future because of this,fear,1,scared future
+I feel nervous about the exam because of this,fear,1,feel nervous exam
+I am afraid of what might happen because of this,fear,1,afraid might happen
+This situation makes me anxious because of this,fear,1,situation makes anxious
+I love spending time with my family because of this,love,3,love spending time family
+I care deeply about my friends because of this,love,3,care deeply friends
+I love this beautiful place because of this,love,3,love beautiful place
+My family means everything to me because of this,love,3,family means everything
+"Wow, I did not expect that because of this",surprise,5,wow expect
+I am shocked by the result because of this,surprise,5,shocked result
+That was an unexpected moment because of this,surprise,5,unexpected moment
+I cannot believe what I just saw because of this,surprise,5,cannot believe saw
+I feel happy and excited today at the moment,joy,2,feel happy excited today moment
+This wonderful news made me smile at the moment,joy,2,wonderful news made smile moment
+I am feeling cheerful and positive at the moment,joy,2,feeling cheerful positive moment
+I had a great time with my friends at the moment,joy,2,great time friends moment
+Today has been a beautiful day at the moment,joy,2,today beautiful day moment
+I am so pleased with the result at the moment,joy,2,pleased result moment
+I feel very sad today at the moment,sadness,4,feel sad today moment
+I miss my old friends at the moment,sadness,4,miss old friends moment
+I am feeling lonely right now at the moment,sadness,4,feeling lonely right moment
+This situation makes me unhappy at the moment,sadness,4,situation makes unhappy moment
+I am really angry with him at the moment,anger,0,really angry moment
+This behavior makes me furious at the moment,anger,0,behavior makes furious moment
+I am upset about what happened at the moment,anger,0,upset happened moment
+That comment made me angry at the moment,anger,0,comment made angry moment
+I am scared about the future at the moment,fear,1,scared future moment
+I feel nervous about the exam at the moment,fear,1,feel nervous exam moment
+I am afraid of what might happen at the moment,fear,1,afraid might happen moment
+This situation makes me anxious at the moment,fear,1,situation makes anxious moment
+I love spending time with my family at the moment,love,3,love spending time family moment
+I care deeply about my friends at the moment,love,3,care deeply friends moment
+I love this beautiful place at the moment,love,3,love beautiful place moment
+My family means everything to me at the moment,love,3,family means everything moment
+"Wow, I did not expect that at the moment",surprise,5,wow expect moment
+I am shocked by the result at the moment,surprise,5,shocked result moment
+That was an unexpected moment at the moment,surprise,5,unexpected moment moment
+I cannot believe what I just saw at the moment,surprise,5,cannot believe saw moment
+I feel happy and excited today during the day,joy,2,feel happy excited today day
+This wonderful news made me smile during the day,joy,2,wonderful news made smile day
+I am feeling cheerful and positive during the day,joy,2,feeling cheerful positive day
+I had a great time with my friends during the day,joy,2,great time friends day
+Today has been a beautiful day during the day,joy,2,today beautiful day day
+I am so pleased with the result during the day,joy,2,pleased result day
+I feel very sad today during the day,sadness,4,feel sad today day
+I miss my old friends during the day,sadness,4,miss old friends day
+I am feeling lonely right now during the day,sadness,4,feeling lonely right day
+This situation makes me unhappy during the day,sadness,4,situation makes unhappy day
+I am really angry with him during the day,anger,0,really angry day
+This behavior makes me furious during the day,anger,0,behavior makes furious day
+I am upset about what happened during the day,anger,0,upset happened day
+That comment made me angry during the day,anger,0,comment made angry day
+I am scared about the future during the day,fear,1,scared future day
+I feel nervous about the exam during the day,fear,1,feel nervous exam day
+I am afraid of what might happen during the day,fear,1,afraid might happen day
+This situation makes me anxious during the day,fear,1,situation makes anxious day
+I love spending time with my family during the day,love,3,love spending time family day
+I care deeply about my friends during the day,love,3,care deeply friends day
+I love this beautiful place during the day,love,3,love beautiful place day
+My family means everything to me during the day,love,3,family means everything day
+"Wow, I did not expect that during the day",surprise,5,wow expect day
+I am shocked by the result during the day,surprise,5,shocked result day
+That was an unexpected moment during the day,surprise,5,unexpected moment day
+I cannot believe what I just saw during the day,surprise,5,cannot believe saw day
+I feel happy and excited today after hearing that,joy,2,feel happy excited today hearing
+This wonderful news made me smile after hearing that,joy,2,wonderful news made smile hearing
+I am feeling cheerful and positive after hearing that,joy,2,feeling cheerful positive hearing
+I had a great time with my friends after hearing that,joy,2,great time friends hearing
+Today has been a beautiful day after hearing that,joy,2,today beautiful day hearing
+I am so pleased with the result after hearing that,joy,2,pleased result hearing
+I feel very sad today after hearing that,sadness,4,feel sad today hearing
+I miss my old friends after hearing that,sadness,4,miss old friends hearing
+I am feeling lonely right now after hearing that,sadness,4,feeling lonely right hearing
+This situation makes me unhappy after hearing that,sadness,4,situation makes unhappy hearing
+I am really angry with him after hearing that,anger,0,really angry hearing
+This behavior makes me furious after hearing that,anger,0,behavior makes furious hearing
+I am upset about what happened after hearing that,anger,0,upset happened hearing
+That comment made me angry after hearing that,anger,0,comment made angry hearing
+I am scared about the future after hearing that,fear,1,scared future hearing
+I feel nervous about the exam after hearing that,fear,1,feel nervous exam hearing
+I am afraid of what might happen after hearing that,fear,1,afraid might happen hearing
+This situation makes me anxious after hearing that,fear,1,situation makes anxious hearing
+I love spending time with my family after hearing that,love,3,love spending time family hearing
+I care deeply about my friends after hearing that,love,3,care deeply friends hearing
+I love this beautiful place after hearing that,love,3,love beautiful place hearing
+My family means everything to me after hearing that,love,3,family means everything hearing
+"Wow, I did not expect that after hearing that",surprise,5,wow expect hearing
+I am shocked by the result after hearing that,surprise,5,shocked result hearing
+That was an unexpected moment after hearing that,surprise,5,unexpected moment hearing
+I cannot believe what I just saw after hearing that,surprise,5,cannot believe saw hearing
+I feel happy and excited today,joy,2,feel happy excited today
+This wonderful news made me smile,joy,2,wonderful news made smile
+I am feeling cheerful and positive,joy,2,feeling cheerful positive
+I had a great time with my friends,joy,2,great time friends
+Today has been a beautiful day,joy,2,today beautiful day
+I am so pleased with the result,joy,2,pleased result
+I feel very sad today,sadness,4,feel sad today
+I miss my old friends,sadness,4,miss old friends
+I am feeling lonely right now,sadness,4,feeling lonely right
+This situation makes me unhappy,sadness,4,situation makes unhappy
+I am really angry with him,anger,0,really angry
+This behavior makes me furious,anger,0,behavior makes furious
+I am upset about what happened,anger,0,upset happened
+That comment made me angry,anger,0,comment made angry
+I am scared about the future,fear,1,scared future
+I feel nervous about the exam,fear,1,feel nervous exam
+I am afraid of what might happen,fear,1,afraid might happen
+This situation makes me anxious,fear,1,situation makes anxious
+I love spending time with my family,love,3,love spending time family
+I care deeply about my friends,love,3,care deeply friends
+I love this beautiful place,love,3,love beautiful place
+My family means everything to me,love,3,family means everything
+"Wow, I did not expect that",surprise,5,wow expect
+I am shocked by the result,surprise,5,shocked result
+That was an unexpected moment,surprise,5,unexpected moment
+I cannot believe what I just saw,surprise,5,cannot believe saw
+I feel happy and excited today today,joy,2,feel happy excited today today
+This wonderful news made me smile today,joy,2,wonderful news made smile today
+I am feeling cheerful and positive today,joy,2,feeling cheerful positive today
+I had a great time with my friends today,joy,2,great time friends today
+Today has been a beautiful day today,joy,2,today beautiful day today
+I am so pleased with the result today,joy,2,pleased result today
+I feel very sad today today,sadness,4,feel sad today today
+I miss my old friends today,sadness,4,miss old friends today
+I am feeling lonely right now today,sadness,4,feeling lonely right today
+This situation makes me unhappy today,sadness,4,situation makes unhappy today
+I am really angry with him today,anger,0,really angry today
+This behavior makes me furious today,anger,0,behavior makes furious today
+I am upset about what happened today,anger,0,upset happened today
+That comment made me angry today,anger,0,comment made angry today
+I am scared about the future today,fear,1,scared future today
+I feel nervous about the exam today,fear,1,feel nervous exam today
+I am afraid of what might happen today,fear,1,afraid might happen today
+This situation makes me anxious today,fear,1,situation makes anxious today
+I love spending time with my family today,love,3,love spending time family today
+I care deeply about my friends today,love,3,care deeply friends today
+I love this beautiful place today,love,3,love beautiful place today
+My family means everything to me today,love,3,family means everything today
+"Wow, I did not expect that today",surprise,5,wow expect today
+I am shocked by the result today,surprise,5,shocked result today
+That was an unexpected moment today,surprise,5,unexpected moment today
+I cannot believe what I just saw today,surprise,5,cannot believe saw today
+I feel happy and excited today right now,joy,2,feel happy excited today right
+This wonderful news made me smile right now,joy,2,wonderful news made smile right
+I am feeling cheerful and positive right now,joy,2,feeling cheerful positive right
+I had a great time with my friends right now,joy,2,great time friends right
+Today has been a beautiful day right now,joy,2,today beautiful day right
+I am so pleased with the result right now,joy,2,pleased result right
+I feel very sad today right now,sadness,4,feel sad today right
+I miss my old friends right now,sadness,4,miss old friends right
+I am feeling lonely right now right now,sadness,4,feeling lonely right right
+This situation makes me unhappy right now,sadness,4,situation makes unhappy right
+I am really angry with him right now,anger,0,really angry right
+This behavior makes me furious right now,anger,0,behavior makes furious right
+I am upset about what happened right now,anger,0,upset happened right
+That comment made me angry right now,anger,0,comment made angry right
+I am scared about the future right now,fear,1,scared future right
+I feel nervous about the exam right now,fear,1,feel nervous exam right
+I am afraid of what might happen right now,fear,1,afraid might happen right
+This situation makes me anxious right now,fear,1,situation makes anxious right
+I love spending time with my family right now,love,3,love spending time family right
+I care deeply about my friends right now,love,3,care deeply friends right
+I love this beautiful place right now,love,3,love beautiful place right
+My family means everything to me right now,love,3,family means everything right
+"Wow, I did not expect that right now",surprise,5,wow expect right
+I am shocked by the result right now,surprise,5,shocked result right
+That was an unexpected moment right now,surprise,5,unexpected moment right
+I cannot believe what I just saw right now,surprise,5,cannot believe saw right
+I feel happy and excited today this morning,joy,2,feel happy excited today morning
+This wonderful news made me smile this morning,joy,2,wonderful news made smile morning
+I am feeling cheerful and positive this morning,joy,2,feeling cheerful positive morning
+I had a great time with my friends this morning,joy,2,great time friends morning
+Today has been a beautiful day this morning,joy,2,today beautiful day morning
+I am so pleased with the result this morning,joy,2,pleased result morning
+I feel very sad today this morning,sadness,4,feel sad today morning
+I miss my old friends this morning,sadness,4,miss old friends morning
+I am feeling lonely right now this morning,sadness,4,feeling lonely right morning
+This situation makes me unhappy this morning,sadness,4,situation makes unhappy morning
+I am really angry with him this morning,anger,0,really angry morning
+This behavior makes me furious this morning,anger,0,behavior makes furious morning
+I am upset about what happened this morning,anger,0,upset happened morning
+That comment made me angry this morning,anger,0,comment made angry morning
+I am scared about the future this morning,fear,1,scared future morning
+I feel nervous about the exam this morning,fear,1,feel nervous exam morning
+I am afraid of what might happen this morning,fear,1,afraid might happen morning
+This situation makes me anxious this morning,fear,1,situation makes anxious morning
+I love spending time with my family this morning,love,3,love spending time family morning
+I care deeply about my friends this morning,love,3,care deeply friends morning
+I love this beautiful place this morning,love,3,love beautiful place morning
+My family means everything to me this morning,love,3,family means everything morning
+"Wow, I did not expect that this morning",surprise,5,wow expect morning
+I am shocked by the result this morning,surprise,5,shocked result morning
+That was an unexpected moment this morning,surprise,5,unexpected moment morning
+I cannot believe what I just saw this morning,surprise,5,cannot believe saw morning
+I feel happy and excited today this evening,joy,2,feel happy excited today evening
+This wonderful news made me smile this evening,joy,2,wonderful news made smile evening
+I am feeling cheerful and positive this evening,joy,2,feeling cheerful positive evening
+I had a great time with my friends this evening,joy,2,great time friends evening
+Today has been a beautiful day this evening,joy,2,today beautiful day evening
+I am so pleased with the result this evening,joy,2,pleased result evening
+I feel very sad today this evening,sadness,4,feel sad today evening
+I miss my old friends this evening,sadness,4,miss old friends evening
+I am feeling lonely right now this evening,sadness,4,feeling lonely right evening
+This situation makes me unhappy this evening,sadness,4,situation makes unhappy evening
+I am really angry with him this evening,anger,0,really angry evening
+This behavior makes me furious this evening,anger,0,behavior makes furious evening
+I am upset about what happened this evening,anger,0,upset happened evening
+That comment made me angry this evening,anger,0,comment made angry evening
+I am scared about the future this evening,fear,1,scared future evening
+I feel nervous about the exam this evening,fear,1,feel nervous exam evening
+I am afraid of what might happen this evening,fear,1,afraid might happen evening
+This situation makes me anxious this evening,fear,1,situation makes anxious evening
+I love spending time with my family this evening,love,3,love spending time family evening
+I care deeply about my friends this evening,love,3,care deeply friends evening
+I love this beautiful place this evening,love,3,love beautiful place evening
+My family means everything to me this evening,love,3,family means everything evening
+"Wow, I did not expect that this evening",surprise,5,wow expect evening
+I am shocked by the result this evening,surprise,5,shocked result evening
+That was an unexpected moment this evening,surprise,5,unexpected moment evening
+I cannot believe what I just saw this evening,surprise,5,cannot believe saw evening
+I feel happy and excited today after the news,joy,2,feel happy excited today news
+This wonderful news made me smile after the news,joy,2,wonderful news made smile news
+I am feeling cheerful and positive after the news,joy,2,feeling cheerful positive news
+I had a great time with my friends after the news,joy,2,great time friends news
+Today has been a beautiful day after the news,joy,2,today beautiful day news
+I am so pleased with the result after the news,joy,2,pleased result news
+I feel very sad today after the news,sadness,4,feel sad today news
+I miss my old friends after the news,sadness,4,miss old friends news
+I am feeling lonely right now after the news,sadness,4,feeling lonely right news
+This situation makes me unhappy after the news,sadness,4,situation makes unhappy news
+I am really angry with him after the news,anger,0,really angry news
+This behavior makes me furious after the news,anger,0,behavior makes furious news
+I am upset about what happened after the news,anger,0,upset happened news
+That comment made me angry after the news,anger,0,comment made angry news
+I am scared about the future after the news,fear,1,scared future news
+I feel nervous about the exam after the news,fear,1,feel nervous exam news
+I am afraid of what might happen after the news,fear,1,afraid might happen news
+This situation makes me anxious after the news,fear,1,situation makes anxious news
+I love spending time with my family after the news,love,3,love spending time family news
+I care deeply about my friends after the news,love,3,care deeply friends news
+I love this beautiful place after the news,love,3,love beautiful place news
+My family means everything to me after the news,love,3,family means everything news
+"Wow, I did not expect that after the news",surprise,5,wow expect news
+I am shocked by the result after the news,surprise,5,shocked result news
+That was an unexpected moment after the news,surprise,5,unexpected moment news
+I cannot believe what I just saw after the news,surprise,5,cannot believe saw news
+I feel happy and excited today because of this,joy,2,feel happy excited today
+This wonderful news made me smile because of this,joy,2,wonderful news made smile
+I am feeling cheerful and positive because of this,joy,2,feeling cheerful positive
+I had a great time with my friends because of this,joy,2,great time friends
+Today has been a beautiful day because of this,joy,2,today beautiful day
+I am so pleased with the result because of this,joy,2,pleased result
+I feel very sad today because of this,sadness,4,feel sad today
+I miss my old friends because of this,sadness,4,miss old friends
+I am feeling lonely right now because of this,sadness,4,feeling lonely right
+This situation makes me unhappy because of this,sadness,4,situation makes unhappy
+I am really angry with him because of this,anger,0,really angry
+This behavior makes me furious because of this,anger,0,behavior makes furious
+I am upset about what happened because of this,anger,0,upset happened
+That comment made me angry because of this,anger,0,comment made angry
+I am scared about the future because of this,fear,1,scared future
+I feel nervous about the exam because of this,fear,1,feel nervous exam
+I am afraid of what might happen because of this,fear,1,afraid might happen
+This situation makes me anxious because of this,fear,1,situation makes anxious
+I love spending time with my family because of this,love,3,love spending time family
+I care deeply about my friends because of this,love,3,care deeply friends
+I love this beautiful place because of this,love,3,love beautiful place
+My family means everything to me because of this,love,3,family means everything
+"Wow, I did not expect that because of this",surprise,5,wow expect
+I am shocked by the result because of this,surprise,5,shocked result
+That was an unexpected moment because of this,surprise,5,unexpected moment
+I cannot believe what I just saw because of this,surprise,5,cannot believe saw
+I feel happy and excited today at the moment,joy,2,feel happy excited today moment
+This wonderful news made me smile at the moment,joy,2,wonderful news made smile moment
+I am feeling cheerful and positive at the moment,joy,2,feeling cheerful positive moment
+I had a great time with my friends at the moment,joy,2,great time friends moment
+Today has been a beautiful day at the moment,joy,2,today beautiful day moment
+I am so pleased with the result at the moment,joy,2,pleased result moment
+I feel very sad today at the moment,sadness,4,feel sad today moment
+I miss my old friends at the moment,sadness,4,miss old friends moment
+I am feeling lonely right now at the moment,sadness,4,feeling lonely right moment
+This situation makes me unhappy at the moment,sadness,4,situation makes unhappy moment
+I am really angry with him at the moment,anger,0,really angry moment
+This behavior makes me furious at the moment,anger,0,behavior makes furious moment
+I am upset about what happened at the moment,anger,0,upset happened moment
+That comment made me angry at the moment,anger,0,comment made angry moment
+I am scared about the future at the moment,fear,1,scared future moment
+I feel nervous about the exam at the moment,fear,1,feel nervous exam moment
+I am afraid of what might happen at the moment,fear,1,afraid might happen moment
+This situation makes me anxious at the moment,fear,1,situation makes anxious moment
+I love spending time with my family at the moment,love,3,love spending time family moment
+I care deeply about my friends at the moment,love,3,care deeply friends moment
+I love this beautiful place at the moment,love,3,love beautiful place moment
+My family means everything to me at the moment,love,3,family means everything moment
+"Wow, I did not expect that at the moment",surprise,5,wow expect moment
+I am shocked by the result at the moment,surprise,5,shocked result moment
+That was an unexpected moment at the moment,surprise,5,unexpected moment moment
+I cannot believe what I just saw at the moment,surprise,5,cannot believe saw moment
+I feel happy and excited today during the day,joy,2,feel happy excited today day
+This wonderful news made me smile during the day,joy,2,wonderful news made smile day
+I am feeling cheerful and positive during the day,joy,2,feeling cheerful positive day
+I had a great time with my friends during the day,joy,2,great time friends day
+Today has been a beautiful day during the day,joy,2,today beautiful day day
+I am so pleased with the result during the day,joy,2,pleased result day
+I feel very sad today during the day,sadness,4,feel sad today day
+I miss my old friends during the day,sadness,4,miss old friends day
+I am feeling lonely right now during the day,sadness,4,feeling lonely right day
+This situation makes me unhappy during the day,sadness,4,situation makes unhappy day
+I am really angry with him during the day,anger,0,really angry day
+This behavior makes me furious during the day,anger,0,behavior makes furious day
+I am upset about what happened during the day,anger,0,upset happened day
+That comment made me angry during the day,anger,0,comment made angry day
+I am scared about the future during the day,fear,1,scared future day
+I feel nervous about the exam during the day,fear,1,feel nervous exam day
+I am afraid of what might happen during the day,fear,1,afraid might happen day
+This situation makes me anxious during the day,fear,1,situation makes anxious day
+I love spending time with my family during the day,love,3,love spending time family day
+I care deeply about my friends during the day,love,3,care deeply friends day
+I love this beautiful place during the day,love,3,love beautiful place day
+My family means everything to me during the day,love,3,family means everything day
+"Wow, I did not expect that during the day",surprise,5,wow expect day
+I am shocked by the result during the day,surprise,5,shocked result day
+That was an unexpected moment during the day,surprise,5,unexpected moment day
+I cannot believe what I just saw during the day,surprise,5,cannot believe saw day
+I feel happy and excited today after hearing that,joy,2,feel happy excited today hearing
+This wonderful news made me smile after hearing that,joy,2,wonderful news made smile hearing
+I am feeling cheerful and positive after hearing that,joy,2,feeling cheerful positive hearing
+I had a great time with my friends after hearing that,joy,2,great time friends hearing
+Today has been a beautiful day after hearing that,joy,2,today beautiful day hearing
+I am so pleased with the result after hearing that,joy,2,pleased result hearing
+I feel very sad today after hearing that,sadness,4,feel sad today hearing
+I miss my old friends after hearing that,sadness,4,miss old friends hearing
+I am feeling lonely right now after hearing that,sadness,4,feeling lonely right hearing
+This situation makes me unhappy after hearing that,sadness,4,situation makes unhappy hearing
+I am really angry with him after hearing that,anger,0,really angry hearing
+This behavior makes me furious after hearing that,anger,0,behavior makes furious hearing
+I am upset about what happened after hearing that,anger,0,upset happened hearing
+That comment made me angry after hearing that,anger,0,comment made angry hearing
+I am scared about the future after hearing that,fear,1,scared future hearing
+I feel nervous about the exam after hearing that,fear,1,feel nervous exam hearing
+I am afraid of what might happen after hearing that,fear,1,afraid might happen hearing
+This situation makes me anxious after hearing that,fear,1,situation makes anxious hearing
+I love spending time with my family after hearing that,love,3,love spending time family hearing
+I care deeply about my friends after hearing that,love,3,care deeply friends hearing
+I love this beautiful place after hearing that,love,3,love beautiful place hearing
+My family means everything to me after hearing that,love,3,family means everything hearing
+"Wow, I did not expect that after hearing that",surprise,5,wow expect hearing
+I am shocked by the result after hearing that,surprise,5,shocked result hearing
+That was an unexpected moment after hearing that,surprise,5,unexpected moment hearing
+I cannot believe what I just saw after hearing that,surprise,5,cannot believe saw hearing
+I feel happy and excited today,joy,2,feel happy excited today
+This wonderful news made me smile,joy,2,wonderful news made smile
+I am feeling cheerful and positive,joy,2,feeling cheerful positive
+I had a great time with my friends,joy,2,great time friends
+Today has been a beautiful day,joy,2,today beautiful day
+I am so pleased with the result,joy,2,pleased result
+I feel very sad today,sadness,4,feel sad today
+I miss my old friends,sadness,4,miss old friends
+I am feeling lonely right now,sadness,4,feeling lonely right
+This situation makes me unhappy,sadness,4,situation makes unhappy
+I am really angry with him,anger,0,really angry
+This behavior makes me furious,anger,0,behavior makes furious
+I am upset about what happened,anger,0,upset happened
+That comment made me angry,anger,0,comment made angry
+I am scared about the future,fear,1,scared future
+I feel nervous about the exam,fear,1,feel nervous exam
+I am afraid of what might happen,fear,1,afraid might happen
+This situation makes me anxious,fear,1,situation makes anxious
+I love spending time with my family,love,3,love spending time family
+I care deeply about my friends,love,3,care deeply friends
+I love this beautiful place,love,3,love beautiful place
+My family means everything to me,love,3,family means everything
+"Wow, I did not expect that",surprise,5,wow expect
+I am shocked by the result,surprise,5,shocked result
+That was an unexpected moment,surprise,5,unexpected moment
+I cannot believe what I just saw,surprise,5,cannot believe saw
+I feel happy and excited today today,joy,2,feel happy excited today today
+This wonderful news made me smile today,joy,2,wonderful news made smile today
+I am feeling cheerful and positive today,joy,2,feeling cheerful positive today
+I had a great time with my friends today,joy,2,great time friends today
+Today has been a beautiful day today,joy,2,today beautiful day today
+I am so pleased with the result today,joy,2,pleased result today
+I feel very sad today today,sadness,4,feel sad today today
+I miss my old friends today,sadness,4,miss old friends today
+I am feeling lonely right now today,sadness,4,feeling lonely right today
+This situation makes me unhappy today,sadness,4,situation makes unhappy today
+I am really angry with him today,anger,0,really angry today
+This behavior makes me furious today,anger,0,behavior makes furious today
+I am upset about what happened today,anger,0,upset happened today
+That comment made me angry today,anger,0,comment made angry today
+I am scared about the future today,fear,1,scared future today
+I feel nervous about the exam today,fear,1,feel nervous exam today
+I am afraid of what might happen today,fear,1,afraid might happen today
+This situation makes me anxious today,fear,1,situation makes anxious today
+I love spending time with my family today,love,3,love spending time family today
+I care deeply about my friends today,love,3,care deeply friends today
+I love this beautiful place today,love,3,love beautiful place today
+My family means everything to me today,love,3,family means everything today
+"Wow, I did not expect that today",surprise,5,wow expect today
+I am shocked by the result today,surprise,5,shocked result today
+That was an unexpected moment today,surprise,5,unexpected moment today
+I cannot believe what I just saw today,surprise,5,cannot believe saw today
+I feel happy and excited today right now,joy,2,feel happy excited today right
+This wonderful news made me smile right now,joy,2,wonderful news made smile right
+I am feeling cheerful and positive right now,joy,2,feeling cheerful positive right
+I had a great time with my friends right now,joy,2,great time friends right
+Today has been a beautiful day right now,joy,2,today beautiful day right
+I am so pleased with the result right now,joy,2,pleased result right
+I feel very sad today right now,sadness,4,feel sad today right
+I miss my old friends right now,sadness,4,miss old friends right
+I am feeling lonely right now right now,sadness,4,feeling lonely right right
+This situation makes me unhappy right now,sadness,4,situation makes unhappy right
+I am really angry with him right now,anger,0,really angry right
+This behavior makes me furious right now,anger,0,behavior makes furious right
+I am upset about what happened right now,anger,0,upset happened right
+That comment made me angry right now,anger,0,comment made angry right
+I am scared about the future right now,fear,1,scared future right
+I feel nervous about the exam right now,fear,1,feel nervous exam right
+I am afraid of what might happen right now,fear,1,afraid might happen right
+This situation makes me anxious right now,fear,1,situation makes anxious right
+I love spending time with my family right now,love,3,love spending time family right
+I care deeply about my friends right now,love,3,care deeply friends right
+I love this beautiful place right now,love,3,love beautiful place right
+My family means everything to me right now,love,3,family means everything right
+"Wow, I did not expect that right now",surprise,5,wow expect right
+I am shocked by the result right now,surprise,5,shocked result right
+That was an unexpected moment right now,surprise,5,unexpected moment right
+I cannot believe what I just saw right now,surprise,5,cannot believe saw right
+I feel happy and excited today this morning,joy,2,feel happy excited today morning
+This wonderful news made me smile this morning,joy,2,wonderful news made smile morning
+I am feeling cheerful and positive this morning,joy,2,feeling cheerful positive morning
+I had a great time with my friends this morning,joy,2,great time friends morning
+Today has been a beautiful day this morning,joy,2,today beautiful day morning
+I am so pleased with the result this morning,joy,2,pleased result morning
+I feel very sad today this morning,sadness,4,feel sad today morning
+I miss my old friends this morning,sadness,4,miss old friends morning
+I am feeling lonely right now this morning,sadness,4,feeling lonely right morning
+This situation makes me unhappy this morning,sadness,4,situation makes unhappy morning
+I am really angry with him this morning,anger,0,really angry morning
+This behavior makes me furious this morning,anger,0,behavior makes furious morning
+I am upset about what happened this morning,anger,0,upset happened morning
+That comment made me angry this morning,anger,0,comment made angry morning
+I am scared about the future this morning,fear,1,scared future morning
+I feel nervous about the exam this morning,fear,1,feel nervous exam morning
+I am afraid of what might happen this morning,fear,1,afraid might happen morning
+This situation makes me anxious this morning,fear,1,situation makes anxious morning
+I love spending time with my family this morning,love,3,love spending time family morning
+I care deeply about my friends this morning,love,3,care deeply friends morning
+I love this beautiful place this morning,love,3,love beautiful place morning
+My family means everything to me this morning,love,3,family means everything morning
+"Wow, I did not expect that this morning",surprise,5,wow expect morning
+I am shocked by the result this morning,surprise,5,shocked result morning
+That was an unexpected moment this morning,surprise,5,unexpected moment morning
+I cannot believe what I just saw this morning,surprise,5,cannot believe saw morning
+I feel happy and excited today this evening,joy,2,feel happy excited today evening
+This wonderful news made me smile this evening,joy,2,wonderful news made smile evening
+I am feeling cheerful and positive this evening,joy,2,feeling cheerful positive evening
+I had a great time with my friends this evening,joy,2,great time friends evening
+Today has been a beautiful day this evening,joy,2,today beautiful day evening
+I am so pleased with the result this evening,joy,2,pleased result evening
+I feel very sad today this evening,sadness,4,feel sad today evening
+I miss my old friends this evening,sadness,4,miss old friends evening
+I am feeling lonely right now this evening,sadness,4,feeling lonely right evening
+This situation makes me unhappy this evening,sadness,4,situation makes unhappy evening
+I am really angry with him this evening,anger,0,really angry evening
+This behavior makes me furious this evening,anger,0,behavior makes furious evening
+I am upset about what happened this evening,anger,0,upset happened evening
+That comment made me angry this evening,anger,0,comment made angry evening
+I am scared about the future this evening,fear,1,scared future evening
+I feel nervous about the exam this evening,fear,1,feel nervous exam evening
+I am afraid of what might happen this evening,fear,1,afraid might happen evening
+This situation makes me anxious this evening,fear,1,situation makes anxious evening
+I love spending time with my family this evening,love,3,love spending time family evening
+I care deeply about my friends this evening,love,3,care deeply friends evening
+I love this beautiful place this evening,love,3,love beautiful place evening
+My family means everything to me this evening,love,3,family means everything evening
+"Wow, I did not expect that this evening",surprise,5,wow expect evening
+I am shocked by the result this evening,surprise,5,shocked result evening
+That was an unexpected moment this evening,surprise,5,unexpected moment evening
+I cannot believe what I just saw this evening,surprise,5,cannot believe saw evening
+I feel happy and excited today after the news,joy,2,feel happy excited today news
+This wonderful news made me smile after the news,joy,2,wonderful news made smile news
+I am feeling cheerful and positive after the news,joy,2,feeling cheerful positive news
+I had a great time with my friends after the news,joy,2,great time friends news
+Today has been a beautiful day after the news,joy,2,today beautiful day news
+I am so pleased with the result after the news,joy,2,pleased result news
+I feel very sad today after the news,sadness,4,feel sad today news
+I miss my old friends after the news,sadness,4,miss old friends news
+I am feeling lonely right now after the news,sadness,4,feeling lonely right news
+This situation makes me unhappy after the news,sadness,4,situation makes unhappy news
+I am really angry with him after the news,anger,0,really angry news
+This behavior makes me furious after the news,anger,0,behavior makes furious news
+I am upset about what happened after the news,anger,0,upset happened news
+That comment made me angry after the news,anger,0,comment made angry news
+I am scared about the future after the news,fear,1,scared future news
+I feel nervous about the exam after the news,fear,1,feel nervous exam news
+I am afraid of what might happen after the news,fear,1,afraid might happen news
+This situation makes me anxious after the news,fear,1,situation makes anxious news
+I love spending time with my family after the news,love,3,love spending time family news
+I care deeply about my friends after the news,love,3,care deeply friends news
+I love this beautiful place after the news,love,3,love beautiful place news
+My family means everything to me after the news,love,3,family means everything news
+"Wow, I did not expect that after the news",surprise,5,wow expect news
+I am shocked by the result after the news,surprise,5,shocked result news
+That was an unexpected moment after the news,surprise,5,unexpected moment news
+I cannot believe what I just saw after the news,surprise,5,cannot believe saw news
+I feel happy and excited today because of this,joy,2,feel happy excited today
+This wonderful news made me smile because of this,joy,2,wonderful news made smile
+I am feeling cheerful and positive because of this,joy,2,feeling cheerful positive
+I had a great time with my friends because of this,joy,2,great time friends
+Today has been a beautiful day because of this,joy,2,today beautiful day
+I am so pleased with the result because of this,joy,2,pleased result
+I feel very sad today because of this,sadness,4,feel sad today
+I miss my old friends because of this,sadness,4,miss old friends
+I am feeling lonely right now because of this,sadness,4,feeling lonely right
+This situation makes me unhappy because of this,sadness,4,situation makes unhappy
+I am really angry with him because of this,anger,0,really angry
+This behavior makes me furious because of this,anger,0,behavior makes furious
+I am upset about what happened because of this,anger,0,upset happened
+That comment made me angry because of this,anger,0,comment made angry
+I am scared about the future because of this,fear,1,scared future
+I feel nervous about the exam because of this,fear,1,feel nervous exam
+I am afraid of what might happen because of this,fear,1,afraid might happen
+This situation makes me anxious because of this,fear,1,situation makes anxious
+I love spending time with my family because of this,love,3,love spending time family
+I care deeply about my friends because of this,love,3,care deeply friends
+I love this beautiful place because of this,love,3,love beautiful place
+My family means everything to me because of this,love,3,family means everything
+"Wow, I did not expect that because of this",surprise,5,wow expect
+I am shocked by the result because of this,surprise,5,shocked result
+That was an unexpected moment because of this,surprise,5,unexpected moment
+I cannot believe what I just saw because of this,surprise,5,cannot believe saw
+I feel happy and excited today at the moment,joy,2,feel happy excited today moment
+This wonderful news made me smile at the moment,joy,2,wonderful news made smile moment
+I am feeling cheerful and positive at the moment,joy,2,feeling cheerful positive moment
+I had a great time with my friends at the moment,joy,2,great time friends moment
+Today has been a beautiful day at the moment,joy,2,today beautiful day moment
+I am so pleased with the result at the moment,joy,2,pleased result moment
+I feel very sad today at the moment,sadness,4,feel sad today moment
+I miss my old friends at the moment,sadness,4,miss old friends moment
+I am feeling lonely right now at the moment,sadness,4,feeling lonely right moment
+This situation makes me unhappy at the moment,sadness,4,situation makes unhappy moment
+I am really angry with him at the moment,anger,0,really angry moment
+This behavior makes me furious at the moment,anger,0,behavior makes furious moment
+I am upset about what happened at the moment,anger,0,upset happened moment
+That comment made me angry at the moment,anger,0,comment made angry moment
+I am scared about the future at the moment,fear,1,scared future moment
+I feel nervous about the exam at the moment,fear,1,feel nervous exam moment
+I am afraid of what might happen at the moment,fear,1,afraid might happen moment
+This situation makes me anxious at the moment,fear,1,situation makes anxious moment
+I love spending time with my family at the moment,love,3,love spending time family moment
+I care deeply about my friends at the moment,love,3,care deeply friends moment
+I love this beautiful place at the moment,love,3,love beautiful place moment
+My family means everything to me at the moment,love,3,family means everything moment
+"Wow, I did not expect that at the moment",surprise,5,wow expect moment
+I am shocked by the result at the moment,surprise,5,shocked result moment
+That was an unexpected moment at the moment,surprise,5,unexpected moment moment
+I cannot believe what I just saw at the moment,surprise,5,cannot believe saw moment
+I feel happy and excited today during the day,joy,2,feel happy excited today day
+This wonderful news made me smile during the day,joy,2,wonderful news made smile day
+I am feeling cheerful and positive during the day,joy,2,feeling cheerful positive day
+I had a great time with my friends during the day,joy,2,great time friends day
+Today has been a beautiful day during the day,joy,2,today beautiful day day
+I am so pleased with the result during the day,joy,2,pleased result day
+I feel very sad today during the day,sadness,4,feel sad today day
+I miss my old friends during the day,sadness,4,miss old friends day
+I am feeling lonely right now during the day,sadness,4,feeling lonely right day
+This situation makes me unhappy during the day,sadness,4,situation makes unhappy day
+I am really angry with him during the day,anger,0,really angry day
+This behavior makes me furious during the day,anger,0,behavior makes furious day
+I am upset about what happened during the day,anger,0,upset happened day
+That comment made me angry during the day,anger,0,comment made angry day
+I am scared about the future during the day,fear,1,scared future day
+I feel nervous about the exam during the day,fear,1,feel nervous exam day
+I am afraid of what might happen during the day,fear,1,afraid might happen day
+This situation makes me anxious during the day,fear,1,situation makes anxious day
+I love spending time with my family during the day,love,3,love spending time family day
+I care deeply about my friends during the day,love,3,care deeply friends day
+I love this beautiful place during the day,love,3,love beautiful place day
+My family means everything to me during the day,love,3,family means everything day
+"Wow, I did not expect that during the day",surprise,5,wow expect day
+I am shocked by the result during the day,surprise,5,shocked result day
+That was an unexpected moment during the day,surprise,5,unexpected moment day
+I cannot believe what I just saw during the day,surprise,5,cannot believe saw day
+I feel happy and excited today after hearing that,joy,2,feel happy excited today hearing
+This wonderful news made me smile after hearing that,joy,2,wonderful news made smile hearing
+I am feeling cheerful and positive after hearing that,joy,2,feeling cheerful positive hearing
+I had a great time with my friends after hearing that,joy,2,great time friends hearing
+Today has been a beautiful day after hearing that,joy,2,today beautiful day hearing
+I am so pleased with the result after hearing that,joy,2,pleased result hearing
+I feel very sad today after hearing that,sadness,4,feel sad today hearing
+I miss my old friends after hearing that,sadness,4,miss old friends hearing
+I am feeling lonely right now after hearing that,sadness,4,feeling lonely right hearing
+This situation makes me unhappy after hearing that,sadness,4,situation makes unhappy hearing
+I am really angry with him after hearing that,anger,0,really angry hearing
+This behavior makes me furious after hearing that,anger,0,behavior makes furious hearing
+I am upset about what happened after hearing that,anger,0,upset happened hearing
+That comment made me angry after hearing that,anger,0,comment made angry hearing
+I am scared about the future after hearing that,fear,1,scared future hearing
+I feel nervous about the exam after hearing that,fear,1,feel nervous exam hearing
+I am afraid of what might happen after hearing that,fear,1,afraid might happen hearing
+This situation makes me anxious after hearing that,fear,1,situation makes anxious hearing
+I love spending time with my family after hearing that,love,3,love spending time family hearing
+I care deeply about my friends after hearing that,love,3,care deeply friends hearing
+I love this beautiful place after hearing that,love,3,love beautiful place hearing
+My family means everything to me after hearing that,love,3,family means everything hearing
+"Wow, I did not expect that after hearing that",surprise,5,wow expect hearing
+I am shocked by the result after hearing that,surprise,5,shocked result hearing
+That was an unexpected moment after hearing that,surprise,5,unexpected moment hearing
+I cannot believe what I just saw after hearing that,surprise,5,cannot believe saw hearing
+I feel happy and excited today,joy,2,feel happy excited today
+This wonderful news made me smile,joy,2,wonderful news made smile
+I am feeling cheerful and positive,joy,2,feeling cheerful positive
+I had a great time with my friends,joy,2,great time friends
+Today has been a beautiful day,joy,2,today beautiful day
+I am so pleased with the result,joy,2,pleased result
+I feel very sad today,sadness,4,feel sad today
+I miss my old friends,sadness,4,miss old friends
+I am feeling lonely right now,sadness,4,feeling lonely right
+This situation makes me unhappy,sadness,4,situation makes unhappy
+I am really angry with him,anger,0,really angry
+This behavior makes me furious,anger,0,behavior makes furious
+I am upset about what happened,anger,0,upset happened
+That comment made me angry,anger,0,comment made angry
+I am scared about the future,fear,1,scared future
+I feel nervous about the exam,fear,1,feel nervous exam
+I am afraid of what might happen,fear,1,afraid might happen
+This situation makes me anxious,fear,1,situation makes anxious
+I love spending time with my family,love,3,love spending time family
+I care deeply about my friends,love,3,care deeply friends
+I love this beautiful place,love,3,love beautiful place
+My family means everything to me,love,3,family means everything
+"Wow, I did not expect that",surprise,5,wow expect
+I am shocked by the result,surprise,5,shocked result
+That was an unexpected moment,surprise,5,unexpected moment
+I cannot believe what I just saw,surprise,5,cannot believe saw
+I feel happy and excited today today,joy,2,feel happy excited today today
+This wonderful news made me smile today,joy,2,wonderful news made smile today
+I am feeling cheerful and positive today,joy,2,feeling cheerful positive today
+I had a great time with my friends today,joy,2,great time friends today
+Today has been a beautiful day today,joy,2,today beautiful day today
+I am so pleased with the result today,joy,2,pleased result today
+I feel very sad today today,sadness,4,feel sad today today
+I miss my old friends today,sadness,4,miss old friends today
+I am feeling lonely right now today,sadness,4,feeling lonely right today
+This situation makes me unhappy today,sadness,4,situation makes unhappy today
+I am really angry with him today,anger,0,really angry today
+This behavior makes me furious today,anger,0,behavior makes furious today
+I am upset about what happened today,anger,0,upset happened today
+That comment made me angry today,anger,0,comment made angry today
+I am scared about the future today,fear,1,scared future today
+I feel nervous about the exam today,fear,1,feel nervous exam today
+I am afraid of what might happen today,fear,1,afraid might happen today
+This situation makes me anxious today,fear,1,situation makes anxious today
+I love spending time with my family today,love,3,love spending time family today
+I care deeply about my friends today,love,3,care deeply friends today
+I love this beautiful place today,love,3,love beautiful place today
+My family means everything to me today,love,3,family means everything today
+"Wow, I did not expect that today",surprise,5,wow expect today
+I am shocked by the result today,surprise,5,shocked result today
+That was an unexpected moment today,surprise,5,unexpected moment today
+I cannot believe what I just saw today,surprise,5,cannot believe saw today
+I feel happy and excited today right now,joy,2,feel happy excited today right
+This wonderful news made me smile right now,joy,2,wonderful news made smile right
+I am feeling cheerful and positive right now,joy,2,feeling cheerful positive right
+I had a great time with my friends right now,joy,2,great time friends right
+Today has been a beautiful day right now,joy,2,today beautiful day right
+I am so pleased with the result right now,joy,2,pleased result right
+I feel very sad today right now,sadness,4,feel sad today right
+I miss my old friends right now,sadness,4,miss old friends right
+I am feeling lonely right now right now,sadness,4,feeling lonely right right
+This situation makes me unhappy right now,sadness,4,situation makes unhappy right
+I am really angry with him right now,anger,0,really angry right
+This behavior makes me furious right now,anger,0,behavior makes furious right
+I am upset about what happened right now,anger,0,upset happened right
+That comment made me angry right now,anger,0,comment made angry right
+I am scared about the future right now,fear,1,scared future right
+I feel nervous about the exam right now,fear,1,feel nervous exam right
+I am afraid of what might happen right now,fear,1,afraid might happen right
+This situation makes me anxious right now,fear,1,situation makes anxious right
+I love spending time with my family right now,love,3,love spending time family right
+I care deeply about my friends right now,love,3,care deeply friends right
+I love this beautiful place right now,love,3,love beautiful place right
+My family means everything to me right now,love,3,family means everything right
+"Wow, I did not expect that right now",surprise,5,wow expect right
+I am shocked by the result right now,surprise,5,shocked result right
+That was an unexpected moment right now,surprise,5,unexpected moment right
+I cannot believe what I just saw right now,surprise,5,cannot believe saw right
+I feel happy and excited today this morning,joy,2,feel happy excited today morning
+This wonderful news made me smile this morning,joy,2,wonderful news made smile morning
+I am feeling cheerful and positive this morning,joy,2,feeling cheerful positive morning
+I had a great time with my friends this morning,joy,2,great time friends morning
+Today has been a beautiful day this morning,joy,2,today beautiful day morning
+I am so pleased with the result this morning,joy,2,pleased result morning
+I feel very sad today this morning,sadness,4,feel sad today morning
+I miss my old friends this morning,sadness,4,miss old friends morning
+I am feeling lonely right now this morning,sadness,4,feeling lonely right morning
+This situation makes me unhappy this morning,sadness,4,situation makes unhappy morning
+I am really angry with him this morning,anger,0,really angry morning
+This behavior makes me furious this morning,anger,0,behavior makes furious morning
+I am upset about what happened this morning,anger,0,upset happened morning
+That comment made me angry this morning,anger,0,comment made angry morning
+I am scared about the future this morning,fear,1,scared future morning
+I feel nervous about the exam this morning,fear,1,feel nervous exam morning
+I am afraid of what might happen this morning,fear,1,afraid might happen morning
+This situation makes me anxious this morning,fear,1,situation makes anxious morning
+I love spending time with my family this morning,love,3,love spending time family morning
+I care deeply about my friends this morning,love,3,care deeply friends morning
+I love this beautiful place this morning,love,3,love beautiful place morning
+My family means everything to me this morning,love,3,family means everything morning
+"Wow, I did not expect that this morning",surprise,5,wow expect morning
+I am shocked by the result this morning,surprise,5,shocked result morning
+That was an unexpected moment this morning,surprise,5,unexpected moment morning
+I cannot believe what I just saw this morning,surprise,5,cannot believe saw morning
+I feel happy and excited today this evening,joy,2,feel happy excited today evening
+This wonderful news made me smile this evening,joy,2,wonderful news made smile evening
+I am feeling cheerful and positive this evening,joy,2,feeling cheerful positive evening
+I had a great time with my friends this evening,joy,2,great time friends evening
+Today has been a beautiful day this evening,joy,2,today beautiful day evening
+I am so pleased with the result this evening,joy,2,pleased result evening
+I feel very sad today this evening,sadness,4,feel sad today evening
+I miss my old friends this evening,sadness,4,miss old friends evening
+I am feeling lonely right now this evening,sadness,4,feeling lonely right evening
+This situation makes me unhappy this evening,sadness,4,situation makes unhappy evening
+I am really angry with him this evening,anger,0,really angry evening
+This behavior makes me furious this evening,anger,0,behavior makes furious evening
+I am upset about what happened this evening,anger,0,upset happened evening
+That comment made me angry this evening,anger,0,comment made angry evening
+I am scared about the future this evening,fear,1,scared future evening
+I feel nervous about the exam this evening,fear,1,feel nervous exam evening
+I am afraid of what might happen this evening,fear,1,afraid might happen evening
+This situation makes me anxious this evening,fear,1,situation makes anxious evening
+I love spending time with my family this evening,love,3,love spending time family evening
+I care deeply about my friends this evening,love,3,care deeply friends evening
+I love this beautiful place this evening,love,3,love beautiful place evening
+My family means everything to me this evening,love,3,family means everything evening
+"Wow, I did not expect that this evening",surprise,5,wow expect evening
+I am shocked by the result this evening,surprise,5,shocked result evening
+That was an unexpected moment this evening,surprise,5,unexpected moment evening
+I cannot believe what I just saw this evening,surprise,5,cannot believe saw evening
+I feel happy and excited today after the news,joy,2,feel happy excited today news
+This wonderful news made me smile after the news,joy,2,wonderful news made smile news
+I am feeling cheerful and positive after the news,joy,2,feeling cheerful positive news
+I had a great time with my friends after the news,joy,2,great time friends news
+Today has been a beautiful day after the news,joy,2,today beautiful day news
+I am so pleased with the result after the news,joy,2,pleased result news
+I feel very sad today after the news,sadness,4,feel sad today news
+I miss my old friends after the news,sadness,4,miss old friends news
+I am feeling lonely right now after the news,sadness,4,feeling lonely right news
+This situation makes me unhappy after the news,sadness,4,situation makes unhappy news
+I am really angry with him after the news,anger,0,really angry news
+This behavior makes me furious after the news,anger,0,behavior makes furious news
+I am upset about what happened after the news,anger,0,upset happened news
+That comment made me angry after the news,anger,0,comment made angry news
+I am scared about the future after the news,fear,1,scared future news
+I feel nervous about the exam after the news,fear,1,feel nervous exam news
+I am afraid of what might happen after the news,fear,1,afraid might happen news
+This situation makes me anxious after the news,fear,1,situation makes anxious news
+I love spending time with my family after the news,love,3,love spending time family news
+I care deeply about my friends after the news,love,3,care deeply friends news
+I love this beautiful place after the news,love,3,love beautiful place news
+My family means everything to me after the news,love,3,family means everything news
+"Wow, I did not expect that after the news",surprise,5,wow expect news
+I am shocked by the result after the news,surprise,5,shocked result news
+That was an unexpected moment after the news,surprise,5,unexpected moment news
+I cannot believe what I just saw after the news,surprise,5,cannot believe saw news
+I feel happy and excited today because of this,joy,2,feel happy excited today
+This wonderful news made me smile because of this,joy,2,wonderful news made smile
+I am feeling cheerful and positive because of this,joy,2,feeling cheerful positive
+I had a great time with my friends because of this,joy,2,great time friends
+Today has been a beautiful day because of this,joy,2,today beautiful day
+I am so pleased with the result because of this,joy,2,pleased result
+I feel very sad today because of this,sadness,4,feel sad today
+I miss my old friends because of this,sadness,4,miss old friends
+I am feeling lonely right now because of this,sadness,4,feeling lonely right
+This situation makes me unhappy because of this,sadness,4,situation makes unhappy
+I am really angry with him because of this,anger,0,really angry
+This behavior makes me furious because of this,anger,0,behavior makes furious
+I am upset about what happened because of this,anger,0,upset happened
+That comment made me angry because of this,anger,0,comment made angry
+I am scared about the future because of this,fear,1,scared future
+I feel nervous about the exam because of this,fear,1,feel nervous exam
+I am afraid of what might happen because of this,fear,1,afraid might happen
+This situation makes me anxious because of this,fear,1,situation makes anxious
+I love spending time with my family because of this,love,3,love spending time family
+I care deeply about my friends because of this,love,3,care deeply friends
+I love this beautiful place because of this,love,3,love beautiful place
+My family means everything to me because of this,love,3,family means everything
+"Wow, I did not expect that because of this",surprise,5,wow expect
+I am shocked by the result because of this,surprise,5,shocked result
+That was an unexpected moment because of this,surprise,5,unexpected moment
+I cannot believe what I just saw because of this,surprise,5,cannot believe saw
+I feel happy and excited today at the moment,joy,2,feel happy excited today moment
+This wonderful news made me smile at the moment,joy,2,wonderful news made smile moment
+I am feeling cheerful and positive at the moment,joy,2,feeling cheerful positive moment
+I had a great time with my friends at the moment,joy,2,great time friends moment
+Today has been a beautiful day at the moment,joy,2,today beautiful day moment
+I am so pleased with the result at the moment,joy,2,pleased result moment
+I feel very sad today at the moment,sadness,4,feel sad today moment
+I miss my old friends at the moment,sadness,4,miss old friends moment
+I am feeling lonely right now at the moment,sadness,4,feeling lonely right moment
+This situation makes me unhappy at the moment,sadness,4,situation makes unhappy moment
+I am really angry with him at the moment,anger,0,really angry moment
+This behavior makes me furious at the moment,anger,0,behavior makes furious moment
+I am upset about what happened at the moment,anger,0,upset happened moment
+That comment made me angry at the moment,anger,0,comment made angry moment
+I am scared about the future at the moment,fear,1,scared future moment
+I feel nervous about the exam at the moment,fear,1,feel nervous exam moment
+I am afraid of what might happen at the moment,fear,1,afraid might happen moment
+This situation makes me anxious at the moment,fear,1,situation makes anxious moment
+I love spending time with my family at the moment,love,3,love spending time family moment
+I care deeply about my friends at the moment,love,3,care deeply friends moment
+I love this beautiful place at the moment,love,3,love beautiful place moment
+My family means everything to me at the moment,love,3,family means everything moment
+"Wow, I did not expect that at the moment",surprise,5,wow expect moment
+I am shocked by the result at the moment,surprise,5,shocked result moment
+That was an unexpected moment at the moment,surprise,5,unexpected moment moment
+I cannot believe what I just saw at the moment,surprise,5,cannot believe saw moment
+I feel happy and excited today during the day,joy,2,feel happy excited today day
+This wonderful news made me smile during the day,joy,2,wonderful news made smile day
+I am feeling cheerful and positive during the day,joy,2,feeling cheerful positive day
+I had a great time with my friends during the day,joy,2,great time friends day
+Today has been a beautiful day during the day,joy,2,today beautiful day day
+I am so pleased with the result during the day,joy,2,pleased result day
+I feel very sad today during the day,sadness,4,feel sad today day
+I miss my old friends during the day,sadness,4,miss old friends day
+I am feeling lonely right now during the day,sadness,4,feeling lonely right day
+This situation makes me unhappy during the day,sadness,4,situation makes unhappy day
+I am really angry with him during the day,anger,0,really angry day
+This behavior makes me furious during the day,anger,0,behavior makes furious day
+I am upset about what happened during the day,anger,0,upset happened day
+That comment made me angry during the day,anger,0,comment made angry day
+I am scared about the future during the day,fear,1,scared future day
+I feel nervous about the exam during the day,fear,1,feel nervous exam day
+I am afraid of what might happen during the day,fear,1,afraid might happen day
+This situation makes me anxious during the day,fear,1,situation makes anxious day
+I love spending time with my family during the day,love,3,love spending time family day
+I care deeply about my friends during the day,love,3,care deeply friends day
+I love this beautiful place during the day,love,3,love beautiful place day
+My family means everything to me during the day,love,3,family means everything day
+"Wow, I did not expect that during the day",surprise,5,wow expect day
+I am shocked by the result during the day,surprise,5,shocked result day
+That was an unexpected moment during the day,surprise,5,unexpected moment day
+I cannot believe what I just saw during the day,surprise,5,cannot believe saw day
+I feel happy and excited today after hearing that,joy,2,feel happy excited today hearing
+This wonderful news made me smile after hearing that,joy,2,wonderful news made smile hearing
+I am feeling cheerful and positive after hearing that,joy,2,feeling cheerful positive hearing
+I had a great time with my friends after hearing that,joy,2,great time friends hearing
+Today has been a beautiful day after hearing that,joy,2,today beautiful day hearing
+I am so pleased with the result after hearing that,joy,2,pleased result hearing
+I feel very sad today after hearing that,sadness,4,feel sad today hearing
+I miss my old friends after hearing that,sadness,4,miss old friends hearing
+I am feeling lonely right now after hearing that,sadness,4,feeling lonely right hearing
+This situation makes me unhappy after hearing that,sadness,4,situation makes unhappy hearing
+I am really angry with him after hearing that,anger,0,really angry hearing
+This behavior makes me furious after hearing that,anger,0,behavior makes furious hearing
+I am upset about what happened after hearing that,anger,0,upset happened hearing
+That comment made me angry after hearing that,anger,0,comment made angry hearing
+I am scared about the future after hearing that,fear,1,scared future hearing
+I feel nervous about the exam after hearing that,fear,1,feel nervous exam hearing
+I am afraid of what might happen after hearing that,fear,1,afraid might happen hearing
+This situation makes me anxious after hearing that,fear,1,situation makes anxious hearing
+I love spending time with my family after hearing that,love,3,love spending time family hearing
+I care deeply about my friends after hearing that,love,3,care deeply friends hearing
+I love this beautiful place after hearing that,love,3,love beautiful place hearing
+My family means everything to me after hearing that,love,3,family means everything hearing
+"Wow, I did not expect that after hearing that",surprise,5,wow expect hearing
+I am shocked by the result after hearing that,surprise,5,shocked result hearing
+That was an unexpected moment after hearing that,surprise,5,unexpected moment hearing
+I cannot believe what I just saw after hearing that,surprise,5,cannot believe saw hearing
+I feel happy and excited today,joy,2,feel happy excited today
+This wonderful news made me smile,joy,2,wonderful news made smile
+I am feeling cheerful and positive,joy,2,feeling cheerful positive
+I had a great time with my friends,joy,2,great time friends
+Today has been a beautiful day,joy,2,today beautiful day
+I am so pleased with the result,joy,2,pleased result
+I feel very sad today,sadness,4,feel sad today
+I miss my old friends,sadness,4,miss old friends
+I am feeling lonely right now,sadness,4,feeling lonely right
+This situation makes me unhappy,sadness,4,situation makes unhappy
+I am really angry with him,anger,0,really angry
+This behavior makes me furious,anger,0,behavior makes furious
+I am upset about what happened,anger,0,upset happened
+That comment made me angry,anger,0,comment made angry
+I am scared about the future,fear,1,scared future
+I feel nervous about the exam,fear,1,feel nervous exam
+I am afraid of what might happen,fear,1,afraid might happen
+This situation makes me anxious,fear,1,situation makes anxious
+I love spending time with my family,love,3,love spending time family
+I care deeply about my friends,love,3,care deeply friends
+I love this beautiful place,love,3,love beautiful place
+My family means everything to me,love,3,family means everything
+"Wow, I did not expect that",surprise,5,wow expect
+I am shocked by the result,surprise,5,shocked result
+That was an unexpected moment,surprise,5,unexpected moment
+I cannot believe what I just saw,surprise,5,cannot believe saw
+I feel happy and excited today today,joy,2,feel happy excited today today
+This wonderful news made me smile today,joy,2,wonderful news made smile today
+I am feeling cheerful and positive today,joy,2,feeling cheerful positive today
+I had a great time with my friends today,joy,2,great time friends today
+Today has been a beautiful day today,joy,2,today beautiful day today
+I am so pleased with the result today,joy,2,pleased result today
+I feel very sad today today,sadness,4,feel sad today today
+I miss my old friends today,sadness,4,miss old friends today
+I am feeling lonely right now today,sadness,4,feeling lonely right today
+This situation makes me unhappy today,sadness,4,situation makes unhappy today
+I am really angry with him today,anger,0,really angry today
+This behavior makes me furious today,anger,0,behavior makes furious today
+I am upset about what happened today,anger,0,upset happened today
+That comment made me angry today,anger,0,comment made angry today
+I am scared about the future today,fear,1,scared future today
+I feel nervous about the exam today,fear,1,feel nervous exam today
+I am afraid of what might happen today,fear,1,afraid might happen today
+This situation makes me anxious today,fear,1,situation makes anxious today
+I love spending time with my family today,love,3,love spending time family today
+I care deeply about my friends today,love,3,care deeply friends today
+I love this beautiful place today,love,3,love beautiful place today
+My family means everything to me today,love,3,family means everything today
+"Wow, I did not expect that today",surprise,5,wow expect today
+I am shocked by the result today,surprise,5,shocked result today
+That was an unexpected moment today,surprise,5,unexpected moment today
+I cannot believe what I just saw today,surprise,5,cannot believe saw today
+I feel happy and excited today right now,joy,2,feel happy excited today right
+This wonderful news made me smile right now,joy,2,wonderful news made smile right
+I am feeling cheerful and positive right now,joy,2,feeling cheerful positive right
+I had a great time with my friends right now,joy,2,great time friends right
+Today has been a beautiful day right now,joy,2,today beautiful day right
+I am so pleased with the result right now,joy,2,pleased result right
+I feel very sad today right now,sadness,4,feel sad today right
+I miss my old friends right now,sadness,4,miss old friends right
+I am feeling lonely right now right now,sadness,4,feeling lonely right right
+This situation makes me unhappy right now,sadness,4,situation makes unhappy right
+I am really angry with him right now,anger,0,really angry right
+This behavior makes me furious right now,anger,0,behavior makes furious right
+I am upset about what happened right now,anger,0,upset happened right
+That comment made me angry right now,anger,0,comment made angry right
+I am scared about the future right now,fear,1,scared future right
+I feel nervous about the exam right now,fear,1,feel nervous exam right
+I am afraid of what might happen right now,fear,1,afraid might happen right
+This situation makes me anxious right now,fear,1,situation makes anxious right
+I love spending time with my family right now,love,3,love spending time family right
+I care deeply about my friends right now,love,3,care deeply friends right
+I love this beautiful place right now,love,3,love beautiful place right
+My family means everything to me right now,love,3,family means everything right
+"Wow, I did not expect that right now",surprise,5,wow expect right
+I am shocked by the result right now,surprise,5,shocked result right
+That was an unexpected moment right now,surprise,5,unexpected moment right
+I cannot believe what I just saw right now,surprise,5,cannot believe saw right
+I feel happy and excited today this morning,joy,2,feel happy excited today morning
+This wonderful news made me smile this morning,joy,2,wonderful news made smile morning
+I am feeling cheerful and positive this morning,joy,2,feeling cheerful positive morning
+I had a great time with my friends this morning,joy,2,great time friends morning
+Today has been a beautiful day this morning,joy,2,today beautiful day morning
+I am so pleased with the result this morning,joy,2,pleased result morning
+I feel very sad today this morning,sadness,4,feel sad today morning
+I miss my old friends this morning,sadness,4,miss old friends morning
+I am feeling lonely right now this morning,sadness,4,feeling lonely right morning
+This situation makes me unhappy this morning,sadness,4,situation makes unhappy morning
+I am really angry with him this morning,anger,0,really angry morning
+This behavior makes me furious this morning,anger,0,behavior makes furious morning
+I am upset about what happened this morning,anger,0,upset happened morning
+That comment made me angry this morning,anger,0,comment made angry morning
+I am scared about the future this morning,fear,1,scared future morning
+I feel nervous about the exam this morning,fear,1,feel nervous exam morning
+I am afraid of what might happen this morning,fear,1,afraid might happen morning
+This situation makes me anxious this morning,fear,1,situation makes anxious morning
+I love spending time with my family this morning,love,3,love spending time family morning
+I care deeply about my friends this morning,love,3,care deeply friends morning
+I love this beautiful place this morning,love,3,love beautiful place morning
+My family means everything to me this morning,love,3,family means everything morning
+"Wow, I did not expect that this morning",surprise,5,wow expect morning
+I am shocked by the result this morning,surprise,5,shocked result morning
+That was an unexpected moment this morning,surprise,5,unexpected moment morning
+I cannot believe what I just saw this morning,surprise,5,cannot believe saw morning
+I feel happy and excited today this evening,joy,2,feel happy excited today evening
+This wonderful news made me smile this evening,joy,2,wonderful news made smile evening
+I am feeling cheerful and positive this evening,joy,2,feeling cheerful positive evening
+I had a great time with my friends this evening,joy,2,great time friends evening
+Today has been a beautiful day this evening,joy,2,today beautiful day evening
+I am so pleased with the result this evening,joy,2,pleased result evening
+I feel very sad today this evening,sadness,4,feel sad today evening
+I miss my old friends this evening,sadness,4,miss old friends evening
+I am feeling lonely right now this evening,sadness,4,feeling lonely right evening
+This situation makes me unhappy this evening,sadness,4,situation makes unhappy evening
+I am really angry with him this evening,anger,0,really angry evening
+This behavior makes me furious this evening,anger,0,behavior makes furious evening
+I am upset about what happened this evening,anger,0,upset happened evening
+That comment made me angry this evening,anger,0,comment made angry evening
+I am scared about the future this evening,fear,1,scared future evening
+I feel nervous about the exam this evening,fear,1,feel nervous exam evening
+I am afraid of what might happen this evening,fear,1,afraid might happen evening
+This situation makes me anxious this evening,fear,1,situation makes anxious evening
+I love spending time with my family this evening,love,3,love spending time family evening
+I care deeply about my friends this evening,love,3,care deeply friends evening
+I love this beautiful place this evening,love,3,love beautiful place evening
+My family means everything to me this evening,love,3,family means everything evening
+"Wow, I did not expect that this evening",surprise,5,wow expect evening
+I am shocked by the result this evening,surprise,5,shocked result evening
+That was an unexpected moment this evening,surprise,5,unexpected moment evening
+I cannot believe what I just saw this evening,surprise,5,cannot believe saw evening
+I feel happy and excited today after the news,joy,2,feel happy excited today news
+This wonderful news made me smile after the news,joy,2,wonderful news made smile news
+I am feeling cheerful and positive after the news,joy,2,feeling cheerful positive news
+I had a great time with my friends after the news,joy,2,great time friends news
+Today has been a beautiful day after the news,joy,2,today beautiful day news
+I am so pleased with the result after the news,joy,2,pleased result news
+I feel very sad today after the news,sadness,4,feel sad today news
+I miss my old friends after the news,sadness,4,miss old friends news
+I am feeling lonely right now after the news,sadness,4,feeling lonely right news
+This situation makes me unhappy after the news,sadness,4,situation makes unhappy news
+I am really angry with him after the news,anger,0,really angry news
+This behavior makes me furious after the news,anger,0,behavior makes furious news
+I am upset about what happened after the news,anger,0,upset happened news
+That comment made me angry after the news,anger,0,comment made angry news
+I am scared about the future after the news,fear,1,scared future news
+I feel nervous about the exam after the news,fear,1,feel nervous exam news
+I am afraid of what might happen after the news,fear,1,afraid might happen news
+This situation makes me anxious after the news,fear,1,situation makes anxious news
+I love spending time with my family after the news,love,3,love spending time family news
+I care deeply about my friends after the news,love,3,care deeply friends news
+I love this beautiful place after the news,love,3,love beautiful place news
+My family means everything to me after the news,love,3,family means everything news
+"Wow, I did not expect that after the news",surprise,5,wow expect news
+I am shocked by the result after the news,surprise,5,shocked result news
+That was an unexpected moment after the news,surprise,5,unexpected moment news
+I cannot believe what I just saw after the news,surprise,5,cannot believe saw news
+I feel happy and excited today because of this,joy,2,feel happy excited today
+This wonderful news made me smile because of this,joy,2,wonderful news made smile
+I am feeling cheerful and positive because of this,joy,2,feeling cheerful positive
+I had a great time with my friends because of this,joy,2,great time friends
+Today has been a beautiful day because of this,joy,2,today beautiful day
+I am so pleased with the result because of this,joy,2,pleased result
+I feel very sad today because of this,sadness,4,feel sad today
+I miss my old friends because of this,sadness,4,miss old friends
+I am feeling lonely right now because of this,sadness,4,feeling lonely right
+This situation makes me unhappy because of this,sadness,4,situation makes unhappy
+I am really angry with him because of this,anger,0,really angry
+This behavior makes me furious because of this,anger,0,behavior makes furious
+I am upset about what happened because of this,anger,0,upset happened
+That comment made me angry because of this,anger,0,comment made angry
+I am scared about the future because of this,fear,1,scared future
+I feel nervous about the exam because of this,fear,1,feel nervous exam
+I am afraid of what might happen because of this,fear,1,afraid might happen
+This situation makes me anxious because of this,fear,1,situation makes anxious
+I love spending time with my family because of this,love,3,love spending time family
+I care deeply about my friends because of this,love,3,care deeply friends
+I love this beautiful place because of this,love,3,love beautiful place
+My family means everything to me because of this,love,3,family means everything
+"Wow, I did not expect that because of this",surprise,5,wow expect
+I am shocked by the result because of this,surprise,5,shocked result
+That was an unexpected moment because of this,surprise,5,unexpected moment
+I cannot believe what I just saw because of this,surprise,5,cannot believe saw
+I feel happy and excited today at the moment,joy,2,feel happy excited today moment
+This wonderful news made me smile at the moment,joy,2,wonderful news made smile moment
+I am feeling cheerful and positive at the moment,joy,2,feeling cheerful positive moment
+I had a great time with my friends at the moment,joy,2,great time friends moment
+Today has been a beautiful day at the moment,joy,2,today beautiful day moment
+I am so pleased with the result at the moment,joy,2,pleased result moment
+I feel very sad today at the moment,sadness,4,feel sad today moment
+I miss my old friends at the moment,sadness,4,miss old friends moment
+I am feeling lonely right now at the moment,sadness,4,feeling lonely right moment
+This situation makes me unhappy at the moment,sadness,4,situation makes unhappy moment
+I am really angry with him at the moment,anger,0,really angry moment
+This behavior makes me furious at the moment,anger,0,behavior makes furious moment
+I am upset about what happened at the moment,anger,0,upset happened moment
+That comment made me angry at the moment,anger,0,comment made angry moment
+I am scared about the future at the moment,fear,1,scared future moment
+I feel nervous about the exam at the moment,fear,1,feel nervous exam moment
+I am afraid of what might happen at the moment,fear,1,afraid might happen moment
+This situation makes me anxious at the moment,fear,1,situation makes anxious moment
+I love spending time with my family at the moment,love,3,love spending time family moment
+I care deeply about my friends at the moment,love,3,care deeply friends moment
+I love this beautiful place at the moment,love,3,love beautiful place moment
+My family means everything to me at the moment,love,3,family means everything moment
+"Wow, I did not expect that at the moment",surprise,5,wow expect moment
+I am shocked by the result at the moment,surprise,5,shocked result moment
+That was an unexpected moment at the moment,surprise,5,unexpected moment moment
+I cannot believe what I just saw at the moment,surprise,5,cannot believe saw moment
+I feel happy and excited today during the day,joy,2,feel happy excited today day
+This wonderful news made me smile during the day,joy,2,wonderful news made smile day
+I am feeling cheerful and positive during the day,joy,2,feeling cheerful positive day
+I had a great time with my friends during the day,joy,2,great time friends day
+Today has been a beautiful day during the day,joy,2,today beautiful day day
+I am so pleased with the result during the day,joy,2,pleased result day
+I feel very sad today during the day,sadness,4,feel sad today day
+I miss my old friends during the day,sadness,4,miss old friends day
+I am feeling lonely right now during the day,sadness,4,feeling lonely right day
+This situation makes me unhappy during the day,sadness,4,situation makes unhappy day
+I am really angry with him during the day,anger,0,really angry day
+This behavior makes me furious during the day,anger,0,behavior makes furious day
+I am upset about what happened during the day,anger,0,upset happened day
+That comment made me angry during the day,anger,0,comment made angry day
+I am scared about the future during the day,fear,1,scared future day
+I feel nervous about the exam during the day,fear,1,feel nervous exam day
+I am afraid of what might happen during the day,fear,1,afraid might happen day
+This situation makes me anxious during the day,fear,1,situation makes anxious day
+I love spending time with my family during the day,love,3,love spending time family day
+I care deeply about my friends during the day,love,3,care deeply friends day
+I love this beautiful place during the day,love,3,love beautiful place day
+My family means everything to me during the day,love,3,family means everything day
+"Wow, I did not expect that during the day",surprise,5,wow expect day
+I am shocked by the result during the day,surprise,5,shocked result day
+That was an unexpected moment during the day,surprise,5,unexpected moment day
+I cannot believe what I just saw during the day,surprise,5,cannot believe saw day
+I feel happy and excited today after hearing that,joy,2,feel happy excited today hearing
+This wonderful news made me smile after hearing that,joy,2,wonderful news made smile hearing
+I am feeling cheerful and positive after hearing that,joy,2,feeling cheerful positive hearing
+I had a great time with my friends after hearing that,joy,2,great time friends hearing
+Today has been a beautiful day after hearing that,joy,2,today beautiful day hearing
+I am so pleased with the result after hearing that,joy,2,pleased result hearing
+I feel very sad today after hearing that,sadness,4,feel sad today hearing
+I miss my old friends after hearing that,sadness,4,miss old friends hearing
+I am feeling lonely right now after hearing that,sadness,4,feeling lonely right hearing
+This situation makes me unhappy after hearing that,sadness,4,situation makes unhappy hearing
+I am really angry with him after hearing that,anger,0,really angry hearing
+This behavior makes me furious after hearing that,anger,0,behavior makes furious hearing
+I am upset about what happened after hearing that,anger,0,upset happened hearing
+That comment made me angry after hearing that,anger,0,comment made angry hearing
+I am scared about the future after hearing that,fear,1,scared future hearing
+I feel nervous about the exam after hearing that,fear,1,feel nervous exam hearing
+I am afraid of what might happen after hearing that,fear,1,afraid might happen hearing
+This situation makes me anxious after hearing that,fear,1,situation makes anxious hearing
+I love spending time with my family after hearing that,love,3,love spending time family hearing
+I care deeply about my friends after hearing that,love,3,care deeply friends hearing
+I love this beautiful place after hearing that,love,3,love beautiful place hearing
+My family means everything to me after hearing that,love,3,family means everything hearing
+"Wow, I did not expect that after hearing that",surprise,5,wow expect hearing
+I am shocked by the result after hearing that,surprise,5,shocked result hearing
+That was an unexpected moment after hearing that,surprise,5,unexpected moment hearing
+I cannot believe what I just saw after hearing that,surprise,5,cannot believe saw hearing
+I feel happy and excited today,joy,2,feel happy excited today
+This wonderful news made me smile,joy,2,wonderful news made smile
+I am feeling cheerful and positive,joy,2,feeling cheerful positive
+I had a great time with my friends,joy,2,great time friends
+Today has been a beautiful day,joy,2,today beautiful day
+I am so pleased with the result,joy,2,pleased result
+I feel very sad today,sadness,4,feel sad today
+I miss my old friends,sadness,4,miss old friends
+I am feeling lonely right now,sadness,4,feeling lonely right
+This situation makes me unhappy,sadness,4,situation makes unhappy
+I am really angry with him,anger,0,really angry
+This behavior makes me furious,anger,0,behavior makes furious
+I am upset about what happened,anger,0,upset happened
+That comment made me angry,anger,0,comment made angry
+I am scared about the future,fear,1,scared future
+I feel nervous about the exam,fear,1,feel nervous exam
+I am afraid of what might happen,fear,1,afraid might happen
+This situation makes me anxious,fear,1,situation makes anxious
+I love spending time with my family,love,3,love spending time family
+I care deeply about my friends,love,3,care deeply friends
+I love this beautiful place,love,3,love beautiful place
+My family means everything to me,love,3,family means everything
+"Wow, I did not expect that",surprise,5,wow expect
+I am shocked by the result,surprise,5,shocked result
+That was an unexpected moment,surprise,5,unexpected moment
+I cannot believe what I just saw,surprise,5,cannot believe saw
+I feel happy and excited today today,joy,2,feel happy excited today today
+This wonderful news made me smile today,joy,2,wonderful news made smile today
+I am feeling cheerful and positive today,joy,2,feeling cheerful positive today
+I had a great time with my friends today,joy,2,great time friends today
+Today has been a beautiful day today,joy,2,today beautiful day today
+I am so pleased with the result today,joy,2,pleased result today
+I feel very sad today today,sadness,4,feel sad today today
+I miss my old friends today,sadness,4,miss old friends today
+I am feeling lonely right now today,sadness,4,feeling lonely right today
+This situation makes me unhappy today,sadness,4,situation makes unhappy today
+I am really angry with him today,anger,0,really angry today
+This behavior makes me furious today,anger,0,behavior makes furious today
+I am upset about what happened today,anger,0,upset happened today
+That comment made me angry today,anger,0,comment made angry today
+I am scared about the future today,fear,1,scared future today
+I feel nervous about the exam today,fear,1,feel nervous exam today
+I am afraid of what might happen today,fear,1,afraid might happen today
+This situation makes me anxious today,fear,1,situation makes anxious today
+I love spending time with my family today,love,3,love spending time family today
+I care deeply about my friends today,love,3,care deeply friends today
+I love this beautiful place today,love,3,love beautiful place today
+My family means everything to me today,love,3,family means everything today
+"Wow, I did not expect that today",surprise,5,wow expect today
+I am shocked by the result today,surprise,5,shocked result today
+That was an unexpected moment today,surprise,5,unexpected moment today
+I cannot believe what I just saw today,surprise,5,cannot believe saw today
+I feel happy and excited today right now,joy,2,feel happy excited today right
+This wonderful news made me smile right now,joy,2,wonderful news made smile right
+I am feeling cheerful and positive right now,joy,2,feeling cheerful positive right
+I had a great time with my friends right now,joy,2,great time friends right
+Today has been a beautiful day right now,joy,2,today beautiful day right
+I am so pleased with the result right now,joy,2,pleased result right
+I feel very sad today right now,sadness,4,feel sad today right
+I miss my old friends right now,sadness,4,miss old friends right
+I am feeling lonely right now right now,sadness,4,feeling lonely right right
+This situation makes me unhappy right now,sadness,4,situation makes unhappy right
+I am really angry with him right now,anger,0,really angry right
+This behavior makes me furious right now,anger,0,behavior makes furious right
+I am upset about what happened right now,anger,0,upset happened right
+That comment made me angry right now,anger,0,comment made angry right
+I am scared about the future right now,fear,1,scared future right
+I feel nervous about the exam right now,fear,1,feel nervous exam right
+I am afraid of what might happen right now,fear,1,afraid might happen right
+This situation makes me anxious right now,fear,1,situation makes anxious right
+I love spending time with my family right now,love,3,love spending time family right
+I care deeply about my friends right now,love,3,care deeply friends right
+I love this beautiful place right now,love,3,love beautiful place right
+My family means everything to me right now,love,3,family means everything right
+"Wow, I did not expect that right now",surprise,5,wow expect right
+I am shocked by the result right now,surprise,5,shocked result right
+That was an unexpected moment right now,surprise,5,unexpected moment right
+I cannot believe what I just saw right now,surprise,5,cannot believe saw right
+I feel happy and excited today this morning,joy,2,feel happy excited today morning
+This wonderful news made me smile this morning,joy,2,wonderful news made smile morning
+I am feeling cheerful and positive this morning,joy,2,feeling cheerful positive morning
+I had a great time with my friends this morning,joy,2,great time friends morning
+Today has been a beautiful day this morning,joy,2,today beautiful day morning
+I am so pleased with the result this morning,joy,2,pleased result morning
+I feel very sad today this morning,sadness,4,feel sad today morning
+I miss my old friends this morning,sadness,4,miss old friends morning
+I am feeling lonely right now this morning,sadness,4,feeling lonely right morning
+This situation makes me unhappy this morning,sadness,4,situation makes unhappy morning
+I am really angry with him this morning,anger,0,really angry morning
+This behavior makes me furious this morning,anger,0,behavior makes furious morning
+I am upset about what happened this morning,anger,0,upset happened morning
+That comment made me angry this morning,anger,0,comment made angry morning
+I am scared about the future this morning,fear,1,scared future morning
+I feel nervous about the exam this morning,fear,1,feel nervous exam morning
+I am afraid of what might happen this morning,fear,1,afraid might happen morning
+This situation makes me anxious this morning,fear,1,situation makes anxious morning
+I love spending time with my family this morning,love,3,love spending time family morning
+I care deeply about my friends this morning,love,3,care deeply friends morning
+I love this beautiful place this morning,love,3,love beautiful place morning
+My family means everything to me this morning,love,3,family means everything morning
+"Wow, I did not expect that this morning",surprise,5,wow expect morning
+I am shocked by the result this morning,surprise,5,shocked result morning
+That was an unexpected moment this morning,surprise,5,unexpected moment morning
+I cannot believe what I just saw this morning,surprise,5,cannot believe saw morning
+I feel happy and excited today this evening,joy,2,feel happy excited today evening
+This wonderful news made me smile this evening,joy,2,wonderful news made smile evening
+I am feeling cheerful and positive this evening,joy,2,feeling cheerful positive evening
+I had a great time with my friends this evening,joy,2,great time friends evening
+Today has been a beautiful day this evening,joy,2,today beautiful day evening
+I am so pleased with the result this evening,joy,2,pleased result evening
+I feel very sad today this evening,sadness,4,feel sad today evening
+I miss my old friends this evening,sadness,4,miss old friends evening
+I am feeling lonely right now this evening,sadness,4,feeling lonely right evening
+This situation makes me unhappy this evening,sadness,4,situation makes unhappy evening
+I am really angry with him this evening,anger,0,really angry evening
+This behavior makes me furious this evening,anger,0,behavior makes furious evening
+I am upset about what happened this evening,anger,0,upset happened evening
+That comment made me angry this evening,anger,0,comment made angry evening
+I am scared about the future this evening,fear,1,scared future evening
+I feel nervous about the exam this evening,fear,1,feel nervous exam evening
+I am afraid of what might happen this evening,fear,1,afraid might happen evening
+This situation makes me anxious this evening,fear,1,situation makes anxious evening
+I love spending time with my family this evening,love,3,love spending time family evening
+I care deeply about my friends this evening,love,3,care deeply friends evening
+I love this beautiful place this evening,love,3,love beautiful place evening
+My family means everything to me this evening,love,3,family means everything evening
+"Wow, I did not expect that this evening",surprise,5,wow expect evening
+I am shocked by the result this evening,surprise,5,shocked result evening
+That was an unexpected moment this evening,surprise,5,unexpected moment evening
+I cannot believe what I just saw this evening,surprise,5,cannot believe saw evening
+I feel happy and excited today after the news,joy,2,feel happy excited today news
+This wonderful news made me smile after the news,joy,2,wonderful news made smile news
+I am feeling cheerful and positive after the news,joy,2,feeling cheerful positive news
+I had a great time with my friends after the news,joy,2,great time friends news
+Today has been a beautiful day after the news,joy,2,today beautiful day news
+I am so pleased with the result after the news,joy,2,pleased result news
+I feel very sad today after the news,sadness,4,feel sad today news
+I miss my old friends after the news,sadness,4,miss old friends news
+I am feeling lonely right now after the news,sadness,4,feeling lonely right news
+This situation makes me unhappy after the news,sadness,4,situation makes unhappy news
+I am really angry with him after the news,anger,0,really angry news
+This behavior makes me furious after the news,anger,0,behavior makes furious news
+I am upset about what happened after the news,anger,0,upset happened news
+That comment made me angry after the news,anger,0,comment made angry news
+I am scared about the future after the news,fear,1,scared future news
+I feel nervous about the exam after the news,fear,1,feel nervous exam news
+I am afraid of what might happen after the news,fear,1,afraid might happen news
+This situation makes me anxious after the news,fear,1,situation makes anxious news
+I love spending time with my family after the news,love,3,love spending time family news
+I care deeply about my friends after the news,love,3,care deeply friends news
+I love this beautiful place after the news,love,3,love beautiful place news
+My family means everything to me after the news,love,3,family means everything news
+"Wow, I did not expect that after the news",surprise,5,wow expect news
+I am shocked by the result after the news,surprise,5,shocked result news
+That was an unexpected moment after the news,surprise,5,unexpected moment news
+I cannot believe what I just saw after the news,surprise,5,cannot believe saw news
+I feel happy and excited today because of this,joy,2,feel happy excited today
+This wonderful news made me smile because of this,joy,2,wonderful news made smile
+I am feeling cheerful and positive because of this,joy,2,feeling cheerful positive
+I had a great time with my friends because of this,joy,2,great time friends
+Today has been a beautiful day because of this,joy,2,today beautiful day
+I am so pleased with the result because of this,joy,2,pleased result
+I feel very sad today because of this,sadness,4,feel sad today
+I miss my old friends because of this,sadness,4,miss old friends
+I am feeling lonely right now because of this,sadness,4,feeling lonely right
+This situation makes me unhappy because of this,sadness,4,situation makes unhappy
+I am really angry with him because of this,anger,0,really angry
+This behavior makes me furious because of this,anger,0,behavior makes furious
+I am upset about what happened because of this,anger,0,upset happened
+That comment made me angry because of this,anger,0,comment made angry
+I am scared about the future because of this,fear,1,scared future
+I feel nervous about the exam because of this,fear,1,feel nervous exam
+I am afraid of what might happen because of this,fear,1,afraid might happen
+This situation makes me anxious because of this,fear,1,situation makes anxious
+I love spending time with my family because of this,love,3,love spending time family
+I care deeply about my friends because of this,love,3,care deeply friends
+I love this beautiful place because of this,love,3,love beautiful place
+My family means everything to me because of this,love,3,family means everything
+"Wow, I did not expect that because of this",surprise,5,wow expect
+I am shocked by the result because of this,surprise,5,shocked result

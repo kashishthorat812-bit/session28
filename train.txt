@@ -1,0 +1,2000 @@
+I feel happy and excited today;joy
+This wonderful news made me smile;joy
+I am feeling cheerful and positive;joy
+I had a great time with my friends;joy
+Today has been a beautiful day;joy
+I am so pleased with the result;joy
+I feel very sad today;sadness
+I miss my old friends;sadness
+I am feeling lonely right now;sadness
+This situation makes me unhappy;sadness
+I am really angry with him;anger
+This behavior makes me furious;anger
+I am upset about what happened;anger
+That comment made me angry;anger
+I am scared about the future;fear
+I feel nervous about the exam;fear
+I am afraid of what might happen;fear
+This situation makes me anxious;fear
+I love spending time with my family;love
+I care deeply about my friends;love
+I love this beautiful place;love
+My family means everything to me;love
+Wow, I did not expect that;surprise
+I am shocked by the result;surprise
+That was an unexpected moment;surprise
+I cannot believe what I just saw;surprise
+I feel happy and excited today today;joy
+This wonderful news made me smile today;joy
+I am feeling cheerful and positive today;joy
+I had a great time with my friends today;joy
+Today has been a beautiful day today;joy
+I am so pleased with the result today;joy
+I feel very sad today today;sadness
+I miss my old friends today;sadness
+I am feeling lonely right now today;sadness
+This situation makes me unhappy today;sadness
+I am really angry with him today;anger
+This behavior makes me furious today;anger
+I am upset about what happened today;anger
+That comment made me angry today;anger
+I am scared about the future today;fear
+I feel nervous about the exam today;fear
+I am afraid of what might happen today;fear
+This situation makes me anxious today;fear
+I love spending time with my family today;love
+I care deeply about my friends today;love
+I love this beautiful place today;love
+My family means everything to me today;love
+Wow, I did not expect that today;surprise
+I am shocked by the result today;surprise
+That was an unexpected moment today;surprise
+I cannot believe what I just saw today;surprise
+I feel happy and excited today right now;joy
+This wonderful news made me smile right now;joy
+I am feeling cheerful and positive right now;joy
+I had a great time with my friends right now;joy
+Today has been a beautiful day right now;joy
+I am so pleased with the result right now;joy
+I feel very sad today right now;sadness
+I miss my old friends right now;sadness
+I am feeling lonely right now right now;sadness
+This situation makes me unhappy right now;sadness
+I am really angry with him right now;anger
+This behavior makes me furious right now;anger
+I am upset about what happened right now;anger
+That comment made me angry right now;anger
+I am scared about the future right now;fear
+I feel nervous about the exam right now;fear
+I am afraid of what might happen right now;fear
+This situation makes me anxious right now;fear
+I love spending time with my family right now;love
+I care deeply about my friends right now;love
+I love this beautiful place right now;love
+My family means everything to me right now;love
+Wow, I did not expect that right now;surprise
+I am shocked by the result right now;surprise
+That was an unexpected moment right now;surprise
+I cannot believe what I just saw right now;surprise
+I feel happy and excited today this morning;joy
+This wonderful news made me smile this morning;joy
+I am feeling cheerful and positive this morning;joy
+I had a great time with my friends this morning;joy
+Today has been a beautiful day this morning;joy
+I am so pleased with the result this morning;joy
+I feel very sad today this morning;sadness
+I miss my old friends this morning;sadness
+I am feeling lonely right now this morning;sadness
+This situation makes me unhappy this morning;sadness
+I am really angry with him this morning;anger
+This behavior makes me furious this morning;anger
+I am upset about what happened this morning;anger
+That comment made me angry this morning;anger
+I am scared about the future this morning;fear
+I feel nervous about the exam this morning;fear
+I am afraid of what might happen this morning;fear
+This situation makes me anxious this morning;fear
+I love spending time with my family this morning;love
+I care deeply about my friends this morning;love
+I love this beautiful place this morning;love
+My family means everything to me this morning;love
+Wow, I did not expect that this morning;surprise
+I am shocked by the result this morning;surprise
+That was an unexpected moment this morning;surprise
+I cannot believe what I just saw this morning;surprise
+I feel happy and excited today this evening;joy
+This wonderful news made me smile this evening;joy
+I am feeling cheerful and positive this evening;joy
+I had a great time with my friends this evening;joy
+Today has been a beautiful day this evening;joy
+I am so pleased with the result this evening;joy
+I feel very sad today this evening;sadness
+I miss my old friends this evening;sadness
+I am feeling lonely right now this evening;sadness
+This situation makes me unhappy this evening;sadness
+I am really angry with him this evening;anger
+This behavior makes me furious this evening;anger
+I am upset about what happened this evening;anger
+That comment made me angry this evening;anger
+I am scared about the future this evening;fear
+I feel nervous about the exam this evening;fear
+I am afraid of what might happen this evening;fear
+This situation makes me anxious this evening;fear
+I love spending time with my family this evening;love
+I care deeply about my friends this evening;love
+I love this beautiful place this evening;love
+My family means everything to me this evening;love
+Wow, I did not expect that this evening;surprise
+I am shocked by the result this evening;surprise
+That was an unexpected moment this evening;surprise
+I cannot believe what I just saw this evening;surprise
+I feel happy and excited today after the news;joy
+This wonderful news made me smile after the news;joy
+I am feeling cheerful and positive after the news;joy
+I had a great time with my friends after the news;joy
+Today has been a beautiful day after the news;joy
+I am so pleased with the result after the news;joy
+I feel very sad today after the news;sadness
+I miss my old friends after the news;sadness
+I am feeling lonely right now after the news;sadness
+This situation makes me unhappy after the news;sadness
+I am really angry with him after the news;anger
+This behavior makes me furious after the news;anger
+I am upset about what happened after the news;anger
+That comment made me angry after the news;anger
+I am scared about the future after the news;fear
+I feel nervous about the exam after the news;fear
+I am afraid of what might happen after the news;fear
+This situation makes me anxious after the news;fear
+I love spending time with my family after the news;love
+I care deeply about my friends after the news;love
+I love this beautiful place after the news;love
+My family means everything to me after the news;love
+Wow, I did not expect that after the news;surprise
+I am shocked by the result after the news;surprise
+That was an unexpected moment after the news;surprise
+I cannot believe what I just saw after the news;surprise
+I feel happy and excited today because of this;joy
+This wonderful news made me smile because of this;joy
+I am feeling cheerful and positive because of this;joy
+I had a great time with my friends because of this;joy
+Today has been a beautiful day because of this;joy
+I am so pleased with the result because of this;joy
+I feel very sad today because of this;sadness
+I miss my old friends because of this;sadness
+I am feeling lonely right now because of this;sadness
+This situation makes me unhappy because of this;sadness
+I am really angry with him because of this;anger
+This behavior makes me furious because of this;anger
+I am upset about what happened because of this;anger
+That comment made me angry because of this;anger
+I am scared about the future because of this;fear
+I feel nervous about the exam because of this;fear
+I am afraid of what might happen because of this;fear
+This situation makes me anxious because of this;fear
+I love spending time with my family because of this;love
+I care deeply about my friends because of this;love
+I love this beautiful place because of this;love
+My family means everything to me because of this;love
+Wow, I did not expect that because of this;surprise
+I am shocked by the result because of this;surprise
+That was an unexpected moment because of this;surprise
+I cannot believe what I just saw because of this;surprise
+I feel happy and excited today at the moment;joy
+This wonderful news made me smile at the moment;joy
+I am feeling cheerful and positive at the moment;joy
+I had a great time with my friends at the moment;joy
+Today has been a beautiful day at the moment;joy
+I am so pleased with the result at the moment;joy
+I feel very sad today at the moment;sadness
+I miss my old friends at the moment;sadness
+I am feeling lonely right now at the moment;sadness
+This situation makes me unhappy at the moment;sadness
+I am really angry with him at the moment;anger
+This behavior makes me furious at the moment;anger
+I am upset about what happened at the moment;anger
+That comment made me angry at the moment;anger
+I am scared about the future at the moment;fear
+I feel nervous about the exam at the moment;fear
+I am afraid of what might happen at the moment;fear
+This situation makes me anxious at the moment;fear
+I love spending time with my family at the moment;love
+I care deeply about my friends at the moment;love
+I love this beautiful place at the moment;love
+My family means everything to me at the moment;love
+Wow, I did not expect that at the moment;surprise
+I am shocked by the result at the moment;surprise
+That was an unexpected moment at the moment;surprise
+I cannot believe what I just saw at the moment;surprise
+I feel happy and excited today during the day;joy
+This wonderful news made me smile during the day;joy
+I am feeling cheerful and positive during the day;joy
+I had a great time with my friends during the day;joy
+Today has been a beautiful day during the day;joy
+I am so pleased with the result during the day;joy
+I feel very sad today during the day;sadness
+I miss my old friends during the day;sadness
+I am feeling lonely right now during the day;sadness
+This situation makes me unhappy during the day;sadness
+I am really angry with him during the day;anger
+This behavior makes me furious during the day;anger
+I am upset about what happened during the day;anger
+That comment made me angry during the day;anger
+I am scared about the future during the day;fear
+I feel nervous about the exam during the day;fear
+I am afraid of what might happen during the day;fear
+This situation makes me anxious during the day;fear
+I love spending time with my family during the day;love
+I care deeply about my friends during the day;love
+I love this beautiful place during the day;love
+My family means everything to me during the day;love
+Wow, I did not expect that during the day;surprise
+I am shocked by the result during the day;surprise
+That was an unexpected moment during the day;surprise
+I cannot believe what I just saw during the day;surprise
+I feel happy and excited today after hearing that;joy
+This wonderful news made me smile after hearing that;joy
+I am feeling cheerful and positive after hearing that;joy
+I had a great time with my friends after hearing that;joy
+Today has been a beautiful day after hearing that;joy
+I am so pleased with the result after hearing that;joy
+I feel very sad today after hearing that;sadness
+I miss my old friends after hearing that;sadness
+I am feeling lonely right now after hearing that;sadness
+This situation makes me unhappy after hearing that;sadness
+I am really angry with him after hearing that;anger
+This behavior makes me furious after hearing that;anger
+I am upset about what happened after hearing that;anger
+That comment made me angry after hearing that;anger
+I am scared about the future after hearing that;fear
+I feel nervous about the exam after hearing that;fear
+I am afraid of what might happen after hearing that;fear
+This situation makes me anxious after hearing that;fear
+I love spending time with my family after hearing that;love
+I care deeply about my friends after hearing that;love
+I love this beautiful place after hearing that;love
+My family means everything to me after hearing that;love
+Wow, I did not expect that after hearing that;surprise
+I am shocked by the result after hearing that;surprise
+That was an unexpected moment after hearing that;surprise
+I cannot believe what I just saw after hearing that;surprise
+I feel happy and excited today;joy
+This wonderful news made me smile;joy
+I am feeling cheerful and positive;joy
+I had a great time with my friends;joy
+Today has been a beautiful day;joy
+I am so pleased with the result;joy
+I feel very sad today;sadness
+I miss my old friends;sadness
+I am feeling lonely right now;sadness
+This situation makes me unhappy;sadness
+I am really angry with him;anger
+This behavior makes me furious;anger
+I am upset about what happened;anger
+That comment made me angry;anger
+I am scared about the future;fear
+I feel nervous about the exam;fear
+I am afraid of what might happen;fear
+This situation makes me anxious;fear
+I love spending time with my family;love
+I care deeply about my friends;love
+I love this beautiful place;love
+My family means everything to me;love
+Wow, I did not expect that;surprise
+I am shocked by the result;surprise
+That was an unexpected moment;surprise
+I cannot believe what I just saw;surprise
+I feel happy and excited today today;joy
+This wonderful news made me smile today;joy
+I am feeling cheerful and positive today;joy
+I had a great time with my friends today;joy
+Today has been a beautiful day today;joy
+I am so pleased with the result today;joy
+I feel very sad today today;sadness
+I miss my old friends today;sadness
+I am feeling lonely right now today;sadness
+This situation makes me unhappy today;sadness
+I am really angry with him today;anger
+This behavior makes me furious today;anger
+I am upset about what happened today;anger
+That comment made me angry today;anger
+I am scared about the future today;fear
+I feel nervous about the exam today;fear
+I am afraid of what might happen today;fear
+This situation makes me anxious today;fear
+I love spending time with my family today;love
+I care deeply about my friends today;love
+I love this beautiful place today;love
+My family means everything to me today;love
+Wow, I did not expect that today;surprise
+I am shocked by the result today;surprise
+That was an unexpected moment today;surprise
+I cannot believe what I just saw today;surprise
+I feel happy and excited today right now;joy
+This wonderful news made me smile right now;joy
+I am feeling cheerful and positive right now;joy
+I had a great time with my friends right now;joy
+Today has been a beautiful day right now;joy
+I am so pleased with the result right now;joy
+I feel very sad today right now;sadness
+I miss my old friends right now;sadness
+I am feeling lonely right now right now;sadness
+This situation makes me unhappy right now;sadness
+I am really angry with him right now;anger
+This behavior makes me furious right now;anger
+I am upset about what happened right now;anger
+That comment made me angry right now;anger
+I am scared about the future right now;fear
+I feel nervous about the exam right now;fear
+I am afraid of what might happen right now;fear
+This situation makes me anxious right now;fear
+I love spending time with my family right now;love
+I care deeply about my friends right now;love
+I love this beautiful place right now;love
+My family means everything to me right now;love
+Wow, I did not expect that right now;surprise
+I am shocked by the result right now;surprise
+That was an unexpected moment right now;surprise
+I cannot believe what I just saw right now;surprise
+I feel happy and excited today this morning;joy
+This wonderful news made me smile this morning;joy
+I am feeling cheerful and positive this morning;joy
+I had a great time with my friends this morning;joy
+Today has been a beautiful day this morning;joy
+I am so pleased with the result this morning;joy
+I feel very sad today this morning;sadness
+I miss my old friends this morning;sadness
+I am feeling lonely right now this morning;sadness
+This situation makes me unhappy this morning;sadness
+I am really angry with him this morning;anger
+This behavior makes me furious this morning;anger
+I am upset about what happened this morning;anger
+That comment made me angry this morning;anger
+I am scared about the future this morning;fear
+I feel nervous about the exam this morning;fear
+I am afraid of what might happen this morning;fear
+This situation makes me anxious this morning;fear
+I love spending time with my family this morning;love
+I care deeply about my friends this morning;love
+I love this beautiful place this morning;love
+My family means everything to me this morning;love
+Wow, I did not expect that this morning;surprise
+I am shocked by the result this morning;surprise
+That was an unexpected moment this morning;surprise
+I cannot believe what I just saw this morning;surprise
+I feel happy and excited today this evening;joy
+This wonderful news made me smile this evening;joy
+I am feeling cheerful and positive this evening;joy
+I had a great time with my friends this evening;joy
+Today has been a beautiful day this evening;joy
+I am so pleased with the result this evening;joy
+I feel very sad today this evening;sadness
+I miss my old friends this evening;sadness
+I am feeling lonely right now this evening;sadness
+This situation makes me unhappy this evening;sadness
+I am really angry with him this evening;anger
+This behavior makes me furious this evening;anger
+I am upset about what happened this evening;anger
+That comment made me angry this evening;anger
+I am scared about the future this evening;fear
+I feel nervous about the exam this evening;fear
+I am afraid of what might happen this evening;fear
+This situation makes me anxious this evening;fear
+I love spending time with my family this evening;love
+I care deeply about my friends this evening;love
+I love this beautiful place this evening;love
+My family means everything to me this evening;love
+Wow, I did not expect that this evening;surprise
+I am shocked by the result this evening;surprise
+That was an unexpected moment this evening;surprise
+I cannot believe what I just saw this evening;surprise
+I feel happy and excited today after the news;joy
+This wonderful news made me smile after the news;joy
+I am feeling cheerful and positive after the news;joy
+I had a great time with my friends after the news;joy
+Today has been a beautiful day after the news;joy
+I am so pleased with the result after the news;joy
+I feel very sad today after the news;sadness
+I miss my old friends after the news;sadness
+I am feeling lonely right now after the news;sadness
+This situation makes me unhappy after the news;sadness
+I am really angry with him after the news;anger
+This behavior makes me furious after the news;anger
+I am upset about what happened after the news;anger
+That comment made me angry after the news;anger
+I am scared about the future after the news;fear
+I feel nervous about the exam after the news;fear
+I am afraid of what might happen after the news;fear
+This situation makes me anxious after the news;fear
+I love spending time with my family after the news;love
+I care deeply about my friends after the news;love
+I love this beautiful place after the news;love
+My family means everything to me after the news;love
+Wow, I did not expect that after the news;surprise
+I am shocked by the result after the news;surprise
+That was an unexpected moment after the news;surprise
+I cannot believe what I just saw after the news;surprise
+I feel happy and excited today because of this;joy
+This wonderful news made me smile because of this;joy
+I am feeling cheerful and positive because of this;joy
+I had a great time with my friends because of this;joy
+Today has been a beautiful day because of this;joy
+I am so pleased with the result because of this;joy
+I feel very sad today because of this;sadness
+I miss my old friends because of this;sadness
+I am feeling lonely right now because of this;sadness
+This situation makes me unhappy because of this;sadness
+I am really angry with him because of this;anger
+This behavior makes me furious because of this;anger
+I am upset about what happened because of this;anger
+That comment made me angry because of this;anger
+I am scared about the future because of this;fear
+I feel nervous about the exam because of this;fear
+I am afraid of what might happen because of this;fear
+This situation makes me anxious because of this;fear
+I love spending time with my family because of this;love
+I care deeply about my friends because of this;love
+I love this beautiful place because of this;love
+My family means everything to me because of this;love
+Wow, I did not expect that because of this;surprise
+I am shocked by the result because of this;surprise
+That was an unexpected moment because of this;surprise
+I cannot believe what I just saw because of this;surprise
+I feel happy and excited today at the moment;joy
+This wonderful news made me smile at the moment;joy
+I am feeling cheerful and positive at the moment;joy
+I had a great time with my friends at the moment;joy
+Today has been a beautiful day at the moment;joy
+I am so pleased with the result at the moment;joy
+I feel very sad today at the moment;sadness
+I miss my old friends at the moment;sadness
+I am feeling lonely right now at the moment;sadness
+This situation makes me unhappy at the moment;sadness
+I am really angry with him at the moment;anger
+This behavior makes me furious at the moment;anger
+I am upset about what happened at the moment;anger
+That comment made me angry at the moment;anger
+I am scared about the future at the moment;fear
+I feel nervous about the exam at the moment;fear
+I am afraid of what might happen at the moment;fear
+This situation makes me anxious at the moment;fear
+I love spending time with my family at the moment;love
+I care deeply about my friends at the moment;love
+I love this beautiful place at the moment;love
+My family means everything to me at the moment;love
+Wow, I did not expect that at the moment;surprise
+I am shocked by the result at the moment;surprise
+That was an unexpected moment at the moment;surprise
+I cannot believe what I just saw at the moment;surprise
+I feel happy and excited today during the day;joy
+This wonderful news made me smile during the day;joy
+I am feeling cheerful and positive during the day;joy
+I had a great time with my friends during the day;joy
+Today has been a beautiful day during the day;joy
+I am so pleased with the result during the day;joy
+I feel very sad today during the day;sadness
+I miss my old friends during the day;sadness
+I am feeling lonely right now during the day;sadness
+This situation makes me unhappy during the day;sadness
+I am really angry with him during the day;anger
+This behavior makes me furious during the day;anger
+I am upset about what happened during the day;anger
+That comment made me angry during the day;anger
+I am scared about the future during the day;fear
+I feel nervous about the exam during the day;fear
+I am afraid of what might happen during the day;fear
+This situation makes me anxious during the day;fear
+I love spending time with my family during the day;love
+I care deeply about my friends during the day;love
+I love this beautiful place during the day;love
+My family means everything to me during the day;love
+Wow, I did not expect that during the day;surprise
+I am shocked by the result during the day;surprise
+That was an unexpected moment during the day;surprise
+I cannot believe what I just saw during the day;surprise
+I feel happy and excited today after hearing that;joy
+This wonderful news made me smile after hearing that;joy
+I am feeling cheerful and positive after hearing that;joy
+I had a great time with my friends after hearing that;joy
+Today has been a beautiful day after hearing that;joy
+I am so pleased with the result after hearing that;joy
+I feel very sad today after hearing that;sadness
+I miss my old friends after hearing that;sadness
+I am feeling lonely right now after hearing that;sadness
+This situation makes me unhappy after hearing that;sadness
+I am really angry with him after hearing that;anger
+This behavior makes me furious after hearing that;anger
+I am upset about what happened after hearing that;anger
+That comment made me angry after hearing that;anger
+I am scared about the future after hearing that;fear
+I feel nervous about the exam after hearing that;fear
+I am afraid of what might happen after hearing that;fear
+This situation makes me anxious after hearing that;fear
+I love spending time with my family after hearing that;love
+I care deeply about my friends after hearing that;love
+I love this beautiful place after hearing that;love
+My family means everything to me after hearing that;love
+Wow, I did not expect that after hearing that;surprise
+I am shocked by the result after hearing that;surprise
+That was an unexpected moment after hearing that;surprise
+I cannot believe what I just saw after hearing that;surprise
+I feel happy and excited today;joy
+This wonderful news made me smile;joy
+I am feeling cheerful and positive;joy
+I had a great time with my friends;joy
+Today has been a beautiful day;joy
+I am so pleased with the result;joy
+I feel very sad today;sadness
+I miss my old friends;sadness
+I am feeling lonely right now;sadness
+This situation makes me unhappy;sadness
+I am really angry with him;anger
+This behavior makes me furious;anger
+I am upset about what happened;anger
+That comment made me angry;anger
+I am scared about the future;fear
+I feel nervous about the exam;fear
+I am afraid of what might happen;fear
+This situation makes me anxious;fear
+I love spending time with my family;love
+I care deeply about my friends;love
+I love this beautiful place;love
+My family means everything to me;love
+Wow, I did not expect that;surprise
+I am shocked by the result;surprise
+That was an unexpected moment;surprise
+I cannot believe what I just saw;surprise
+I feel happy and excited today today;joy
+This wonderful news made me smile today;joy
+I am feeling cheerful and positive today;joy
+I had a great time with my friends today;joy
+Today has been a beautiful day today;joy
+I am so pleased with the result today;joy
+I feel very sad today today;sadness
+I miss my old friends today;sadness
+I am feeling lonely right now today;sadness
+This situation makes me unhappy today;sadness
+I am really angry with him today;anger
+This behavior makes me furious today;anger
+I am upset about what happened today;anger
+That comment made me angry today;anger
+I am scared about the future today;fear
+I feel nervous about the exam today;fear
+I am afraid of what might happen today;fear
+This situation makes me anxious today;fear
+I love spending time with my family today;love
+I care deeply about my friends today;love
+I love this beautiful place today;love
+My family means everything to me today;love
+Wow, I did not expect that today;surprise
+I am shocked by the result today;surprise
+That was an unexpected moment today;surprise
+I cannot believe what I just saw today;surprise
+I feel happy and excited today right now;joy
+This wonderful news made me smile right now;joy
+I am feeling cheerful and positive right now;joy
+I had a great time with my friends right now;joy
+Today has been a beautiful day right now;joy
+I am so pleased with the result right now;joy
+I feel very sad today right now;sadness
+I miss my old friends right now;sadness
+I am feeling lonely right now right now;sadness
+This situation makes me unhappy right now;sadness
+I am really angry with him right now;anger
+This behavior makes me furious right now;anger
+I am upset about what happened right now;anger
+That comment made me angry right now;anger
+I am scared about the future right now;fear
+I feel nervous about the exam right now;fear
+I am afraid of what might happen right now;fear
+This situation makes me anxious right now;fear
+I love spending time with my family right now;love
+I care deeply about my friends right now;love
+I love this beautiful place right now;love
+My family means everything to me right now;love
+Wow, I did not expect that right now;surprise
+I am shocked by the result right now;surprise
+That was an unexpected moment right now;surprise
+I cannot believe what I just saw right now;surprise
+I feel happy and excited today this morning;joy
+This wonderful news made me smile this morning;joy
+I am feeling cheerful and positive this morning;joy
+I had a great time with my friends this morning;joy
+Today has been a beautiful day this morning;joy
+I am so pleased with the result this morning;joy
+I feel very sad today this morning;sadness
+I miss my old friends this morning;sadness
+I am feeling lonely right now this morning;sadness
+This situation makes me unhappy this morning;sadness
+I am really angry with him this morning;anger
+This behavior makes me furious this morning;anger
+I am upset about what happened this morning;anger
+That comment made me angry this morning;anger
+I am scared about the future this morning;fear
+I feel nervous about the exam this morning;fear
+I am afraid of what might happen this morning;fear
+This situation makes me anxious this morning;fear
+I love spending time with my family this morning;love
+I care deeply about my friends this morning;love
+I love this beautiful place this morning;love
+My family means everything to me this morning;love
+Wow, I did not expect that this morning;surprise
+I am shocked by the result this morning;surprise
+That was an unexpected moment this morning;surprise
+I cannot believe what I just saw this morning;surprise
+I feel happy and excited today this evening;joy
+This wonderful news made me smile this evening;joy
+I am feeling cheerful and positive this evening;joy
+I had a great time with my friends this evening;joy
+Today has been a beautiful day this evening;joy
+I am so pleased with the result this evening;joy
+I feel very sad today this evening;sadness
+I miss my old friends this evening;sadness
+I am feeling lonely right now this evening;sadness
+This situation makes me unhappy this evening;sadness
+I am really angry with him this evening;anger
+This behavior makes me furious this evening;anger
+I am upset about what happened this evening;anger
+That comment made me angry this evening;anger
+I am scared about the future this evening;fear
+I feel nervous about the exam this evening;fear
+I am afraid of what might happen this evening;fear
+This situation makes me anxious this evening;fear
+I love spending time with my family this evening;love
+I care deeply about my friends this evening;love
+I love this beautiful place this evening;love
+My family means everything to me this evening;love
+Wow, I did not expect that this evening;surprise
+I am shocked by the result this evening;surprise
+That was an unexpected moment this evening;surprise
+I cannot believe what I just saw this evening;surprise
+I feel happy and excited today after the news;joy
+This wonderful news made me smile after the news;joy
+I am feeling cheerful and positive after the news;joy
+I had a great time with my friends after the news;joy
+Today has been a beautiful day after the news;joy
+I am so pleased with the result after the news;joy
+I feel very sad today after the news;sadness
+I miss my old friends after the news;sadness
+I am feeling lonely right now after the news;sadness
+This situation makes me unhappy after the news;sadness
+I am really angry with him after the news;anger
+This behavior makes me furious after the news;anger
+I am upset about what happened after the news;anger
+That comment made me angry after the news;anger
+I am scared about the future after the news;fear
+I feel nervous about the exam after the news;fear
+I am afraid of what might happen after the news;fear
+This situation makes me anxious after the news;fear
+I love spending time with my family after the news;love
+I care deeply about my friends after the news;love
+I love this beautiful place after the news;love
+My family means everything to me after the news;love
+Wow, I did not expect that after the news;surprise
+I am shocked by the result after the news;surprise
+That was an unexpected moment after the news;surprise
+I cannot believe what I just saw after the news;surprise
+I feel happy and excited today because of this;joy
+This wonderful news made me smile because of this;joy
+I am feeling cheerful and positive because of this;joy
+I had a great time with my friends because of this;joy
+Today has been a beautiful day because of this;joy
+I am so pleased with the result because of this;joy
+I feel very sad today because of this;sadness
+I miss my old friends because of this;sadness
+I am feeling lonely right now because of this;sadness
+This situation makes me unhappy because of this;sadness
+I am really angry with him because of this;anger
+This behavior makes me furious because of this;anger
+I am upset about what happened because of this;anger
+That comment made me angry because of this;anger
+I am scared about the future because of this;fear
+I feel nervous about the exam because of this;fear
+I am afraid of what might happen because of this;fear
+This situation makes me anxious because of this;fear
+I love spending time with my family because of this;love
+I care deeply about my friends because of this;love
+I love this beautiful place because of this;love
+My family means everything to me because of this;love
+Wow, I did not expect that because of this;surprise
+I am shocked by the result because of this;surprise
+That was an unexpected moment because of this;surprise
+I cannot believe what I just saw because of this;surprise
+I feel happy and excited today at the moment;joy
+This wonderful news made me smile at the moment;joy
+I am feeling cheerful and positive at the moment;joy
+I had a great time with my friends at the moment;joy
+Today has been a beautiful day at the moment;joy
+I am so pleased with the result at the moment;joy
+I feel very sad today at the moment;sadness
+I miss my old friends at the moment;sadness
+I am feeling lonely right now at the moment;sadness
+This situation makes me unhappy at the moment;sadness
+I am really angry with him at the moment;anger
+This behavior makes me furious at the moment;anger
+I am upset about what happened at the moment;anger
+That comment made me angry at the moment;anger
+I am scared about the future at the moment;fear
+I feel nervous about the exam at the moment;fear
+I am afraid of what might happen at the moment;fear
+This situation makes me anxious at the moment;fear
+I love spending time with my family at the moment;love
+I care deeply about my friends at the moment;love
+I love this beautiful place at the moment;love
+My family means everything to me at the moment;love
+Wow, I did not expect that at the moment;surprise
+I am shocked by the result at the moment;surprise
+That was an unexpected moment at the moment;surprise
+I cannot believe what I just saw at the moment;surprise
+I feel happy and excited today during the day;joy
+This wonderful news made me smile during the day;joy
+I am feeling cheerful and positive during the day;joy
+I had a great time with my friends during the day;joy
+Today has been a beautiful day during the day;joy
+I am so pleased with the result during the day;joy
+I feel very sad today during the day;sadness
+I miss my old friends during the day;sadness
+I am feeling lonely right now during the day;sadness
+This situation makes me unhappy during the day;sadness
+I am really angry with him during the day;anger
+This behavior makes me furious during the day;anger
+I am upset about what happened during the day;anger
+That comment made me angry during the day;anger
+I am scared about the future during the day;fear
+I feel nervous about the exam during the day;fear
+I am afraid of what might happen during the day;fear
+This situation makes me anxious during the day;fear
+I love spending time with my family during the day;love
+I care deeply about my friends during the day;love
+I love this beautiful place during the day;love
+My family means everything to me during the day;love
+Wow, I did not expect that during the day;surprise
+I am shocked by the result during the day;surprise
+That was an unexpected moment during the day;surprise
+I cannot believe what I just saw during the day;surprise
+I feel happy and excited today after hearing that;joy
+This wonderful news made me smile after hearing that;joy
+I am feeling cheerful and positive after hearing that;joy
+I had a great time with my friends after hearing that;joy
+Today has been a beautiful day after hearing that;joy
+I am so pleased with the result after hearing that;joy
+I feel very sad today after hearing that;sadness
+I miss my old friends after hearing that;sadness
+I am feeling lonely right now after hearing that;sadness
+This situation makes me unhappy after hearing that;sadness
+I am really angry with him after hearing that;anger
+This behavior makes me furious after hearing that;anger
+I am upset about what happened after hearing that;anger
+That comment made me angry after hearing that;anger
+I am scared about the future after hearing that;fear
+I feel nervous about the exam after hearing that;fear
+I am afraid of what might happen after hearing that;fear
+This situation makes me anxious after hearing that;fear
+I love spending time with my family after hearing that;love
+I care deeply about my friends after hearing that;love
+I love this beautiful place after hearing that;love
+My family means everything to me after hearing that;love
+Wow, I did not expect that after hearing that;surprise
+I am shocked by the result after hearing that;surprise
+That was an unexpected moment after hearing that;surprise
+I cannot believe what I just saw after hearing that;surprise
+I feel happy and excited today;joy
+This wonderful news made me smile;joy
+I am feeling cheerful and positive;joy
+I had a great time with my friends;joy
+Today has been a beautiful day;joy
+I am so pleased with the result;joy
+I feel very sad today;sadness
+I miss my old friends;sadness
+I am feeling lonely right now;sadness
+This situation makes me unhappy;sadness
+I am really angry with him;anger
+This behavior makes me furious;anger
+I am upset about what happened;anger
+That comment made me angry;anger
+I am scared about the future;fear
+I feel nervous about the exam;fear
+I am afraid of what might happen;fear
+This situation makes me anxious;fear
+I love spending time with my family;love
+I care deeply about my friends;love
+I love this beautiful place;love
+My family means everything to me;love
+Wow, I did not expect that;surprise
+I am shocked by the result;surprise
+That was an unexpected moment;surprise
+I cannot believe what I just saw;surprise
+I feel happy and excited today today;joy
+This wonderful news made me smile today;joy
+I am feeling cheerful and positive today;joy
+I had a great time with my friends today;joy
+Today has been a beautiful day today;joy
+I am so pleased with the result today;joy
+I feel very sad today today;sadness
+I miss my old friends today;sadness
+I am feeling lonely right now today;sadness
+This situation makes me unhappy today;sadness
+I am really angry with him today;anger
+This behavior makes me furious today;anger
+I am upset about what happened today;anger
+That comment made me angry today;anger
+I am scared about the future today;fear
+I feel nervous about the exam today;fear
+I am afraid of what might happen today;fear
+This situation makes me anxious today;fear
+I love spending time with my family today;love
+I care deeply about my friends today;love
+I love this beautiful place today;love
+My family means everything to me today;love
+Wow, I did not expect that today;surprise
+I am shocked by the result today;surprise
+That was an unexpected moment today;surprise
+I cannot believe what I just saw today;surprise
+I feel happy and excited today right now;joy
+This wonderful news made me smile right now;joy
+I am feeling cheerful and positive right now;joy
+I had a great time with my friends right now;joy
+Today has been a beautiful day right now;joy
+I am so pleased with the result right now;joy
+I feel very sad today right now;sadness
+I miss my old friends right now;sadness
+I am feeling lonely right now right now;sadness
+This situation makes me unhappy right now;sadness
+I am really angry with him right now;anger
+This behavior makes me furious right now;anger
+I am upset about what happened right now;anger
+That comment made me angry right now;anger
+I am scared about the future right now;fear
+I feel nervous about the exam right now;fear
+I am afraid of what might happen right now;fear
+This situation makes me anxious right now;fear
+I love spending time with my family right now;love
+I care deeply about my friends right now;love
+I love this beautiful place right now;love
+My family means everything to me right now;love
+Wow, I did not expect that right now;surprise
+I am shocked by the result right now;surprise
+That was an unexpected moment right now;surprise
+I cannot believe what I just saw right now;surprise
+I feel happy and excited today this morning;joy
+This wonderful news made me smile this morning;joy
+I am feeling cheerful and positive this morning;joy
+I had a great time with my friends this morning;joy
+Today has been a beautiful day this morning;joy
+I am so pleased with the result this morning;joy
+I feel very sad today this morning;sadness
+I miss my old friends this morning;sadness
+I am feeling lonely right now this morning;sadness
+This situation makes me unhappy this morning;sadness
+I am really angry with him this morning;anger
+This behavior makes me furious this morning;anger
+I am upset about what happened this morning;anger
+That comment made me angry this morning;anger
+I am scared about the future this morning;fear
+I feel nervous about the exam this morning;fear
+I am afraid of what might happen this morning;fear
+This situation makes me anxious this morning;fear
+I love spending time with my family this morning;love
+I care deeply about my friends this morning;love
+I love this beautiful place this morning;love
+My family means everything to me this morning;love
+Wow, I did not expect that this morning;surprise
+I am shocked by the result this morning;surprise
+That was an unexpected moment this morning;surprise
+I cannot believe what I just saw this morning;surprise
+I feel happy and excited today this evening;joy
+This wonderful news made me smile this evening;joy
+I am feeling cheerful and positive this evening;joy
+I had a great time with my friends this evening;joy
+Today has been a beautiful day this evening;joy
+I am so pleased with the result this evening;joy
+I feel very sad today this evening;sadness
+I miss my old friends this evening;sadness
+I am feeling lonely right now this evening;sadness
+This situation makes me unhappy this evening;sadness
+I am really angry with him this evening;anger
+This behavior makes me furious this evening;anger
+I am upset about what happened this evening;anger
+That comment made me angry this evening;anger
+I am scared about the future this evening;fear
+I feel nervous about the exam this evening;fear
+I am afraid of what might happen this evening;fear
+This situation makes me anxious this evening;fear
+I love spending time with my family this evening;love
+I care deeply about my friends this evening;love
+I love this beautiful place this evening;love
+My family means everything to me this evening;love
+Wow, I did not expect that this evening;surprise
+I am shocked by the result this evening;surprise
+That was an unexpected moment this evening;surprise
+I cannot believe what I just saw this evening;surprise
+I feel happy and excited today after the news;joy
+This wonderful news made me smile after the news;joy
+I am feeling cheerful and positive after the news;joy
+I had a great time with my friends after the news;joy
+Today has been a beautiful day after the news;joy
+I am so pleased with the result after the news;joy
+I feel very sad today after the news;sadness
+I miss my old friends after the news;sadness
+I am feeling lonely right now after the news;sadness
+This situation makes me unhappy after the news;sadness
+I am really angry with him after the news;anger
+This behavior makes me furious after the news;anger
+I am upset about what happened after the news;anger
+That comment made me angry after the news;anger
+I am scared about the future after the news;fear
+I feel nervous about the exam after the news;fear
+I am afraid of what might happen after the news;fear
+This situation makes me anxious after the news;fear
+I love spending time with my family after the news;love
+I care deeply about my friends after the news;love
+I love this beautiful place after the news;love
+My family means everything to me after the news;love
+Wow, I did not expect that after the news;surprise
+I am shocked by the result after the news;surprise
+That was an unexpected moment after the news;surprise
+I cannot believe what I just saw after the news;surprise
+I feel happy and excited today because of this;joy
+This wonderful news made me smile because of this;joy
+I am feeling cheerful and positive because of this;joy
+I had a great time with my friends because of this;joy
+Today has been a beautiful day because of this;joy
+I am so pleased with the result because of this;joy
+I feel very sad today because of this;sadness
+I miss my old friends because of this;sadness
+I am feeling lonely right now because of this;sadness
+This situation makes me unhappy because of this;sadness
+I am really angry with him because of this;anger
+This behavior makes me furious because of this;anger
+I am upset about what happened because of this;anger
+That comment made me angry because of this;anger
+I am scared about the future because of this;fear
+I feel nervous about the exam because of this;fear
+I am afraid of what might happen because of this;fear
+This situation makes me anxious because of this;fear
+I love spending time with my family because of this;love
+I care deeply about my friends because of this;love
+I love this beautiful place because of this;love
+My family means everything to me because of this;love
+Wow, I did not expect that because of this;surprise
+I am shocked by the result because of this;surprise
+That was an unexpected moment because of this;surprise
+I cannot believe what I just saw because of this;surprise
+I feel happy and excited today at the moment;joy
+This wonderful news made me smile at the moment;joy
+I am feeling cheerful and positive at the moment;joy
+I had a great time with my friends at the moment;joy
+Today has been a beautiful day at the moment;joy
+I am so pleased with the result at the moment;joy
+I feel very sad today at the moment;sadness
+I miss my old friends at the moment;sadness
+I am feeling lonely right now at the moment;sadness
+This situation makes me unhappy at the moment;sadness
+I am really angry with him at the moment;anger
+This behavior makes me furious at the moment;anger
+I am upset about what happened at the moment;anger
+That comment made me angry at the moment;anger
+I am scared about the future at the moment;fear
+I feel nervous about the exam at the moment;fear
+I am afraid of what might happen at the moment;fear
+This situation makes me anxious at the moment;fear
+I love spending time with my family at the moment;love
+I care deeply about my friends at the moment;love
+I love this beautiful place at the moment;love
+My family means everything to me at the moment;love
+Wow, I did not expect that at the moment;surprise
+I am shocked by the result at the moment;surprise
+That was an unexpected moment at the moment;surprise
+I cannot believe what I just saw at the moment;surprise
+I feel happy and excited today during the day;joy
+This wonderful news made me smile during the day;joy
+I am feeling cheerful and positive during the day;joy
+I had a great time with my friends during the day;joy
+Today has been a beautiful day during the day;joy
+I am so pleased with the result during the day;joy
+I feel very sad today during the day;sadness
+I miss my old friends during the day;sadness
+I am feeling lonely right now during the day;sadness
+This situation makes me unhappy during the day;sadness
+I am really angry with him during the day;anger
+This behavior makes me furious during the day;anger
+I am upset about what happened during the day;anger
+That comment made me angry during the day;anger
+I am scared about the future during the day;fear
+I feel nervous about the exam during the day;fear
+I am afraid of what might happen during the day;fear
+This situation makes me anxious during the day;fear
+I love spending time with my family during the day;love
+I care deeply about my friends during the day;love
+I love this beautiful place during the day;love
+My family means everything to me during the day;love
+Wow, I did not expect that during the day;surprise
+I am shocked by the result during the day;surprise
+That was an unexpected moment during the day;surprise
+I cannot believe what I just saw during the day;surprise
+I feel happy and excited today after hearing that;joy
+This wonderful news made me smile after hearing that;joy
+I am feeling cheerful and positive after hearing that;joy
+I had a great time with my friends after hearing that;joy
+Today has been a beautiful day after hearing that;joy
+I am so pleased with the result after hearing that;joy
+I feel very sad today after hearing that;sadness
+I miss my old friends after hearing that;sadness
+I am feeling lonely right now after hearing that;sadness
+This situation makes me unhappy after hearing that;sadness
+I am really angry with him after hearing that;anger
+This behavior makes me furious after hearing that;anger
+I am upset about what happened after hearing that;anger
+That comment made me angry after hearing that;anger
+I am scared about the future after hearing that;fear
+I feel nervous about the exam after hearing that;fear
+I am afraid of what might happen after hearing that;fear
+This situation makes me anxious after hearing that;fear
+I love spending time with my family after hearing that;love
+I care deeply about my friends after hearing that;love
+I love this beautiful place after hearing that;love
+My family means everything to me after hearing that;love
+Wow, I did not expect that after hearing that;surprise
+I am shocked by the result after hearing that;surprise
+That was an unexpected moment after hearing that;surprise
+I cannot believe what I just saw after hearing that;surprise
+I feel happy and excited today;joy
+This wonderful news made me smile;joy
+I am feeling cheerful and positive;joy
+I had a great time with my friends;joy
+Today has been a beautiful day;joy
+I am so pleased with the result;joy
+I feel very sad today;sadness
+I miss my old friends;sadness
+I am feeling lonely right now;sadness
+This situation makes me unhappy;sadness
+I am really angry with him;anger
+This behavior makes me furious;anger
+I am upset about what happened;anger
+That comment made me angry;anger
+I am scared about the future;fear
+I feel nervous about the exam;fear
+I am afraid of what might happen;fear
+This situation makes me anxious;fear
+I love spending time with my family;love
+I care deeply about my friends;love
+I love this beautiful place;love
+My family means everything to me;love
+Wow, I did not expect that;surprise
+I am shocked by the result;surprise
+That was an unexpected moment;surprise
+I cannot believe what I just saw;surprise
+I feel happy and excited today today;joy
+This wonderful news made me smile today;joy
+I am feeling cheerful and positive today;joy
+I had a great time with my friends today;joy
+Today has been a beautiful day today;joy
+I am so pleased with the result today;joy
+I feel very sad today today;sadness
+I miss my old friends today;sadness
+I am feeling lonely right now today;sadness
+This situation makes me unhappy today;sadness
+I am really angry with him today;anger
+This behavior makes me furious today;anger
+I am upset about what happened today;anger
+That comment made me angry today;anger
+I am scared about the future today;fear
+I feel nervous about the exam today;fear
+I am afraid of what might happen today;fear
+This situation makes me anxious today;fear
+I love spending time with my family today;love
+I care deeply about my friends today;love
+I love this beautiful place today;love
+My family means everything to me today;love
+Wow, I did not expect that today;surprise
+I am shocked by the result today;surprise
+That was an unexpected moment today;surprise
+I cannot believe what I just saw today;surprise
+I feel happy and excited today right now;joy
+This wonderful news made me smile right now;joy
+I am feeling cheerful and positive right now;joy
+I had a great time with my friends right now;joy
+Today has been a beautiful day right now;joy
+I am so pleased with the result right now;joy
+I feel very sad today right now;sadness
+I miss my old friends right now;sadness
+I am feeling lonely right now right now;sadness
+This situation makes me unhappy right now;sadness
+I am really angry with him right now;anger
+This behavior makes me furious right now;anger
+I am upset about what happened right now;anger
+That comment made me angry right now;anger
+I am scared about the future right now;fear
+I feel nervous about the exam right now;fear
+I am afraid of what might happen right now;fear
+This situation makes me anxious right now;fear
+I love spending time with my family right now;love
+I care deeply about my friends right now;love
+I love this beautiful place right now;love
+My family means everything to me right now;love
+Wow, I did not expect that right now;surprise
+I am shocked by the result right now;surprise
+That was an unexpected moment right now;surprise
+I cannot believe what I just saw right now;surprise
+I feel happy and excited today this morning;joy
+This wonderful news made me smile this morning;joy
+I am feeling cheerful and positive this morning;joy
+I had a great time with my friends this morning;joy
+Today has been a beautiful day this morning;joy
+I am so pleased with the result this morning;joy
+I feel very sad today this morning;sadness
+I miss my old friends this morning;sadness
+I am feeling lonely right now this morning;sadness
+This situation makes me unhappy this morning;sadness
+I am really angry with him this morning;anger
+This behavior makes me furious this morning;anger
+I am upset about what happened this morning;anger
+That comment made me angry this morning;anger
+I am scared about the future this morning;fear
+I feel nervous about the exam this morning;fear
+I am afraid of what might happen this morning;fear
+This situation makes me anxious this morning;fear
+I love spending time with my family this morning;love
+I care deeply about my friends this morning;love
+I love this beautiful place this morning;love
+My family means everything to me this morning;love
+Wow, I did not expect that this morning;surprise
+I am shocked by the result this morning;surprise
+That was an unexpected moment this morning;surprise
+I cannot believe what I just saw this morning;surprise
+I feel happy and excited today this evening;joy
+This wonderful news made me smile this evening;joy
+I am feeling cheerful and positive this evening;joy
+I had a great time with my friends this evening;joy
+Today has been a beautiful day this evening;joy
+I am so pleased with the result this evening;joy
+I feel very sad today this evening;sadness
+I miss my old friends this evening;sadness
+I am feeling lonely right now this evening;sadness
+This situation makes me unhappy this evening;sadness
+I am really angry with him this evening;anger
+This behavior makes me furious this evening;anger
+I am upset about what happened this evening;anger
+That comment made me angry this evening;anger
+I am scared about the future this evening;fear
+I feel nervous about the exam this evening;fear
+I am afraid of what might happen this evening;fear
+This situation makes me anxious this evening;fear
+I love spending time with my family this evening;love
+I care deeply about my friends this evening;love
+I love this beautiful place this evening;love
+My family means everything to me this evening;love
+Wow, I did not expect that this evening;surprise
+I am shocked by the result this evening;surprise
+That was an unexpected moment this evening;surprise
+I cannot believe what I just saw this evening;surprise
+I feel happy and excited today after the news;joy
+This wonderful news made me smile after the news;joy
+I am feeling cheerful and positive after the news;joy
+I had a great time with my friends after the news;joy
+Today has been a beautiful day after the news;joy
+I am so pleased with the result after the news;joy
+I feel very sad today after the news;sadness
+I miss my old friends after the news;sadness
+I am feeling lonely right now after the news;sadness
+This situation makes me unhappy after the news;sadness
+I am really angry with him after the news;anger
+This behavior makes me furious after the news;anger
+I am upset about what happened after the news;anger
+That comment made me angry after the news;anger
+I am scared about the future after the news;fear
+I feel nervous about the exam after the news;fear
+I am afraid of what might happen after the news;fear
+This situation makes me anxious after the news;fear
+I love spending time with my family after the news;love
+I care deeply about my friends after the news;love
+I love this beautiful place after the news;love
+My family means everything to me after the news;love
+Wow, I did not expect that after the news;surprise
+I am shocked by the result after the news;surprise
+That was an unexpected moment after the news;surprise
+I cannot believe what I just saw after the news;surprise
+I feel happy and excited today because of this;joy
+This wonderful news made me smile because of this;joy
+I am feeling cheerful and positive because of this;joy
+I had a great time with my friends because of this;joy
+Today has been a beautiful day because of this;joy
+I am so pleased with the result because of this;joy
+I feel very sad today because of this;sadness
+I miss my old friends because of this;sadness
+I am feeling lonely right now because of this;sadness
+This situation makes me unhappy because of this;sadness
+I am really angry with him because of this;anger
+This behavior makes me furious because of this;anger
+I am upset about what happened because of this;anger
+That comment made me angry because of this;anger
+I am scared about the future because of this;fear
+I feel nervous about the exam because of this;fear
+I am afraid of what might happen because of this;fear
+This situation makes me anxious because of this;fear
+I love spending time with my family because of this;love
+I care deeply about my friends because of this;love
+I love this beautiful place because of this;love
+My family means everything to me because of this;love
+Wow, I did not expect that because of this;surprise
+I am shocked by the result because of this;surprise
+That was an unexpected moment because of this;surprise
+I cannot believe what I just saw because of this;surprise
+I feel happy and excited today at the moment;joy
+This wonderful news made me smile at the moment;joy
+I am feeling cheerful and positive at the moment;joy
+I had a great time with my friends at the moment;joy
+Today has been a beautiful day at the moment;joy
+I am so pleased with the result at the moment;joy
+I feel very sad today at the moment;sadness
+I miss my old friends at the moment;sadness
+I am feeling lonely right now at the moment;sadness
+This situation makes me unhappy at the moment;sadness
+I am really angry with him at the moment;anger
+This behavior makes me furious at the moment;anger
+I am upset about what happened at the moment;anger
+That comment made me angry at the moment;anger
+I am scared about the future at the moment;fear
+I feel nervous about the exam at the moment;fear
+I am afraid of what might happen at the moment;fear
+This situation makes me anxious at the moment;fear
+I love spending time with my family at the moment;love
+I care deeply about my friends at the moment;love
+I love this beautiful place at the moment;love
+My family means everything to me at the moment;love
+Wow, I did not expect that at the moment;surprise
+I am shocked by the result at the moment;surprise
+That was an unexpected moment at the moment;surprise
+I cannot believe what I just saw at the moment;surprise
+I feel happy and excited today during the day;joy
+This wonderful news made me smile during the day;joy
+I am feeling cheerful and positive during the day;joy
+I had a great time with my friends during the day;joy
+Today has been a beautiful day during the day;joy
+I am so pleased with the result during the day;joy
+I feel very sad today during the day;sadness
+I miss my old friends during the day;sadness
+I am feeling lonely right now during the day;sadness
+This situation makes me unhappy during the day;sadness
+I am really angry with him during the day;anger
+This behavior makes me furious during the day;anger
+I am upset about what happened during the day;anger
+That comment made me angry during the day;anger
+I am scared about the future during the day;fear
+I feel nervous about the exam during the day;fear
+I am afraid of what might happen during the day;fear
+This situation makes me anxious during the day;fear
+I love spending time with my family during the day;love
+I care deeply about my friends during the day;love
+I love this beautiful place during the day;love
+My family means everything to me during the day;love
+Wow, I did not expect that during the day;surprise
+I am shocked by the result during the day;surprise
+That was an unexpected moment during the day;surprise
+I cannot believe what I just saw during the day;surprise
+I feel happy and excited today after hearing that;joy
+This wonderful news made me smile after hearing that;joy
+I am feeling cheerful and positive after hearing that;joy
+I had a great time with my friends after hearing that;joy
+Today has been a beautiful day after hearing that;joy
+I am so pleased with the result after hearing that;joy
+I feel very sad today after hearing that;sadness
+I miss my old friends after hearing that;sadness
+I am feeling lonely right now after hearing that;sadness
+This situation makes me unhappy after hearing that;sadness
+I am really angry with him after hearing that;anger
+This behavior makes me furious after hearing that;anger
+I am upset about what happened after hearing that;anger
+That comment made me angry after hearing that;anger
+I am scared about the future after hearing that;fear
+I feel nervous about the exam after hearing that;fear
+I am afraid of what might happen after hearing that;fear
+This situation makes me anxious after hearing that;fear
+I love spending time with my family after hearing that;love
+I care deeply about my friends after hearing that;love
+I love this beautiful place after hearing that;love
+My family means everything to me after hearing that;love
+Wow, I did not expect that after hearing that;surprise
+I am shocked by the result after hearing that;surprise
+That was an unexpected moment after hearing that;surprise
+I cannot believe what I just saw after hearing that;surprise
+I feel happy and excited today;joy
+This wonderful news made me smile;joy
+I am feeling cheerful and positive;joy
+I had a great time with my friends;joy
+Today has been a beautiful day;joy
+I am so pleased with the result;joy
+I feel very sad today;sadness
+I miss my old friends;sadness
+I am feeling lonely right now;sadness
+This situation makes me unhappy;sadness
+I am really angry with him;anger
+This behavior makes me furious;anger
+I am upset about what happened;anger
+That comment made me angry;anger
+I am scared about the future;fear
+I feel nervous about the exam;fear
+I am afraid of what might happen;fear
+This situation makes me anxious;fear
+I love spending time with my family;love
+I care deeply about my friends;love
+I love this beautiful place;love
+My family means everything to me;love
+Wow, I did not expect that;surprise
+I am shocked by the result;surprise
+That was an unexpected moment;surprise
+I cannot believe what I just saw;surprise
+I feel happy and excited today today;joy
+This wonderful news made me smile today;joy
+I am feeling cheerful and positive today;joy
+I had a great time with my friends today;joy
+Today has been a beautiful day today;joy
+I am so pleased with the result today;joy
+I feel very sad today today;sadness
+I miss my old friends today;sadness
+I am feeling lonely right now today;sadness
+This situation makes me unhappy today;sadness
+I am really angry with him today;anger
+This behavior makes me furious today;anger
+I am upset about what happened today;anger
+That comment made me angry today;anger
+I am scared about the future today;fear
+I feel nervous about the exam today;fear
+I am afraid of what might happen today;fear
+This situation makes me anxious today;fear
+I love spending time with my family today;love
+I care deeply about my friends today;love
+I love this beautiful place today;love
+My family means everything to me today;love
+Wow, I did not expect that today;surprise
+I am shocked by the result today;surprise
+That was an unexpected moment today;surprise
+I cannot believe what I just saw today;surprise
+I feel happy and excited today right now;joy
+This wonderful news made me smile right now;joy
+I am feeling cheerful and positive right now;joy
+I had a great time with my friends right now;joy
+Today has been a beautiful day right now;joy
+I am so pleased with the result right now;joy
+I feel very sad today right now;sadness
+I miss my old friends right now;sadness
+I am feeling lonely right now right now;sadness
+This situation makes me unhappy right now;sadness
+I am really angry with him right now;anger
+This behavior makes me furious right now;anger
+I am upset about what happened right now;anger
+That comment made me angry right now;anger
+I am scared about the future right now;fear
+I feel nervous about the exam right now;fear
+I am afraid of what might happen right now;fear
+This situation makes me anxious right now;fear
+I love spending time with my family right now;love
+I care deeply about my friends right now;love
+I love this beautiful place right now;love
+My family means everything to me right now;love
+Wow, I did not expect that right now;surprise
+I am shocked by the result right now;surprise
+That was an unexpected moment right now;surprise
+I cannot believe what I just saw right now;surprise
+I feel happy and excited today this morning;joy
+This wonderful news made me smile this morning;joy
+I am feeling cheerful and positive this morning;joy
+I had a great time with my friends this morning;joy
+Today has been a beautiful day this morning;joy
+I am so pleased with the result this morning;joy
+I feel very sad today this morning;sadness
+I miss my old friends this morning;sadness
+I am feeling lonely right now this morning;sadness
+This situation makes me unhappy this morning;sadness
+I am really angry with him this morning;anger
+This behavior makes me furious this morning;anger
+I am upset about what happened this morning;anger
+That comment made me angry this morning;anger
+I am scared about the future this morning;fear
+I feel nervous about the exam this morning;fear
+I am afraid of what might happen this morning;fear
+This situation makes me anxious this morning;fear
+I love spending time with my family this morning;love
+I care deeply about my friends this morning;love
+I love this beautiful place this morning;love
+My family means everything to me this morning;love
+Wow, I did not expect that this morning;surprise
+I am shocked by the result this morning;surprise
+That was an unexpected moment this morning;surprise
+I cannot believe what I just saw this morning;surprise
+I feel happy and excited today this evening;joy
+This wonderful news made me smile this evening;joy
+I am feeling cheerful and positive this evening;joy
+I had a great time with my friends this evening;joy
+Today has been a beautiful day this evening;joy
+I am so pleased with the result this evening;joy
+I feel very sad today this evening;sadness
+I miss my old friends this evening;sadness
+I am feeling lonely right now this evening;sadness
+This situation makes me unhappy this evening;sadness
+I am really angry with him this evening;anger
+This behavior makes me furious this evening;anger
+I am upset about what happened this evening;anger
+That comment made me angry this evening;anger
+I am scared about the future this evening;fear
+I feel nervous about the exam this evening;fear
+I am afraid of what might happen this evening;fear
+This situation makes me anxious this evening;fear
+I love spending time with my family this evening;love
+I care deeply about my friends this evening;love
+I love this beautiful place this evening;love
+My family means everything to me this evening;love
+Wow, I did not expect that this evening;surprise
+I am shocked by the result this evening;surprise
+That was an unexpected moment this evening;surprise
+I cannot believe what I just saw this evening;surprise
+I feel happy and excited today after the news;joy
+This wonderful news made me smile after the news;joy
+I am feeling cheerful and positive after the news;joy
+I had a great time with my friends after the news;joy
+Today has been a beautiful day after the news;joy
+I am so pleased with the result after the news;joy
+I feel very sad today after the news;sadness
+I miss my old friends after the news;sadness
+I am feeling lonely right now after the news;sadness
+This situation makes me unhappy after the news;sadness
+I am really angry with him after the news;anger
+This behavior makes me furious after the news;anger
+I am upset about what happened after the news;anger
+That comment made me angry after the news;anger
+I am scared about the future after the news;fear
+I feel nervous about the exam after the news;fear
+I am afraid of what might happen after the news;fear
+This situation makes me anxious after the news;fear
+I love spending time with my family after the news;love
+I care deeply about my friends after the news;love
+I love this beautiful place after the news;love
+My family means everything to me after the news;love
+Wow, I did not expect that after the news;surprise
+I am shocked by the result after the news;surprise
+That was an unexpected moment after the news;surprise
+I cannot believe what I just saw after the news;surprise
+I feel happy and excited today because of this;joy
+This wonderful news made me smile because of this;joy
+I am feeling cheerful and positive because of this;joy
+I had a great time with my friends because of this;joy
+Today has been a beautiful day because of this;joy
+I am so pleased with the result because of this;joy
+I feel very sad today because of this;sadness
+I miss my old friends because of this;sadness
+I am feeling lonely right now because of this;sadness
+This situation makes me unhappy because of this;sadness
+I am really angry with him because of this;anger
+This behavior makes me furious because of this;anger
+I am upset about what happened because of this;anger
+That comment made me angry because of this;anger
+I am scared about the future because of this;fear
+I feel nervous about the exam because of this;fear
+I am afraid of what might happen because of this;fear
+This situation makes me anxious because of this;fear
+I love spending time with my family because of this;love
+I care deeply about my friends because of this;love
+I love this beautiful place because of this;love
+My family means everything to me because of this;love
+Wow, I did not expect that because of this;surprise
+I am shocked by the result because of this;surprise
+That was an unexpected moment because of this;surprise
+I cannot believe what I just saw because of this;surprise
+I feel happy and excited today at the moment;joy
+This wonderful news made me smile at the moment;joy
+I am feeling cheerful and positive at the moment;joy
+I had a great time with my friends at the moment;joy
+Today has been a beautiful day at the moment;joy
+I am so pleased with the result at the moment;joy
+I feel very sad today at the moment;sadness
+I miss my old friends at the moment;sadness
+I am feeling lonely right now at the moment;sadness
+This situation makes me unhappy at the moment;sadness
+I am really angry with him at the moment;anger
+This behavior makes me furious at the moment;anger
+I am upset about what happened at the moment;anger
+That comment made me angry at the moment;anger
+I am scared about the future at the moment;fear
+I feel nervous about the exam at the moment;fear
+I am afraid of what might happen at the moment;fear
+This situation makes me anxious at the moment;fear
+I love spending time with my family at the moment;love
+I care deeply about my friends at the moment;love
+I love this beautiful place at the moment;love
+My family means everything to me at the moment;love
+Wow, I did not expect that at the moment;surprise
+I am shocked by the result at the moment;surprise
+That was an unexpected moment at the moment;surprise
+I cannot believe what I just saw at the moment;surprise
+I feel happy and excited today during the day;joy
+This wonderful news made me smile during the day;joy
+I am feeling cheerful and positive during the day;joy
+I had a great time with my friends during the day;joy
+Today has been a beautiful day during the day;joy
+I am so pleased with the result during the day;joy
+I feel very sad today during the day;sadness
+I miss my old friends during the day;sadness
+I am feeling lonely right now during the day;sadness
+This situation makes me unhappy during the day;sadness
+I am really angry with him during the day;anger
+This behavior makes me furious during the day;anger
+I am upset about what happened during the day;anger
+That comment made me angry during the day;anger
+I am scared about the future during the day;fear
+I feel nervous about the exam during the day;fear
+I am afraid of what might happen during the day;fear
+This situation makes me anxious during the day;fear
+I love spending time with my family during the day;love
+I care deeply about my friends during the day;love
+I love this beautiful place during the day;love
+My family means everything to me during the day;love
+Wow, I did not expect that during the day;surprise
+I am shocked by the result during the day;surprise
+That was an unexpected moment during the day;surprise
+I cannot believe what I just saw during the day;surprise
+I feel happy and excited today after hearing that;joy
+This wonderful news made me smile after hearing that;joy
+I am feeling cheerful and positive after hearing that;joy
+I had a great time with my friends after hearing that;joy
+Today has been a beautiful day after hearing that;joy
+I am so pleased with the result after hearing that;joy
+I feel very sad today after hearing that;sadness
+I miss my old friends after hearing that;sadness
+I am feeling lonely right now after hearing that;sadness
+This situation makes me unhappy after hearing that;sadness
+I am really angry with him after hearing that;anger
+This behavior makes me furious after hearing that;anger
+I am upset about what happened after hearing that;anger
+That comment made me angry after hearing that;anger
+I am scared about the future after hearing that;fear
+I feel nervous about the exam after hearing that;fear
+I am afraid of what might happen after hearing that;fear
+This situation makes me anxious after hearing that;fear
+I love spending time with my family after hearing that;love
+I care deeply about my friends after hearing that;love
+I love this beautiful place after hearing that;love
+My family means everything to me after hearing that;love
+Wow, I did not expect that after hearing that;surprise
+I am shocked by the result after hearing that;surprise
+That was an unexpected moment after hearing that;surprise
+I cannot believe what I just saw after hearing that;surprise
+I feel happy and excited today;joy
+This wonderful news made me smile;joy
+I am feeling cheerful and positive;joy
+I had a great time with my friends;joy
+Today has been a beautiful day;joy
+I am so pleased with the result;joy
+I feel very sad today;sadness
+I miss my old friends;sadness
+I am feeling lonely right now;sadness
+This situation makes me unhappy;sadness
+I am really angry with him;anger
+This behavior makes me furious;anger
+I am upset about what happened;anger
+That comment made me angry;anger
+I am scared about the future;fear
+I feel nervous about the exam;fear
+I am afraid of what might happen;fear
+This situation makes me anxious;fear
+I love spending time with my family;love
+I care deeply about my friends;love
+I love this beautiful place;love
+My family means everything to me;love
+Wow, I did not expect that;surprise
+I am shocked by the result;surprise
+That was an unexpected moment;surprise
+I cannot believe what I just saw;surprise
+I feel happy and excited today today;joy
+This wonderful news made me smile today;joy
+I am feeling cheerful and positive today;joy
+I had a great time with my friends today;joy
+Today has been a beautiful day today;joy
+I am so pleased with the result today;joy
+I feel very sad today today;sadness
+I miss my old friends today;sadness
+I am feeling lonely right now today;sadness
+This situation makes me unhappy today;sadness
+I am really angry with him today;anger
+This behavior makes me furious today;anger
+I am upset about what happened today;anger
+That comment made me angry today;anger
+I am scared about the future today;fear
+I feel nervous about the exam today;fear
+I am afraid of what might happen today;fear
+This situation makes me anxious today;fear
+I love spending time with my family today;love
+I care deeply about my friends today;love
+I love this beautiful place today;love
+My family means everything to me today;love
+Wow, I did not expect that today;surprise
+I am shocked by the result today;surprise
+That was an unexpected moment today;surprise
+I cannot believe what I just saw today;surprise
+I feel happy and excited today right now;joy
+This wonderful news made me smile right now;joy
+I am feeling cheerful and positive right now;joy
+I had a great time with my friends right now;joy
+Today has been a beautiful day right now;joy
+I am so pleased with the result right now;joy
+I feel very sad today right now;sadness
+I miss my old friends right now;sadness
+I am feeling lonely right now right now;sadness
+This situation makes me unhappy right now;sadness
+I am really angry with him right now;anger
+This behavior makes me furious right now;anger
+I am upset about what happened right now;anger
+That comment made me angry right now;anger
+I am scared about the future right now;fear
+I feel nervous about the exam right now;fear
+I am afraid of what might happen right now;fear
+This situation makes me anxious right now;fear
+I love spending time with my family right now;love
+I care deeply about my friends right now;love
+I love this beautiful place right now;love
+My family means everything to me right now;love
+Wow, I did not expect that right now;surprise
+I am shocked by the result right now;surprise
+That was an unexpected moment right now;surprise
+I cannot believe what I just saw right now;surprise
+I feel happy and excited today this morning;joy
+This wonderful news made me smile this morning;joy
+I am feeling cheerful and positive this morning;joy
+I had a great time with my friends this morning;joy
+Today has been a beautiful day this morning;joy
+I am so pleased with the result this morning;joy
+I feel very sad today this morning;sadness
+I miss my old friends this morning;sadness
+I am feeling lonely right now this morning;sadness
+This situation makes me unhappy this morning;sadness
+I am really angry with him this morning;anger
+This behavior makes me furious this morning;anger
+I am upset about what happened this morning;anger
+That comment made me angry this morning;anger
+I am scared about the future this morning;fear
+I feel nervous about the exam this morning;fear
+I am afraid of what might happen this morning;fear
+This situation makes me anxious this morning;fear
+I love spending time with my family this morning;love
+I care deeply about my friends this morning;love
+I love this beautiful place this morning;love
+My family means everything to me this morning;love
+Wow, I did not expect that this morning;surprise
+I am shocked by the result this morning;surprise
+That was an unexpected moment this morning;surprise
+I cannot believe what I just saw this morning;surprise
+I feel happy and excited today this evening;joy
+This wonderful news made me smile this evening;joy
+I am feeling cheerful and positive this evening;joy
+I had a great time with my friends this evening;joy
+Today has been a beautiful day this evening;joy
+I am so pleased with the result this evening;joy
+I feel very sad today this evening;sadness
+I miss my old friends this evening;sadness
+I am feeling lonely right now this evening;sadness
+This situation makes me unhappy this evening;sadness
+I am really angry with him this evening;anger
+This behavior makes me furious this evening;anger
+I am upset about what happened this evening;anger
+That comment made me angry this evening;anger
+I am scared about the future this evening;fear
+I feel nervous about the exam this evening;fear
+I am afraid of what might happen this evening;fear
+This situation makes me anxious this evening;fear
+I love spending time with my family this evening;love
+I care deeply about my friends this evening;love
+I love this beautiful place this evening;love
+My family means everything to me this evening;love
+Wow, I did not expect that this evening;surprise
+I am shocked by the result this evening;surprise
+That was an unexpected moment this evening;surprise
+I cannot believe what I just saw this evening;surprise
+I feel happy and excited today after the news;joy
+This wonderful news made me smile after the news;joy
+I am feeling cheerful and positive after the news;joy
+I had a great time with my friends after the news;joy
+Today has been a beautiful day after the news;joy
+I am so pleased with the result after the news;joy
+I feel very sad today after the news;sadness
+I miss my old friends after the news;sadness
+I am feeling lonely right now after the news;sadness
+This situation makes me unhappy after the news;sadness
+I am really angry with him after the news;anger
+This behavior makes me furious after the news;anger
+I am upset about what happened after the news;anger
+That comment made me angry after the news;anger
+I am scared about the future after the news;fear
+I feel nervous about the exam after the news;fear
+I am afraid of what might happen after the news;fear
+This situation makes me anxious after the news;fear
+I love spending time with my family after the news;love
+I care deeply about my friends after the news;love
+I love this beautiful place after the news;love
+My family means everything to me after the news;love
+Wow, I did not expect that after the news;surprise
+I am shocked by the result after the news;surprise
+That was an unexpected moment after the news;surprise
+I cannot believe what I just saw after the news;surprise
+I feel happy and excited today because of this;joy
+This wonderful news made me smile because of this;joy
+I am feeling cheerful and positive because of this;joy
+I had a great time with my friends because of this;joy
+Today has been a beautiful day because of this;joy
+I am so pleased with the result because of this;joy
+I feel very sad today because of this;sadness
+I miss my old friends because of this;sadness
+I am feeling lonely right now because of this;sadness
+This situation makes me unhappy because of this;sadness
+I am really angry with him because of this;anger
+This behavior makes me furious because of this;anger
+I am upset about what happened because of this;anger
+That comment made me angry because of this;anger
+I am scared about the future because of this;fear
+I feel nervous about the exam because of this;fear
+I am afraid of what might happen because of this;fear
+This situation makes me anxious because of this;fear
+I love spending time with my family because of this;love
+I care deeply about my friends because of this;love
+I love this beautiful place because of this;love
+My family means everything to me because of this;love
+Wow, I did not expect that because of this;surprise
+I am shocked by the result because of this;surprise
+That was an unexpected moment because of this;surprise
+I cannot believe what I just saw because of this;surprise
+I feel happy and excited today at the moment;joy
+This wonderful news made me smile at the moment;joy
+I am feeling cheerful and positive at the moment;joy
+I had a great time with my friends at the moment;joy
+Today has been a beautiful day at the moment;joy
+I am so pleased with the result at the moment;joy
+I feel very sad today at the moment;sadness
+I miss my old friends at the moment;sadness
+I am feeling lonely right now at the moment;sadness
+This situation makes me unhappy at the moment;sadness
+I am really angry with him at the moment;anger
+This behavior makes me furious at the moment;anger
+I am upset about what happened at the moment;anger
+That comment made me angry at the moment;anger
+I am scared about the future at the moment;fear
+I feel nervous about the exam at the moment;fear
+I am afraid of what might happen at the moment;fear
+This situation makes me anxious at the moment;fear
+I love spending time with my family at the moment;love
+I care deeply about my friends at the moment;love
+I love this beautiful place at the moment;love
+My family means everything to me at the moment;love
+Wow, I did not expect that at the moment;surprise
+I am shocked by the result at the moment;surprise
+That was an unexpected moment at the moment;surprise
+I cannot believe what I just saw at the moment;surprise
+I feel happy and excited today during the day;joy
+This wonderful news made me smile during the day;joy
+I am feeling cheerful and positive during the day;joy
+I had a great time with my friends during the day;joy
+Today has been a beautiful day during the day;joy
+I am so pleased with the result during the day;joy
+I feel very sad today during the day;sadness
+I miss my old friends during the day;sadness
+I am feeling lonely right now during the day;sadness
+This situation makes me unhappy during the day;sadness
+I am really angry with him during the day;anger
+This behavior makes me furious during the day;anger
+I am upset about what happened during the day;anger
+That comment made me angry during the day;anger
+I am scared about the future during the day;fear
+I feel nervous about the exam during the day;fear
+I am afraid of what might happen during the day;fear
+This situation makes me anxious during the day;fear
+I love spending time with my family during the day;love
+I care deeply about my friends during the day;love
+I love this beautiful place during the day;love
+My family means everything to me during the day;love
+Wow, I did not expect that during the day;surprise
+I am shocked by the result during the day;surprise
+That was an unexpected moment during the day;surprise
+I cannot believe what I just saw during the day;surprise
+I feel happy and excited today after hearing that;joy
+This wonderful news made me smile after hearing that;joy
+I am feeling cheerful and positive after hearing that;joy
+I had a great time with my friends after hearing that;joy
+Today has been a beautiful day after hearing that;joy
+I am so pleased with the result after hearing that;joy
+I feel very sad today after hearing that;sadness
+I miss my old friends after hearing that;sadness
+I am feeling lonely right now after hearing that;sadness
+This situation makes me unhappy after hearing that;sadness
+I am really angry with him after hearing that;anger
+This behavior makes me furious after hearing that;anger
+I am upset about what happened after hearing that;anger
+That comment made me angry after hearing that;anger
+I am scared about the future after hearing that;fear
+I feel nervous about the exam after hearing that;fear
+I am afraid of what might happen after hearing that;fear
+This situation makes me anxious after hearing that;fear
+I love spending time with my family after hearing that;love
+I care deeply about my friends after hearing that;love
+I love this beautiful place after hearing that;love
+My family means everything to me after hearing that;love
+Wow, I did not expect that after hearing that;surprise
+I am shocked by the result after hearing that;surprise
+That was an unexpected moment after hearing that;surprise
+I cannot believe what I just saw after hearing that;surprise
+I feel happy and excited today;joy
+This wonderful news made me smile;joy
+I am feeling cheerful and positive;joy
+I had a great time with my friends;joy
+Today has been a beautiful day;joy
+I am so pleased with the result;joy
+I feel very sad today;sadness
+I miss my old friends;sadness
+I am feeling lonely right now;sadness
+This situation makes me unhappy;sadness
+I am really angry with him;anger
+This behavior makes me furious;anger
+I am upset about what happened;anger
+That comment made me angry;anger
+I am scared about the future;fear
+I feel nervous about the exam;fear
+I am afraid of what might happen;fear
+This situation makes me anxious;fear
+I love spending time with my family;love
+I care deeply about my friends;love
+I love this beautiful place;love
+My family means everything to me;love
+Wow, I did not expect that;surprise
+I am shocked by the result;surprise
+That was an unexpected moment;surprise
+I cannot believe what I just saw;surprise
+I feel happy and excited today today;joy
+This wonderful news made me smile today;joy
+I am feeling cheerful and positive today;joy
+I had a great time with my friends today;joy
+Today has been a beautiful day today;joy
+I am so pleased with the result today;joy
+I feel very sad today today;sadness
+I miss my old friends today;sadness
+I am feeling lonely right now today;sadness
+This situation makes me unhappy today;sadness
+I am really angry with him today;anger
+This behavior makes me furious today;anger
+I am upset about what happened today;anger
+That comment made me angry today;anger
+I am scared about the future today;fear
+I feel nervous about the exam today;fear
+I am afraid of what might happen today;fear
+This situation makes me anxious today;fear
+I love spending time with my family today;love
+I care deeply about my friends today;love
+I love this beautiful place today;love
+My family means everything to me today;love
+Wow, I did not expect that today;surprise
+I am shocked by the result today;surprise
+That was an unexpected moment today;surprise
+I cannot believe what I just saw today;surprise
+I feel happy and excited today right now;joy
+This wonderful news made me smile right now;joy
+I am feeling cheerful and positive right now;joy
+I had a great time with my friends right now;joy
+Today has been a beautiful day right now;joy
+I am so pleased with the result right now;joy
+I feel very sad today right now;sadness
+I miss my old friends right now;sadness
+I am feeling lonely right now right now;sadness
+This situation makes me unhappy right now;sadness
+I am really angry with him right now;anger
+This behavior makes me furious right now;anger
+I am upset about what happened right now;anger
+That comment made me angry right now;anger
+I am scared about the future right now;fear
+I feel nervous about the exam right now;fear
+I am afraid of what might happen right now;fear
+This situation makes me anxious right now;fear
+I love spending time with my family right now;love
+I care deeply about my friends right now;love
+I love this beautiful place right now;love
+My family means everything to me right now;love
+Wow, I did not expect that right now;surprise
+I am shocked by the result right now;surprise
+That was an unexpected moment right now;surprise
+I cannot believe what I just saw right now;surprise
+I feel happy and excited today this morning;joy
+This wonderful news made me smile this morning;joy
+I am feeling cheerful and positive this morning;joy
+I had a great time with my friends this morning;joy
+Today has been a beautiful day this morning;joy
+I am so pleased with the result this morning;joy
+I feel very sad today this morning;sadness
+I miss my old friends this morning;sadness
+I am feeling lonely right now this morning;sadness
+This situation makes me unhappy this morning;sadness
+I am really angry with him this morning;anger
+This behavior makes me furious this morning;anger
+I am upset about what happened this morning;anger
+That comment made me angry this morning;anger
+I am scared about the future this morning;fear
+I feel nervous about the exam this morning;fear
+I am afraid of what might happen this morning;fear
+This situation makes me anxious this morning;fear
+I love spending time with my family this morning;love
+I care deeply about my friends this morning;love
+I love this beautiful place this morning;love
+My family means everything to me this morning;love
+Wow, I did not expect that this morning;surprise
+I am shocked by the result this morning;surprise
+That was an unexpected moment this morning;surprise
+I cannot believe what I just saw this morning;surprise
+I feel happy and excited today this evening;joy
+This wonderful news made me smile this evening;joy
+I am feeling cheerful and positive this evening;joy
+I had a great time with my friends this evening;joy
+Today has been a beautiful day this evening;joy
+I am so pleased with the result this evening;joy
+I feel very sad today this evening;sadness
+I miss my old friends this evening;sadness
+I am feeling lonely right now this evening;sadness
+This situation makes me unhappy this evening;sadness
+I am really angry with him this evening;anger
+This behavior makes me furious this evening;anger
+I am upset about what happened this evening;anger
+That comment made me angry this evening;anger
+I am scared about the future this evening;fear
+I feel nervous about the exam this evening;fear
+I am afraid of what might happen this evening;fear
+This situation makes me anxious this evening;fear
+I love spending time with my family this evening;love
+I care deeply about my friends this evening;love
+I love this beautiful place this evening;love
+My family means everything to me this evening;love
+Wow, I did not expect that this evening;surprise
+I am shocked by the result this evening;surprise
+That was an unexpected moment this evening;surprise
+I cannot believe what I just saw this evening;surprise
+I feel happy and excited today after the news;joy
+This wonderful news made me smile after the news;joy
+I am feeling cheerful and positive after the news;joy
+I had a great time with my friends after the news;joy
+Today has been a beautiful day after the news;joy
+I am so pleased with the result after the news;joy
+I feel very sad today after the news;sadness
+I miss my old friends after the news;sadness
+I am feeling lonely right now after the news;sadness
+This situation makes me unhappy after the news;sadness
+I am really angry with him after the news;anger
+This behavior makes me furious after the news;anger
+I am upset about what happened after the news;anger
+That comment made me angry after the news;anger
+I am scared about the future after the news;fear
+I feel nervous about the exam after the news;fear
+I am afraid of what might happen after the news;fear
+This situation makes me anxious after the news;fear
+I love spending time with my family after the news;love
+I care deeply about my friends after the news;love
+I love this beautiful place after the news;love
+My family means everything to me after the news;love
+Wow, I did not expect that after the news;surprise
+I am shocked by the result after the news;surprise
+That was an unexpected moment after the news;surprise
+I cannot believe what I just saw after the news;surprise
+I feel happy and excited today because of this;joy
+This wonderful news made me smile because of this;joy
+I am feeling cheerful and positive because of this;joy
+I had a great time with my friends because of this;joy
+Today has been a beautiful day because of this;joy
+I am so pleased with the result because of this;joy
+I feel very sad today because of this;sadness
+I miss my old friends because of this;sadness
+I am feeling lonely right now because of this;sadness
+This situation makes me unhappy because of this;sadness
+I am really angry with him because of this;anger
+This behavior makes me furious because of this;anger
+I am upset about what happened because of this;anger
+That comment made me angry because of this;anger
+I am scared about the future because of this;fear
+I feel nervous about the exam because of this;fear
+I am afraid of what might happen because of this;fear
+This situation makes me anxious because of this;fear
+I love spending time with my family because of this;love
+I care deeply about my friends because of this;love
+I love this beautiful place because of this;love
+My family means everything to me because of this;love
+Wow, I did not expect that because of this;surprise
+I am shocked by the result because of this;surprise
